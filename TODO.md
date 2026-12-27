@@ -19,7 +19,8 @@ Open an [issue](https://github.com/tutti-academy/tutti-melodica/issues) and tell
 - [ ] The melodica of thirty-seven keys has a few more at the top: they are not in the drawing
 - [ ] Two notes at once, and chords: the app hears only one at a time
 - [ ] A recording of a real melodica. The voice of the guide is made with numbers
-- [ ] Drawings for the lessons: the hand on the keys, the melodica on the table with its tube, the thumb passing below
+- [x] Drawing of the melodica on the table with its tube
+- [ ] More drawings for the lessons: the hand on the keys, the thumb passing below
 - [ ] More faces for Lía: when she listens, when she thinks, when she counts a bar
 - [ ] More languages: `teacher/es.json` is the Spanish one, and another is a file like it
 
