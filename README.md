@@ -17,8 +17,10 @@ She is made for school: a small keyboard that one blows, of thirty-two keys or o
 
 - **Eighteen units**, from five keys under the hand to a small concert, with about a hundred and fifty pieces: songs from Spain, Latin America and the rest of the world, carols, old dances, and the tunes by Mozart, Verdi or Beethoven that everybody plays at secondary school.
 - **With the teacher**: twenty pieces that *Beyer*, *Diabelli*, *Reinecke* and *Bartók* wrote for whoever begins, with the five notes of one hand, while the teacher plays the rest. They are in this library, and the others come with the app.
-- **Lessons about the melodica itself**: how to hold it, the shape of the hand, the numbers of the fingers, the air, how the thumb passes below, and where each key is, with the drawing, the sound, and the microphone to see whether it comes out.
-- **Lessons about music**: long and short, the staff, the dot, what to do with a hard bar, playing for somebody.
+- **Forty-seven short lessons**, for a child alone with a tablet. Each page asks for something: touch a key, find it with the lights out, clap, put in order, choose, blow a boat to its island, play. Each one ends in music.
+- **About the melodica itself**: the tube and the short mouthpiece, the map of the black keys and every C, the round hand and the numbers of its fingers, the air that goes on while the fingers change, the tongue for the notes that repeat, the thumb that passes through the tunnel, and the water after playing. The hand is drawn on the keys, and moves.
+- **About music**: long and short, the staff, the dot, where to breathe, what to do with a hard bar, where a phrase is going, playing for somebody.
+- **The mistakes that everybody makes** have their own page: a breath for each key, flat fingers, a finger that hammers instead of the tongue, a thumb that comes late.
 - **By ear**: she plays and you give it back, or she asks and you answer.
 - One piece of advice for each song, with its fingers where they matter.
 
