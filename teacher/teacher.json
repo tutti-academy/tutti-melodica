@@ -280,7 +280,8 @@
       "studies": ["una-nota", "lia-beyer-2-1"],
       "works": ["tres-notas", "flowers-fair", "corderito", "canto-madre", "cucu", "carillon-vendome", "santos-faciles"],
       "duet": "round-three-notes",
-      "lessons": ["meet-the-melodica", "black-keys", "every-c", "the-hand", "first-three", "empty-it", "one-breath", "long-and-short", "first-lines", "five-keys", "silent-keys", "my-echo"]
+      "lessons": ["meet-the-melodica", "black-keys", "every-c", "the-hand", "first-three", "empty-it", "one-breath", "long-and-short", "first-lines", "five-keys", "silent-keys", "my-echo"],
+      "needs": ["pulse", "high-and-low", "long-and-short"]
     },
     {
       "id": "tongue-and-air",
@@ -302,7 +303,8 @@
         "dagobert"
       ],
       "duet": "lia-bartok-2",
-      "lessons": ["the-tongue", "quick-ones", "two-friends", "the-staff", "standing-up", "soft-and-loud", "only-that-bar"]
+      "lessons": ["the-tongue", "quick-ones", "two-friends", "the-staff", "standing-up", "soft-and-loud", "only-that-bar"],
+      "needs": ["the-stave", "up-to-d"]
     },
     {
       "id": "open-the-hand",
@@ -325,7 +327,8 @@
         "spring-vivaldi"
       ],
       "duet": "lia-bartok-3",
-      "lessons": ["high-e", "three-in-a-bar", "answer-me"]
+      "lessons": ["high-e", "three-in-a-bar", "answer-me"],
+      "needs": ["bars-and-meters"]
     },
     {
       "id": "thumb-on-c",
@@ -338,7 +341,8 @@
       "studies": ["lia-beyer-1-1", "lia-beyer-1-2"],
       "works": ["lia-diabelli-1", "lia-diabelli-2", "lia-reinecke-2"],
       "duet": "lia-bartok-5",
-      "lessons": ["thumb-on-c", "where-to-breathe"]
+      "lessons": ["thumb-on-c", "where-to-breathe"],
+      "needs": ["whole-stave"]
     },
     {
       "id": "b-flat",
@@ -361,7 +365,8 @@
         "swan-lake-theme"
       ],
       "duet": "lia-bartok-7",
-      "lessons": ["f-and-b-flat", "in-a-round"]
+      "lessons": ["f-and-b-flat", "in-a-round"],
+      "needs": ["first-signs"]
     },
     {
       "id": "thumb-under",
@@ -386,11 +391,12 @@
         "peixe-vivo",
         "gatatumba"
       ],
-      "lessons": ["the-hand-moves", "thumb-tunnel", "over-the-bridge", "e-and-d", "your-own-fingers"]
+      "lessons": ["the-hand-moves", "thumb-tunnel", "over-the-bridge", "e-and-d", "your-own-fingers"],
+      "needs": ["home"]
     },
     {
       "id": "far-and-wide",
-      "level": 1,
+      "level": 2,
       "title": "Songs from far and wide",
       "aim": "You will take your hand from one place to another without stopping, through tunes of six countries.",
       "listen": "That the tune does not know where the hand moved.",
@@ -399,11 +405,12 @@
       "studies": [],
       "works": ["yankee-doodle", "barcarolle", "sakura", "te-deum", "mas-vale-trocar", "cuncti-simus", "funiculi"],
       "duet": "te-deum-duo",
-      "lessons": ["the-dot"]
+      "lessons": ["the-dot"],
+      "needs": ["dot-and-tie"]
     },
     {
       "id": "f-sharp",
-      "level": 1,
+      "level": 2,
       "title": "F sharp",
       "aim": "You will play in G major, the key of half the songs of school.",
       "listen": "That F sharp arrives on time, and not after looking for it.",
@@ -424,27 +431,8 @@
         "wish-you-merry",
         "burra-a-belen"
       ],
-      "lessons": ["f-sharp"]
-    },
-    {
-      "id": "famous-tunes",
-      "level": 2,
-      "title": "Tunes that everybody knows",
-      "aim": "You will play music by Mozart, Verdi and Tchaikovsky with the notes that you already have.",
-      "listen": "That whoever hears you begins to hum it.",
-      "sound": ["x.swell.E.minor.1.tongued"],
-      "technique": ["x.scale.E.minor.1.legato"],
-      "studies": [],
-      "works": [
-        "papageno",
-        "marcha-real",
-        "sleeping-beauty-waltz",
-        "little-night-music",
-        "la-donna-e-mobile",
-        "marseillaise",
-        "pomp-and-circumstance"
-      ],
-      "lessons": ["four-in-a-step"]
+      "lessons": ["f-sharp"],
+      "needs": ["key-signature"]
     },
     {
       "id": "eight-notes",
@@ -464,7 +452,8 @@
         "montana-vendra",
         "minuet-g-easy"
       ],
-      "lessons": ["high-f-and-g", "the-g-scale"]
+      "lessons": ["high-f-and-g", "the-g-scale"],
+      "needs": ["major-scales", "leaps"]
     },
     {
       "id": "c-sharp",
@@ -487,7 +476,8 @@
         "campana-sobre-campana",
         "nanita-nana"
       ],
-      "lessons": ["c-sharp"]
+      "lessons": ["c-sharp"],
+      "needs": ["key-signature"]
     },
     {
       "id": "marches-and-dances",
@@ -499,7 +489,8 @@
       "technique": ["x.broken.D.major.1.tongued", "x.arpeggio.D.major.1.tongued"],
       "studies": [],
       "works": ["can-can", "william-tell", "strela-do-dia", "scarborough-fair", "emperor-hymn", "sarabande-handel"],
-      "lessons": ["keep-the-beat"]
+      "lessons": ["keep-the-beat"],
+      "needs": ["upbeat"]
     },
     {
       "id": "c-major",
@@ -512,7 +503,29 @@
       "studies": [],
       "works": ["row-your-boat", "aguas-tyne", "pensamientos", "boda-mairi", "lia-diabelli-25", "silent-night-easy"],
       "duet": "clock-round",
-      "lessons": ["middle-c", "my-chord"]
+      "lessons": ["middle-c", "my-chord"],
+      "needs": ["ledger-lines"]
+    },
+    {
+      "id": "famous-tunes",
+      "level": 3,
+      "title": "Tunes that everybody knows",
+      "aim": "You will play music by Mozart, Verdi and Tchaikovsky with the notes that you already have.",
+      "listen": "That whoever hears you begins to hum it.",
+      "sound": ["x.swell.E.minor.1.tongued"],
+      "technique": ["x.scale.E.minor.1.legato"],
+      "studies": [],
+      "works": [
+        "papageno",
+        "marcha-real",
+        "sleeping-beauty-waltz",
+        "little-night-music",
+        "la-donna-e-mobile",
+        "marseillaise",
+        "pomp-and-circumstance"
+      ],
+      "lessons": ["four-in-a-step"],
+      "needs": ["speed-and-force", "semiquavers"]
     },
     {
       "id": "minor",
@@ -533,7 +546,8 @@
         "habanera",
         "toreador"
       ],
-      "lessons": ["e-flat"]
+      "lessons": ["e-flat"],
+      "needs": ["minor-keys", "signatures"]
     },
     {
       "id": "g-sharp",
@@ -555,7 +569,8 @@
         "hava-nagila",
         "morning-easy"
       ],
-      "lessons": ["g-sharp", "the-ramp"]
+      "lessons": ["g-sharp", "the-ramp"],
+      "needs": ["sharps-and-flats"]
     },
     {
       "id": "two-octaves",
@@ -567,7 +582,8 @@
       "technique": ["x.scale.A.minor.1.legato", "x.thirds.G.major.1.legato"],
       "studies": [],
       "works": ["comadreja", "noche-de-paz", "scotland-brave", "londonderry", "canon-pachelbel", "lia-diabelli-20"],
-      "lessons": ["the-top"]
+      "lessons": ["the-top"],
+      "needs": ["ledger-lines"]
     },
     {
       "id": "concert-hall",
@@ -588,7 +604,8 @@
         "libiamo",
         "radetzky"
       ],
-      "lessons": ["where-it-goes"]
+      "lessons": ["where-it-goes"],
+      "needs": ["syncopation"]
     },
     {
       "id": "on-stage",
@@ -600,7 +617,8 @@
       "technique": ["x.scale.A.harmonic.1.legato", "x.turns.G.major.1.legato"],
       "studies": [],
       "works": ["wellerman", "when-the-saints", "cucaracha", "para-elisa", "jesus-alegria", "turkish-march"],
-      "lessons": ["the-bottom", "by-heart"]
+      "lessons": ["the-bottom", "by-heart"],
+      "needs": ["phrases"]
     }
   ],
   "lessons": [
@@ -664,8 +682,7 @@
         {"says": "Now on the keys: the thumb on C, and each finger on the next white one. They only rest: nobody presses yet.", "show": {"off": true}},
         {"says": "Only finger 3 goes down. The others wait on their keys: they do not point at the ceiling.", "show": {"press": ["e5"]}},
         {"says": "Touch C, D and E, and look at which finger does it: 1, 2 or 3.", "find": {"notes": [72, 74, 76, 74, 72, 76]}},
-        {"says": "Try it with your melodica: one soft and one loud.", "ask": {"ask": "What do you do to play louder?", "say": ["I blow with more air", "I press the key harder", "I lift the finger very high"], "why": "The finger only opens the door, and it needs no strength for that."}},
-        {"says": "Do you remember the song of the moon? Now nobody hops: 1, 2 and 3, and each one has its key.", "tune": {"music": "C5 C5 C5 D5 | E5:2 D5:2 | C5 E5 D5 D5 | C5:4", "bpm": 80, "words": ["1", "1", "1", "2", "3", "2", "1", "3", "2", "2", "1"]}}
+        {"says": "Do you remember the song of the moon? Now nobody hops: 1, 2 and 3, and each one has its key.", "tune": {"music": "C5 C5 C5 D5 | E5:2 D5:2 | C5 E5 D5 D5 | C5:4", "bpm": 80, "words": ["1", "1", "1", "2", "3", "2", "1", "3", "2", "2", "1"]}, "help": [{"if": "It sounds very soft", "do": "Blow with more air. The finger only opens the door, and it needs no strength for that."}]}
       ]
     },
     {
@@ -688,11 +705,9 @@
       "hands": {"right": ["g4", "a4", "b4", "c5", "d5"]},
       "steps": [
         {"says": "Your breath leaves water inside. We take it out each time, before putting the melodica away: it is only a moment.", "picture": "lesson-water"},
-        {"says": "What comes first? Do it at the same time with yours.", "order": [{"says": "A cloth under the water button"}, {"says": "I press the button, without touching any key"}, {"says": "I blow hard until no more drops come out"}, {"says": "I take the tube off, and shake it over the cloth"}, {"says": "I dry it all, and into its case"}]},
+        {"says": "What comes first? Do it at the same time with yours.", "order": [{"says": "A cloth under the water button"}, {"says": "I press the button, without touching any key"}, {"says": "I blow hard until no more drops come out"}, {"says": "I take the tube off, and shake it over the cloth"}, {"says": "I dry it all, and into its case"}], "help": [{"if": "A friend wants to try mine", "do": "With their own tube, and not with yours. The tube is like a toothbrush: each one has their own."}]},
         {"says": "Once a week, the part that goes in your mouth wants a bath.", "ask": {"ask": "What may be washed with water and soap?", "say": ["The tube and the mouthpiece", "All of the melodica, under the tap", "Nothing"], "why": "Inside the melodica there are thin metal reeds, and a bath would spoil them."}},
-        {"says": "A friend wants to try your melodica.", "ask": {"ask": "How do you lend it?", "say": ["With their own tube, and not with mine", "Just as it is, with my tube"], "why": "The tube is like a toothbrush: each one has their own."}},
-        {"says": "One day you blow, and there is hardly any sound. Do not be frightened.", "ask": {"ask": "What do you look at first?", "say": ["Whether the tube is pushed right in", "Whether I press the key hard enough", "Whether it is broken"], "why": "Nearly always it is that. If not, there is water inside."}},
-        {"says": "And before the water, the last song of the day always says goodbye. The thumb on G: 3, 3, 2, 2, 1.", "tune": {"music": "B4 B4 A4 A4 | G4:4", "bpm": 80, "words": ["See", "you", "to-", "mor-", "row!"]}}
+        {"says": "And before the water, the last song of the day always says goodbye. The thumb on G: 3, 3, 2, 2, 1.", "tune": {"music": "B4 B4 A4 A4 | G4:4", "bpm": 80, "words": ["See", "you", "to-", "mor-", "row!"]}, "help": [{"if": "There is hardly any sound", "do": "Do not be frightened. Look whether the tube is pushed right in: nearly always it is that. If not, there is water inside."}]}
       ]
     },
     {
@@ -785,8 +800,7 @@
       "hands": {"right": ["g4", "a4", "b4", "c5", "d5"]},
       "steps": [
         {"says": "Put your palm in front of your mouth and say “too, too, too”, without voice. Do you feel the little puffs?", "check": ["My tongue touches just behind the upper teeth", "It touches and leaves at once, softly", "The air goes on pushing all the time"]},
-        {"says": "Finger 3 goes down and stays down. It is the tongue that says the five notes.", "tune": {"music": "B4 B4 B4 B4 | B4:4", "bpm": 76, "words": ["too", "too", "too", "too", "too"]}},
-        {"says": "Try it both ways on yours: with the tongue, and lifting the finger.", "ask": {"ask": "There are four equal notes in a row. What moves?", "say": ["The tongue: the finger rests on its key", "The finger, up and down", "The shoulders, with each breath"], "why": "A finger that hammers gets tired, and is late when the notes are quick."}},
+        {"says": "Finger 3 goes down and stays down. It is the tongue that says the five notes.", "tune": {"music": "B4 B4 B4 B4 | B4:4", "bpm": 76, "words": ["too", "too", "too", "too", "too"]}, "help": [{"if": "My finger gets tired", "do": "Do not lift it: it rests on its key, and it is the tongue that works. A finger that hammers is late when the notes are quick."}]},
         {"says": "Now the tongue and the fingers together: two for each key.", "tune": {"music": "G4 G4 A4 A4 | B4 B4 C5 C5 | D5:4", "bpm": 80, "words": ["too", "too", "too", "too", "too", "too", "too", "too", "too"]}},
         {"says": "If each note begins with a bump, the tongue is hitting. Say “doo”: softer, like touching a cloud.", "tune": {"music": "D5 D5 C5 C5 | B4 B4 A4 A4 | G4:4", "bpm": 80, "words": ["doo", "doo", "doo", "doo", "doo", "doo", "doo", "doo", "doo"]}},
         {"says": "And without the tongue it is all one ribbon. Say “too” only at the beginning, and let the fingers do the rest.", "tune": {"music": "G4 A4 B4 C5 | D5:4", "bpm": 76, "words": ["too", "–", "–", "–", "–"]}},
@@ -801,8 +815,7 @@
         {"says": "Two notes tied by a bar go in one step: “ti-ti”. They are quavers. Listen, and tap: ta, ta, ti-ti, ta.", "clap": {"music": "C5 C5 C5:0.5 C5:0.5 C5", "bpm": 66}},
         {"says": "Walk while you look at it.", "ask": {"ask": "How many steps do these two notes last together?", "say": ["One", "Two", "Four"], "why": "Half a step each: the two of them, one step.", "music": "B4:0.5 B4:0.5"}},
         {"says": "Now they come first: ti-ti, ta, ti-ti, ta.", "clap": {"music": "C5:0.5 C5:0.5 C5 C5:0.5 C5:0.5 C5 | C5 C5 C5:2", "bpm": 66}},
-        {"says": "On one key, with the tongue. The finger does not even notice.", "tune": {"music": "B4:0.5 B4:0.5 B4 B4:0.5 B4:0.5 B4 | B4 B4 B4:2", "bpm": 66, "words": ["ti", "ti", "ta", "ti", "ti", "ta", "ta", "ta", "taa"]}},
-        {"says": "Here is where everybody starts running.", "ask": {"ask": "Quick notes are coming. What do your feet do?", "say": ["The same step as before", "They run too", "They stop, to think"], "why": "The feet are the clock. Inside each step, two notes instead of one."}},
+        {"says": "On one key, with the tongue. The finger does not even notice.", "tune": {"music": "B4:0.5 B4:0.5 B4 B4:0.5 B4:0.5 B4 | B4 B4 B4:2", "bpm": 66, "words": ["ti", "ti", "ta", "ti", "ti", "ta", "ta", "ta", "taa"]}, "help": [{"if": "I start running", "do": "The feet are the clock, and they take the same step as before. Inside each step, two notes instead of one."}]},
         {"says": "The quick ones with the fingers: 1, 2, and you arrive at 3.", "tune": {"music": "G4:0.5 A4:0.5 B4 B4:0.5 A4:0.5 G4 | A4 B4 G4:2", "bpm": 66, "words": ["1", "2", "3", "3", "2", "1", "2", "3", "1"]}},
         {"says": "A bee goes up the stair, looks out, and comes down again.", "tune": {"music": "G4:0.5 A4:0.5 B4:0.5 C5:0.5 D5 D5 | C5:0.5 B4:0.5 A4:0.5 B4:0.5 G4:2", "bpm": 66, "words": ["1", "2", "3", "4", "5", "5", "4", "3", "2", "3", "1"]}}
       ]
@@ -843,8 +856,7 @@
         {"says": "With the short mouthpiece you can play standing, and even walking. The left hand holds it from behind, and the right one plays.", "picture": "lesson-stand"},
         {"says": "Do it with yours. What goes first?", "order": [{"says": "I take the tube off"}, {"says": "I push the short mouthpiece in, to the end"}, {"says": "My left hand goes through the strap at the back"}, {"says": "I bring the melodica up to my mouth"}]},
         {"says": "Look at yourself in a mirror.", "check": ["The melodica comes to my mouth, and not my head to it", "I look straight ahead", "Both shoulders are down", "My right wrist is not bent"]},
-        {"says": "If you bend your head to look at the keys, you squash the pipe of the air.", "ask": {"ask": "How do you find G, then?", "say": ["By touch: I feel for the three black keys", "Bending my head for a moment", "Pressing any key until it is right"], "why": "The black ones stand out: your fingers can see them."}},
-        {"says": "Practise it: shut your eyes, find the three black keys, and let the thumb fall on G. Then hold it, standing.", "blow": {"seconds": 4, "times": 2, "note": 67}},
+        {"says": "Practise it: shut your eyes, find the three black keys, and let the thumb fall on G. Then hold it, standing.", "blow": {"seconds": 4, "times": 2, "note": 67}, "help": [{"if": "I cannot see the keys", "do": "Do not bend your head: it squashes the pipe of the air. The black ones stand out, and your fingers can feel them."}]},
         {"says": "And now walk round the room: here come the saints, marching. In the silence, breathe.", "tune": {"music": "r G4 B4 C5 | D5:4 | r G4 B4 C5 | D5:4", "bpm": 112, "words": ["1", "3", "4", "5", "1", "3", "4", "5"]}},
         {"says": "And they go on. Then play the two halves in a row on yours.", "tune": {"music": "r G4 B4 C5 | D5:2 B4:2 | G4:2 B4:2 | A4:4", "bpm": 112, "words": ["1", "3", "4", "5", "3", "1", "3", "2"]}},
         {"says": "To learn, the tube and the table: you see your hand. To play for others, standing up. You may choose each day."}
@@ -856,9 +868,8 @@
       "hands": {"right": ["g4", "a4", "b4", "c5", "d5"]},
       "steps": [
         {"says": "Somebody is asleep in the next room. Play B so softly that they do not wake up, but let it not go out.", "blow": {"seconds": 4, "times": 2, "note": 71}},
-        {"says": "Now they are at the other end of the park. More air, from the tummy, and your throat quite calm.", "blow": {"seconds": 3, "times": 2, "note": 71}},
+        {"says": "Now they are at the other end of the park. More air, from the tummy, and your throat quite calm.", "blow": {"seconds": 3, "times": 2, "note": 71}, "help": [{"if": "The note goes hoarse", "do": "You push too much. Take away a little air until it sings again: loud is not a shout, it is a big voice."}]},
         {"says": "In the score it is said with a letter, in Italian: p, “piano”, and f, “forte”.", "ask": {"ask": "You find a p. What do you do?", "say": ["I blow with little air", "I blow with a lot of air", "I play faster"], "why": "“Piano” means softly. The instrument was called so because it could play softly and loudly."}},
-        {"says": "If you push too much, the note goes hoarse.", "ask": {"ask": "What do you do then?", "say": ["I take away a little air until it sings again", "I press the key harder", "I bite the tube"], "why": "Loud is not a shout: it is a big voice."}},
         {"says": "You shout loudly in the mountains, and the echo answers softly. Each bar twice: loud, soft.", "tune": {"music": "D5 B4 D5:2 | D5 B4 D5:2 | C5 A4 C5:2 | C5 A4 C5:2 | G4:4", "bpm": 88}},
         {"says": "A wave: begin with hardly any air, let it grow, and let it go away. In a single breath.", "blow": {"seconds": 6, "times": 2, "note": 67}},
         {"says": "Now the wave with five notes. The higher, the louder; and on the way down, softer.", "tune": {"music": "G4 A4 B4 C5 | D5:4 | D5 C5 B4 A4 | G4:4", "bpm": 84}}
@@ -870,8 +881,7 @@
       "hands": {"right": ["g4", "a4", "b4", "c5", "d5"]},
       "steps": [
         {"says": "This tune has one hard bar. Listen, and find out which one.", "tune": {"music": "G4 B4 D5 B4 | C5:0.5 B4:0.5 A4:0.5 C5:0.5 B4 G4 | A4 B4 G4:2", "bpm": 72, "ways": ["listen"]}},
-        {"says": "You play, and the second bar goes wrong.", "ask": {"ask": "What do you do?", "say": ["I take only that bar, and slowly", "I begin the whole song again", "I play it faster, to get it over with"], "why": "If you always go back to the beginning, you learn the beginning very well, and the hard bar stays hard."}},
-        {"says": "First only the fingers, very slowly: 4, 3, 2, 4, 3, 1.", "tune": {"music": "C5:0.5 B4:0.5 A4:0.5 C5:0.5 B4 G4", "bpm": 40, "ways": ["listen", "touch"], "words": ["4", "3", "2", "4", "3", "1"]}},
+        {"says": "If you always go back to the beginning, you learn the beginning very well, and the hard bar stays hard. We take only that one. First the fingers, very slowly: 4, 3, 2, 4, 3, 1.", "tune": {"music": "C5:0.5 B4:0.5 A4:0.5 C5:0.5 B4 G4", "bpm": 40, "ways": ["listen", "touch"], "words": ["4", "3", "2", "4", "3", "1"]}},
         {"says": "Now blowing, a little less slowly.", "tune": {"music": "C5:0.5 B4:0.5 A4:0.5 C5:0.5 B4 G4", "bpm": 50, "ways": ["play"], "words": ["4", "3", "2", "4", "3", "1"]}},
         {"says": "Once may be luck. Play it three times on yours, and tick each one that comes out.", "check": ["It came out", "It came out again", "Three times running: it is mine"]},
         {"says": "Now sew it to its neighbours: the note before, the bar, and the note after.", "tune": {"music": "r:3 B4 | C5:0.5 B4:0.5 A4:0.5 C5:0.5 B4 G4 | A4:4", "bpm": 58, "ways": ["listen", "play"]}},
@@ -940,8 +950,7 @@
       "title": "Where does one breathe?",
       "hands": {"right": ["c5", "d5", "e5", "f5", "g5"]},
       "steps": [
-        {"says": "Music has sentences, as talking has. Listen, and lift a finger when one ends.", "tune": {"music": "E5 D5 C5 D5 | E5 E5 E5:2 | D5 D5 D5:2 | E5 G5 G5:2", "bpm": 92, "ways": ["listen"]}},
-        {"says": "Say aloud: “I am going to the par… k with my dog”. Odd, isn’t it?", "ask": {"ask": "Where do you breathe in a tune?", "say": ["After a long note, where an idea ends", "When I run out of air, wherever it is", "After every note"], "why": "Decide it before you begin. Then the air never runs out by surprise."}},
+        {"says": "Music has sentences, as talking has, and one breathes where they end: after a long note, and never in the middle of a word. Listen, and lift a finger when one ends.", "tune": {"music": "E5 D5 C5 D5 | E5 E5 E5:2 | D5 D5 D5:2 | E5 G5 G5:2", "bpm": 92, "ways": ["listen"]}},
         {"says": "A quick breath, without letting go of the tube.", "check": ["I open the corners of my mouth, and the tube stays in its place", "My tummy fills, and not my shoulders", "It makes no noise"]},
         {"says": "A curved line over several notes ties them together.", "ask": {"ask": "What does the curve ask for?", "say": ["One breath, without cutting between them", "To play them louder", "To repeat them"], "why": "“Too” on the first one, and the fingers do the rest. It is called a slur."}},
         {"says": "The first half of the little lamb. Breathe after each long note. Repeated notes: softly, with the tongue.", "tune": {"music": "E5 D5 C5 D5 | E5 E5 E5:2 | D5 D5 D5:2 | E5 G5 G5:2", "bpm": 92, "words": ["3", "2", "1", "2", "3", "3", "3", "2", "2", "2", "3", "5", "5"]}},
@@ -971,9 +980,7 @@
       "steps": [
         {"says": "You know this one. Learn it so well that you can play it while you look out of the window.", "tune": {"music": "F4 G4 A4 F4 | F4 G4 A4 F4 | A4 Bb4 C5:2 | A4 Bb4 C5:2", "bpm": 100, "key": -1}},
         {"says": "In a round, somebody begins, and somebody else begins the same tune a little later.", "order": [{"says": "I begin alone"}, {"says": "I get to the third bar, and my friend begins"}, {"says": "We play different bars at the same time"}, {"says": "I finish, and my friend is left alone"}]},
-        {"says": "Your ears want to go after the other one.", "ask": {"ask": "What do you do while your friend plays another thing?", "say": ["I keep my own beat, and I hear the other one far away", "I go after the other one", "I play louder, so as not to hear"], "why": "Two different things that fit: that is the fun of it."}},
-        {"says": "This is what the second one plays: first two bars counting in silence.", "tune": {"music": "r:4 | r:4 | F4 G4 A4 F4 | F4 G4 A4 F4 | A4 Bb4 C5:2 | A4 Bb4 C5:2", "bpm": 100, "key": -1, "ways": ["listen", "play"]}},
-        {"says": "One day you will get lost: it happens to everybody.", "ask": {"ask": "What do you do?", "say": ["I keep quiet, listen, and come in again at the next phrase", "I stop everybody", "I play any note until it fits"], "why": "The music does not stop for one that gets lost. It waits for them a little further on."}},
+        {"says": "This is what the second one plays: first two bars counting in silence.", "tune": {"music": "r:4 | r:4 | F4 G4 A4 F4 | F4 G4 A4 F4 | A4 Bb4 C5:2 | A4 Bb4 C5:2", "bpm": 100, "key": -1, "ways": ["listen", "play"]}, "help": [{"if": "My ears go after the other one", "do": "Keep your own beat, and hear the other one far away. Two different things that fit: that is the fun of it."}, {"if": "I get lost", "do": "It happens to everybody. Keep quiet, listen, and come in again at the next phrase. The music does not stop: it waits for you a little further on."}]},
         {"says": "Now with somebody, if you can: a friend, or just a voice. You begin.", "check": ["We have agreed on the beat, walking together", "I have got to the end without following", "We have changed places"]}
       ]
     },
@@ -983,8 +990,7 @@
       "steps": [
         {"says": "This tune begins down here, with the thumb on G.", "show": {"off": true}, "hands": {"right": ["g4", "a4", "b4", "c5", "d5"]}},
         {"says": "And it goes on up here, with the thumb on C. The whole hand moves, in one piece, like a frog.", "show": {"off": true}, "hands": {"right": ["c5", "d5", "e5", "f5", "g5"]}},
-        {"says": "Only the thumb jumps: G, C, G, C. Without lights.", "find": {"notes": [67, 72, 67, 72], "hidden": true}},
-        {"says": "The secret is in the eyes.", "ask": {"ask": "When do you look at the new key?", "say": ["Before jumping", "While I jump", "After it goes wrong"], "why": "The eyes arrive first, and the hand goes where they are."}},
+        {"says": "Only the thumb jumps: G, C, G, C. Without lights.", "find": {"notes": [67, 72, 67, 72], "hidden": true}, "help": [{"if": "I land on another key", "do": "Look at the new key before jumping, and not while you jump. The eyes arrive first, and the hand goes where they are."}]},
         {"says": "And there is a moment for jumping, in which nobody notices.", "order": [{"says": "The last note before the silence"}, {"says": "I look at the new key"}, {"says": "My hand jumps while I breathe"}, {"says": "I play, already in the new house"}]},
         {"says": "Below first.", "tune": {"music": "G4 B4 D5 r | D5 B4 G4 r", "bpm": 84, "words": ["1", "3", "5", "5", "3", "1"]}, "hands": {"right": ["g4", "a4", "b4", "c5", "d5"]}},
         {"says": "Now above.", "tune": {"music": "C5 E5 G5 r | G5 E5 C5 r", "bpm": 84, "words": ["1", "3", "5", "5", "3", "1"]}, "hands": {"right": ["c5", "d5", "e5", "f5", "g5"]}},
@@ -1000,8 +1006,7 @@
         {"says": "Now on the keys. 1, 2 and 3 play G, A and B. While 3 holds B, the thumb is already on its way.", "show": {"press": ["b4"]}, "hands": {"right": ["g4", "a4", "b4", "c5", "d5"]}},
         {"says": "The thumb plays C, and the others open out over their new keys.", "show": {"press": ["c5"]}, "hands": {"right": ["c5", "d5", "e5", "f5", "g5"]}},
         {"says": "Touch them saying the numbers: 1, 2, 3, 1.", "find": {"notes": [67, 69, 71, 72, 67, 69, 71, 72]}},
-        {"says": "If a bump is heard on C, the thumb came late.", "ask": {"ask": "When does it begin its journey?", "say": ["As soon as it lets go of G", "When 3 has already finished", "When I blow"], "why": "It has two whole notes to get there. If it leaves early, it need not run."}},
-        {"says": "Very slowly, and in one breath. The air must not notice the tunnel.", "tune": {"music": "G4:2 A4:2 | B4:2 C5:2", "bpm": 66, "words": ["1", "2", "3", "1"]}},
+        {"says": "Very slowly, and in one breath. The air must not notice the tunnel.", "tune": {"music": "G4:2 A4:2 | B4:2 C5:2", "bpm": 66, "words": ["1", "2", "3", "1"]}, "help": [{"if": "I hear a bump on C", "do": "The thumb came late. It begins its journey as soon as it lets go of G: it has two whole notes to get there, and need not run."}]},
         {"says": "And now it goes on a little further: 1, 2, 3, 1, 2, 3.", "tune": {"music": "G4 A4 B4 C5 | D5 E5 D5:2 | G4 A4 B4 C5 | D5 E5 C5:2", "bpm": 72, "words": ["1", "2", "3", "1", "2", "3", "2", "1", "2", "3", "1", "2", "3", "1"]}}
       ]
     },
@@ -1039,8 +1044,7 @@
       "title": "You choose the fingers",
       "steps": [
         {"says": "There are several ways to go up to E. One: the hand opens at the end.", "tune": {"music": "G4 A4 B4 C5 | D5 E5 D5:2", "bpm": 76, "ways": ["listen", "touch", "play"], "words": ["1", "2", "3", "4", "5", "5", "5"]}},
-        {"says": "Another: the thumb goes through the tunnel.", "tune": {"music": "G4 A4 B4 C5 | D5 E5 D5:2", "bpm": 76, "ways": ["listen", "touch", "play"], "words": ["1", "2", "3", "1", "2", "3", "2"]}},
-        {"says": "Both are good. Play each one three times.", "ask": {"ask": "Which one do you keep?", "say": ["With the one that does not trip", "Each time with a different one", "With the hardest one"], "why": "And once it is chosen, always the same: the hand learns by repeating the same road."}},
+        {"says": "Another: the thumb goes through the tunnel. Play both three times, and keep the one that does not trip. From then on, always the same: the hand learns by repeating the same road.", "tune": {"music": "G4 A4 B4 C5 | D5 E5 D5:2", "bpm": 76, "ways": ["listen", "touch", "play"], "words": ["1", "2", "3", "1", "2", "3", "2"]}},
         {"says": "Look ahead: a good finger is the one that leaves you ready for the next note.", "ask": {"ask": "You are on G and you have to go up to E, step by step. Which finger do you begin with?", "say": ["With the thumb", "With the little finger", "With finger 4"], "why": "If you begin with the 5, there are no fingers left on the side you are going to."}},
         {"says": "In the score there is a pencil. It is for this.", "check": ["I have looked for the place where my hand gets lost", "I have written a number there, and not on every note", "I have played it with that finger, and it did not trip"]},
         {"says": "Here nobody tells you the fingers. Look at the whole of it first, and decide.", "tune": {"music": "E4 G4 A4 G4 | C5 B4 G4:2 | E4 F4 D4 G4 | C5:4", "bpm": 80}}
@@ -1139,9 +1143,8 @@
       "title": "Nobody falls behind",
       "steps": [
         {"says": "In a march, whoever plays carries the others. Tap: the first of each bar steps on the ground.", "clap": {"music": "C5 C5 C5 C5 | C5 C5 C5:0.5 C5:0.5 C5", "bpm": 100}},
-        {"says": "Everybody runs in the same places, and does not notice.", "ask": {"ask": "Where does one usually run?", "say": ["Where it is easy, and on the long notes", "Where it is hard", "In the silences, never"], "why": "A long note seems longer than it is. Count inside it."}},
         {"says": "The silences are of the march too. Do not tap in them, but keep on walking.", "clap": {"music": "C5 r C5 r | C5 C5 C5 r", "bpm": 100}},
-        {"says": "Walk and play, all at once. If your feet stop, go more slowly.", "tune": {"music": "G4 G4 D5 D5 | B4 C5 D5 r | C5 C5 B4 B4 | A4 B4 G4 r", "bpm": 96}},
+        {"says": "Walk and play, all at once. If your feet stop, go more slowly.", "tune": {"music": "G4 G4 D5 D5 | B4 C5 D5 r | C5 C5 B4 B4 | A4 B4 G4 r", "bpm": 96}, "help": [{"if": "I run without noticing", "do": "Everybody does, where it is easy, and on the long notes. A long note seems longer than it is: count inside it."}]},
         {"says": "Play a piece with the metronome of the app, or ask somebody to clap.", "check": ["My foot and the ticking are together", "After a slip I have gone on, without waiting", "The end goes at the same speed as the beginning"]},
         {"says": "The trumpet of the parade. Everybody behind you!", "tune": {"music": "G4:0.5 G4:0.5 G4 B4 D5 | G5:2 E5:2 | D5 B4 C5 A4 | G4:4", "bpm": 112}}
       ]
@@ -1221,8 +1224,7 @@
         {"says": "This is the bird’s country. The same twos and threes as always: they are only smaller voices.", "show": {"off": true}},
         {"says": "F, G, A, B and C, right up at the top.", "find": {"notes": [77, 79, 81, 83, 84]}},
         {"says": "And the two black ones that you had left up there: G sharp and B flat.", "find": {"notes": [80, 82, 80, 82], "hidden": true}, "hands": {}},
-        {"says": "If a high note comes late, it is not that it wants a stronger push.", "ask": {"ask": "What helps it?", "say": ["To begin blowing a moment before it is due", "To hit the key", "To blow with all my strength"], "why": "The high reeds are tiny, and need calm air that is already on its way."}},
-        {"says": "Hold the last one, thin like a thread.", "blow": {"seconds": 4, "times": 2, "note": 84}},
+        {"says": "Hold the last one, thin like a thread.", "blow": {"seconds": 4, "times": 2, "note": 84}, "help": [{"if": "It comes late", "do": "Begin to blow a moment before it is due. The high reeds are tiny, and need calm air that is already on its way."}]},
         {"says": "Two birds, from one branch to another.", "tune": {"music": "C6 A5 C6 A5 | G5 A5 F5:2 | A5 B5 C6 A5 | G5:2 F5:2", "bpm": 96, "words": ["5", "3", "5", "3", "2", "3", "1", "3", "4", "5", "3", "2", "1"]}}
       ],
       "notes": [80, 81, 82, 83, 84]
@@ -1245,9 +1247,8 @@
       "steps": [
         {"says": "The giant’s house, where you sounded your ship on the first day.", "find": {"notes": [53, 55, 57, 59, 60]}, "hands": {"right": ["f3", "g3", "a3", "b3", "c4"]}},
         {"says": "And its three black keys.", "find": {"notes": [54, 56, 58], "any": true, "hidden": true}},
-        {"says": "Songs hardly ever come down here, but accompaniments do.", "ask": {"ask": "What do the low notes ask of you?", "say": ["Wide air, and time to wake up", "Very quick little puffs", "To press the key harder"], "why": "Their reeds are the longest: they take a moment to begin moving."}},
         {"says": "A chord with a voice of an organ: F, A, C, with 1, 3 and 5.", "show": {"press": ["f3", "a3", "c4"]}, "hands": {"right": ["f3", "g3", "a3", "b3", "c4"]}},
-        {"says": "The giant goes for a walk. Heavy steps, and all the same.", "tune": {"music": "F3 C4 A3 C4 | F3 C4 A3 C4 | G3 A3 B3 G3 | C4:2 F3:2", "bpm": 80}, "hands": {"right": ["f3", "g3", "a3", "b3", "c4"]}}
+        {"says": "The giant goes for a walk. Heavy steps, and all the same.", "tune": {"music": "F3 C4 A3 C4 | F3 C4 A3 C4 | G3 A3 B3 G3 | C4:2 F3:2", "bpm": 80}, "hands": {"right": ["f3", "g3", "a3", "b3", "c4"]}, "help": [{"if": "They take a while to sound", "do": "Their reeds are the longest, and take a moment to begin moving. Give them wide air, and time to wake up."}]}
       ],
       "notes": [53, 54, 55, 56, 57, 58, 59]
     },
@@ -1257,12 +1258,10 @@
       "hands": {"right": ["g4", "a4", "b4", "c5", "d5"]},
       "steps": [
         {"says": "Choose the piece you like best, and not the hardest one.", "check": ["I like it", "I can play it to the end without stopping", "I know how it begins without looking"]},
-        {"says": "To play by heart, learn it in pieces, like the rooms of a house.", "ask": {"ask": "If you forget something in the middle, what saves you?", "say": ["Knowing how to come in at the next room", "Going back to the front door", "Stopping, and saying sorry"], "why": "Practise beginning at each phrase, and not only at the beginning."}},
-        {"says": "Try it with this one. Learn it, and shut your eyes.", "tune": {"music": "D5 B4 G4:2 | C5 A4 A4:2 | B4 C5 D5 B4 | G4:4", "bpm": 92}},
+        {"says": "To play by heart, learn it in pieces, like the rooms of a house, and practise coming in at each one, not only at the front door. Try it with this one: learn it, and shut your eyes.", "tune": {"music": "D5 B4 G4:2 | C5 A4 A4:2 | B4 C5 D5 B4 | G4:4", "bpm": 92}},
         {"says": "Before you begin, in front of people.", "order": [{"says": "I take the water out"}, {"says": "I put the hand in its place"}, {"says": "I hear the beginning in my head"}, {"says": "I breathe in, and play"}, {"says": "I hold the last note, and look at them"}]},
-        {"says": "Something slips in the middle.", "ask": {"ask": "What do you do?", "say": ["I go on, as if nothing had happened", "I make a face", "I begin again"], "why": "Hardly anybody will notice, and nobody will mind. If you make a face, they all do."}},
         {"says": "Today for one person. Another day, for two. And do not forget to bow.", "check": ["I have played for somebody", "I have got to the end", "I have bowed"]},
-        {"says": "The last song of the course says goodbye, as on the first day. Play it as you like.", "tune": {"music": "B4 B4 A4 A4 | G4:4 | D5 C5 B4 A4 | G4:4", "bpm": 80}}
+        {"says": "The last song of the course says goodbye, as on the first day. Play it as you like.", "tune": {"music": "B4 B4 A4 A4 | G4:4 | D5 C5 B4 A4 | G4:4", "bpm": 80}, "help": [{"if": "Something slips in the middle", "do": "Go on, as if nothing had happened. Hardly anybody will notice, and nobody will mind. If you make a face, they all do."}]}
       ]
     }
   ],
