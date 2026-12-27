@@ -1,0 +1,13 @@
+title: Moderato, no. 2
+subtitle: The First Term at the Piano
+composer: Béla Bartók
+collection: With the teacher
+about: Two voices that start and rest together, almost always with different notes. Learn yours alone first, breathe at the end of each slur, and then listen to the other one.
+rights: Written by Béla Bartók (1881–1945) for the piano method of Bartók and Reschofsky, of which nothing else is used here. Copied note by note for this app from The First Term at the Piano (Rózsavölgyi, Budapest, 1929), scanned by the Sibley Music Library, Eastman School of Music, University of Rochester. In the public domain in the European Union and, since 2026, in Spain. The two voices are the two hands of the piano.
+licence: LicenseRef-Public-Domain
+level: 1
+bpm: 96
+beat: 1
+key: C major
+colours: #4a2b22 #c0855a #fbe8bf
+mood: petals

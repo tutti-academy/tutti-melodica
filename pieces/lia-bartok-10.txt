@@ -1,0 +1,15 @@
+title: Folk song, no. 10
+subtitle: The First Term at the Piano
+composer: Béla Bartók
+collection: With the teacher
+about: The piano plays four bars alone: count them, breathe in the fourth and come in. In the second part there is a rest before each note with a line over it: hold that note for its whole length.
+rights: Written by Béla Bartók (1881–1945) for the piano method of Bartók and Reschofsky, of which nothing else is used here. Copied note by note for this app from The First Term at the Piano (Rózsavölgyi, Budapest, 1929), scanned by the Sibley Music Library, Eastman School of Music, University of Rochester. In the public domain in the European Union and, since 2026, in Spain.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 1
+bpm: 72
+beat: 1
+key: F major
+colours: #4a2b22 #c0855a #fbe8bf
+mood: confetti
+with: Piano

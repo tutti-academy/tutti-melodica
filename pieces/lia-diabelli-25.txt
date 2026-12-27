@@ -1,0 +1,15 @@
+title: Allegro in A minor
+subtitle: Melodic Studies, Op. 149 · No. 25
+composer: Anton Diabelli
+collection: With the teacher
+about: The fingers spin like a top and stop on a short note; learn each turn slowly, as if it were one single thing. In the middle you only play E, again and again: there the tongue does the work, and the notes that move are the teacher’s.
+rights: Work in the public domain, by Anton Diabelli (1781–1858): Melodische Übungsstücke op. 149, no. 25, for piano four hands. Edition typeset by Alberto Simões for the Mutopia Project (Mutopia-2013/01/06-558, mutopiaproject.org), licence CC BY-SA 4.0. Changed for this app: the solo is the tune of the pupil's right hand, an octave lower, without the lower of its two voices in bars 9 to 12; the part of the teacher is complete. This version is also CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0).
+licence: CC-BY-SA-4.0
+credits: Sounds: Piano in 162 (Ivy Audio) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 3
+bpm: 76
+beat: 1
+key: A minor
+colours: #6b3a1f #e0a458 #fff0cf
+mood: sparks
+with: Piano

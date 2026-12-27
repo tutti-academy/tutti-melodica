@@ -8,12 +8,13 @@ Open an [issue](https://github.com/tutti-academy/tutti-melodica/issues) and tell
 
 - [ ] **The order** (`teacher/teacher.json`, `course`): it begins with the thumb on G, because that is where the easy songs of the app are, and most books begin on C. Is it a problem in class?
 - [ ] **The fingers** that are given in the advice on each song (`notes`)
-- [ ] **When the thumb passes below** for the first time: is the fourth unit too soon?
+- [ ] **When the thumb passes below** for the first time: is the sixth unit too soon?
 - [ ] **The lessons**: holding it, the tube, the air, taking the water out. Is something said too early, too late or badly?
 
 ## Not there yet
 
-- [ ] More songs with only three, four or five notes, above all with the thumb on C
+- [ ] More songs with the thumb on C: for now it is a unit of Beyer, Diabelli and Reinecke
+- [ ] Pieces for two melodicas, beyond those of Bartók
 - [ ] The fingers written on the score, note by note, in the first songs
 - [ ] The melodica of thirty-seven keys has a few more at the top: they are not in the drawing
 - [ ] Two notes at once, and chords: the app hears only one at a time

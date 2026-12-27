@@ -1,0 +1,15 @@
+title: Pieces for piano four hands, no. 2
+subtitle: Op. 54 · Andante
+composer: Carl Reinecke
+collection: With the teacher
+about: A quiet song with a rest before the last note of the first bar: do not fill it, breathe there. Near the end the teacher repeats one low note very softly; play softly enough to hear it.
+rights: Written by Carl Reinecke (1824–1910): Pieces for piano four hands within the compass of five notes, op. 54. Copied note by note for this app from the edition of Bartholf Senff, Leipzig (plate 187), in the public domain, scanned by the Sibley Music Library, Eastman School of Music, University of Rochester. The pupil has both hands in octaves in the print: here the lower one is played.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 1
+bpm: 76
+beat: 1
+key: F major
+colours: #3b2a55 #a487c0 #ffe3c9
+mood: stars
+with: Piano

@@ -1,0 +1,15 @@
+title: Allegretto in G
+subtitle: Melodic Studies, Op. 149 · No. 9
+composer: Anton Diabelli
+collection: With the teacher
+about: Feel two wide beats in every bar, with three quavers inside each one. Only one black key is waiting for you, C sharp, at the end of the first part. In the last bars the music slows down little by little: listen to the teacher and arrive together.
+rights: Work in the public domain, by Anton Diabelli (1781–1858): Melodische Übungsstücke op. 149, no. 9, for piano four hands. Edition typeset by Alberto Simões for the Mutopia Project (Mutopia-2013/01/06-415, mutopiaproject.org), licence CC BY-SA 4.0. Changed for this app: the solo is the tune of the pupil's right hand, an octave lower; the part of the teacher is complete. This version is also CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0).
+licence: CC-BY-SA-4.0
+credits: Sounds: Piano in 162 (Ivy Audio) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 1
+bpm: 72
+beat: 1.5
+key: G major
+colours: #2f5d3a #a3c98a #fff1c9
+mood: petals
+with: Piano

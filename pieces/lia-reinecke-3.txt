@@ -1,0 +1,15 @@
+title: Pieces for piano four hands, no. 3
+subtitle: Op. 54 · Allegretto, quasi Andantino
+composer: Carl Reinecke
+collection: With the teacher
+about: Each bar has two swings of three. At the C sharp with a fermata, wait with the teacher and breathe; after the repeat the teacher sings first and you answer.
+rights: Written by Carl Reinecke (1824–1910): Pieces for piano four hands within the compass of five notes, op. 54. Copied note by note for this app from the edition of Bartholf Senff, Leipzig (plate 187), in the public domain, scanned by the Sibley Music Library, Eastman School of Music, University of Rochester. The pupil has both hands in octaves in the print: here the lower one is played.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 2
+bpm: 56
+beat: 1.5
+key: F major
+colours: #3b2a55 #a487c0 #ffe3c9
+mood: petals
+with: Piano

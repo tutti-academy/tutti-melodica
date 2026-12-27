@@ -1,0 +1,15 @@
+title: For three hands, no. 2
+subtitle: Op. 101 · Theme and variations 1 to 4
+composer: Ferdinand Beyer
+collection: With the teacher
+about: The whole tune is made with three notes, G, A and B, and the teacher rocks it from below. The beat is always the same, but you count in four, then in three and at the end in two.
+rights: Written by Ferdinand Beyer (1803 or 1806–1863) for his piano school op. 101, with a part for the pupil and two hands for the teacher. Copied note by note for this app from the edition of Universal-Edition, Vienna (No. 167), in the public domain, scanned by the Internet Archive.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 1
+bpm: 96
+beat: 1
+key: G major
+colours: #24435c #7fb0c4 #ffe7b5
+mood: fireflies
+with: Piano
