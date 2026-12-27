@@ -1,0 +1,665 @@
+{
+  "name": "Lía",
+  "says": "A small piano that you blow. Five fingers, five keys, and you are already playing.",
+  "voice": {
+    "who": "woman",
+    "pitch": 1.12
+  },
+  "instrument": {
+    "id": "melodica",
+    "name": "Melodica",
+    "title": "Melodica",
+    "low": 53,
+    "high": 84,
+    "board": {
+      "size": [860, 226],
+      "parts": [
+        {"id": "box", "at": [0, 0, 860, 226], "look": "body", "round": 0.14},
+        {"id": "f3", "at": [12, 40, 44, 170], "look": "white", "round": 0.12},
+        {"id": "g3", "at": [56, 40, 44, 170], "look": "white", "round": 0.12},
+        {"id": "a3", "at": [100, 40, 44, 170], "look": "white", "round": 0.12},
+        {"id": "b3", "at": [144, 40, 44, 170], "look": "white", "round": 0.12},
+        {"id": "c4", "at": [188, 40, 44, 170], "look": "white", "round": 0.12},
+        {"id": "d4", "at": [232, 40, 44, 170], "look": "white", "round": 0.12},
+        {"id": "e4", "at": [276, 40, 44, 170], "look": "white", "round": 0.12},
+        {"id": "f4", "at": [320, 40, 44, 170], "look": "white", "round": 0.12},
+        {"id": "g4", "at": [364, 40, 44, 170], "look": "white", "round": 0.12},
+        {"id": "a4", "at": [408, 40, 44, 170], "look": "white", "round": 0.12},
+        {"id": "b4", "at": [452, 40, 44, 170], "look": "white", "round": 0.12},
+        {"id": "c5", "at": [496, 40, 44, 170], "look": "white", "round": 0.12},
+        {"id": "d5", "at": [540, 40, 44, 170], "look": "white", "round": 0.12},
+        {"id": "e5", "at": [584, 40, 44, 170], "look": "white", "round": 0.12},
+        {"id": "f5", "at": [628, 40, 44, 170], "look": "white", "round": 0.12},
+        {"id": "g5", "at": [672, 40, 44, 170], "look": "white", "round": 0.12},
+        {"id": "a5", "at": [716, 40, 44, 170], "look": "white", "round": 0.12},
+        {"id": "b5", "at": [760, 40, 44, 170], "look": "white", "round": 0.12},
+        {"id": "c6", "at": [804, 40, 44, 170], "look": "white", "round": 0.12},
+        {"id": "fs3", "at": [42, 40, 28, 104], "look": "black", "round": 0.15},
+        {"id": "gs3", "at": [86, 40, 28, 104], "look": "black", "round": 0.15},
+        {"id": "bb3", "at": [130, 40, 28, 104], "look": "black", "round": 0.15},
+        {"id": "cs4", "at": [218, 40, 28, 104], "look": "black", "round": 0.15},
+        {"id": "eb4", "at": [262, 40, 28, 104], "look": "black", "round": 0.15},
+        {"id": "fs4", "at": [350, 40, 28, 104], "look": "black", "round": 0.15},
+        {"id": "gs4", "at": [394, 40, 28, 104], "look": "black", "round": 0.15},
+        {"id": "bb4", "at": [438, 40, 28, 104], "look": "black", "round": 0.15},
+        {"id": "cs5", "at": [526, 40, 28, 104], "look": "black", "round": 0.15},
+        {"id": "eb5", "at": [570, 40, 28, 104], "look": "black", "round": 0.15},
+        {"id": "fs5", "at": [658, 40, 28, 104], "look": "black", "round": 0.15},
+        {"id": "gs5", "at": [702, 40, 28, 104], "look": "black", "round": 0.15},
+        {"id": "bb5", "at": [746, 40, 28, 104], "look": "black", "round": 0.15}
+      ]
+    },
+    "positions": [
+      {
+        "notes": [53],
+        "press": ["f3"],
+        "says": "White, just before the group of three black keys."
+      },
+      {
+        "notes": [54],
+        "press": ["fs3"],
+        "says": "The first of the group of three black keys. It is also called G flat."
+      },
+      {
+        "notes": [55],
+        "press": ["g3"],
+        "says": "White, between the first and the second of the three black keys."
+      },
+      {
+        "notes": [56],
+        "press": ["gs3"],
+        "says": "The one in the middle of the three black keys. It is also called A flat."
+      },
+      {
+        "notes": [57],
+        "press": ["a3"],
+        "says": "White, between the second and the third of the three black keys."
+      },
+      {
+        "notes": [58],
+        "press": ["bb3"],
+        "says": "The last of the three black keys. It is also called A sharp."
+      },
+      {
+        "notes": [59],
+        "press": ["b3"],
+        "says": "White, just after the group of three black keys."
+      },
+      {
+        "notes": [60],
+        "press": ["c4"],
+        "says": "White, just before the group of two black keys."
+      },
+      {
+        "notes": [61],
+        "press": ["cs4"],
+        "says": "The first of the group of two black keys. It is also called D flat."
+      },
+      {
+        "notes": [62],
+        "press": ["d4"],
+        "says": "White, between the two black keys: the easiest one to find."
+      },
+      {
+        "notes": [63],
+        "press": ["eb4"],
+        "says": "The second of the group of two black keys. It is also called D sharp."
+      },
+      {
+        "notes": [64],
+        "press": ["e4"],
+        "says": "White, just after the group of two black keys."
+      },
+      {
+        "notes": [65],
+        "press": ["f4"],
+        "says": "White, just before the group of three black keys."
+      },
+      {
+        "notes": [66],
+        "press": ["fs4"],
+        "says": "The first of the group of three black keys. It is also called G flat."
+      },
+      {
+        "notes": [67],
+        "press": ["g4"],
+        "says": "White, between the first and the second of the three black keys."
+      },
+      {
+        "notes": [68],
+        "press": ["gs4"],
+        "says": "The one in the middle of the three black keys. It is also called A flat."
+      },
+      {
+        "notes": [69],
+        "press": ["a4"],
+        "says": "White, between the second and the third of the three black keys."
+      },
+      {
+        "notes": [70],
+        "press": ["bb4"],
+        "says": "The last of the three black keys. It is also called A sharp."
+      },
+      {
+        "notes": [71],
+        "press": ["b4"],
+        "says": "White, just after the group of three black keys."
+      },
+      {
+        "notes": [72],
+        "press": ["c5"],
+        "says": "White, just before the group of two black keys."
+      },
+      {
+        "notes": [73],
+        "press": ["cs5"],
+        "says": "The first of the group of two black keys. It is also called D flat."
+      },
+      {
+        "notes": [74],
+        "press": ["d5"],
+        "says": "White, between the two black keys: the easiest one to find."
+      },
+      {
+        "notes": [75],
+        "press": ["eb5"],
+        "says": "The second of the group of two black keys. It is also called D sharp."
+      },
+      {
+        "notes": [76],
+        "press": ["e5"],
+        "says": "White, just after the group of two black keys."
+      },
+      {
+        "notes": [77],
+        "press": ["f5"],
+        "says": "White, just before the group of three black keys."
+      },
+      {
+        "notes": [78],
+        "press": ["fs5"],
+        "says": "The first of the group of three black keys. It is also called G flat."
+      },
+      {
+        "notes": [79],
+        "press": ["g5"],
+        "says": "White, between the first and the second of the three black keys."
+      },
+      {
+        "notes": [80],
+        "press": ["gs5"],
+        "says": "The one in the middle of the three black keys. It is also called A flat."
+      },
+      {
+        "notes": [81],
+        "press": ["a5"],
+        "says": "White, between the second and the third of the three black keys."
+      },
+      {
+        "notes": [82],
+        "press": ["bb5"],
+        "says": "The last of the three black keys. It is also called A sharp."
+      },
+      {
+        "notes": [83],
+        "press": ["b5"],
+        "says": "White, just after the group of three black keys."
+      },
+      {
+        "notes": [84],
+        "press": ["c6"],
+        "says": "White, just before the group of two black keys."
+      }
+    ],
+    "tones": [
+      {
+        "midi": 55,
+        "at": 0.2,
+        "loop": [0.6, 1.7989936],
+        "atk": 0.02
+      },
+      {
+        "midi": 60,
+        "at": 2.4,
+        "loop": [0.6, 1.8001885],
+        "atk": 0.02
+      },
+      {
+        "midi": 65,
+        "at": 4.6,
+        "loop": [0.6, 1.7997885],
+        "atk": 0.02
+      },
+      {
+        "midi": 70,
+        "at": 6.8,
+        "loop": [0.6, 1.7991494],
+        "atk": 0.02
+      },
+      {
+        "midi": 75,
+        "at": 9.0,
+        "loop": [0.6, 1.8004745],
+        "atk": 0.02
+      },
+      {
+        "midi": 81,
+        "at": 11.2,
+        "loop": [0.6, 1.8],
+        "atk": 0.02
+      }
+    ]
+  },
+  "places": {
+    "face": [0.0, 0.0, 100.0],
+    "a": [23.962, 42.808, 51.917],
+    "e": [23.962, 42.808, 51.917],
+    "o": [23.962, 42.808, 51.917],
+    "happy": [23.962, 42.808, 51.917],
+    "lids": [31.949, 34.247, 39.936],
+    "eyes": [27.955, 28.539, 47.923],
+    "hold": [0.0, 0.0, 100.0],
+    "hold.head": [24.766, 0.445, 50.418],
+    "hold2": [39.474, 20.349, 23.026],
+    "play": [0.0, 0.0, 100.0],
+    "clap": [0.0, 0.0, 100.0],
+    "clap.head": [24.766, 0.534, 50.418],
+    "mind": [0.0, 0.0, 100.0],
+    "mind.head": [24.665, 0.445, 50.67]
+  },
+  "course": [
+    {
+      "id": "under-the-hand",
+      "level": 1,
+      "title": "Five notes under the hand",
+      "aim": "You will play your first tunes with five fingers and five keys, without moving the hand.",
+      "listen": "That the air does not stop between one note and the next.",
+      "sound": ["x.long.G.major.5.tongued"],
+      "technique": ["x.scale.G.major.5.legato"],
+      "studies": ["una-nota"],
+      "works": ["tres-notas", "corderito", "cucu", "abejita", "santos-faciles"],
+      "lessons": ["meet-the-melodica", "the-hand", "five-keys", "the-air", "empty-it"]
+    },
+    {
+      "id": "open-the-hand",
+      "level": 1,
+      "title": "One note more",
+      "aim": "Your hand will open to reach E, and close again without looking.",
+      "listen": "That the note one stretches for is not louder than the others.",
+      "sound": ["x.long.A.minor.5.tongued"],
+      "technique": ["x.scale.A.minor.5.legato"],
+      "studies": [],
+      "works": ["gato-tejado", "lavanda", "trencito-suabo", "nick-nack", "oh-susana"],
+      "lessons": ["high-e"]
+    },
+    {
+      "id": "b-flat",
+      "level": 1,
+      "title": "The first black key",
+      "aim": "You will play in F major, with B flat under the fourth finger.",
+      "listen": "That the black key sounds as calm as the white ones.",
+      "sound": ["x.long.F.major.5.tongued"],
+      "technique": ["x.scale.F.major.5.legato"],
+      "studies": [],
+      "works": ["hansel-gretel", "hans", "patitos", "atardecer", "chinche"],
+      "lessons": ["f-and-b-flat"]
+    },
+    {
+      "id": "thumb-under",
+      "level": 1,
+      "title": "The thumb passes below",
+      "aim": "You will play tunes that do not fit under one hand, and nobody will hear where you move it.",
+      "listen": "That there is no bump when the thumb passes.",
+      "sound": ["x.swell.G.major.5.tongued"],
+      "technique": ["x.scale.D.minorpent.1.legato", "x.arpeggio.D.minor.1.legato"],
+      "studies": [],
+      "works": ["hator", "granja-pepito", "duende", "arirang", "farolillo"],
+      "lessons": ["e-and-d"]
+    },
+    {
+      "id": "f-sharp",
+      "level": 1,
+      "title": "F sharp",
+      "aim": "You will play in G major, the key of half of the songs in the world.",
+      "listen": "That F sharp arrives on time, and not after looking for it.",
+      "sound": ["x.long.E.minor.1.tongued"],
+      "technique": ["x.scale.D.pentatonic.1.legato", "x.arpeggio.D.major.1.legato"],
+      "studies": [],
+      "works": ["claro-de-luna", "avinon", "aranita", "martinillo", "cumpleanos"],
+      "lessons": ["f-sharp"]
+    },
+    {
+      "id": "eight-notes",
+      "level": 2,
+      "title": "A whole octave",
+      "aim": "You will play the scale of G from one end to the other, and the famous tunes that need it.",
+      "listen": "That the eight notes are like the beads of one necklace.",
+      "sound": ["x.long.G.major.1.tongued"],
+      "technique": ["x.scale.G.major.1.legato", "x.arpeggio.G.major.1.legato"],
+      "studies": [],
+      "works": ["estrellita", "oda-alegria", "largo-nuevo-mundo", "jingle-bells", "montana-vendra"],
+      "lessons": ["high-f-and-g"]
+    },
+    {
+      "id": "c-sharp",
+      "level": 2,
+      "title": "Two sharps",
+      "aim": "You will play in D major, with a black key in each group.",
+      "listen": "That your hand goes in towards the black keys and does not jump.",
+      "sound": ["x.long.D.major.1.tongued"],
+      "technique": ["x.scale.D.major.1.legato", "x.thirds.D.major.1.legato"],
+      "studies": [],
+      "works": ["todos-los-anos", "o-du-frohliche", "copo", "ratoncito"],
+      "lessons": ["c-sharp"]
+    },
+    {
+      "id": "c-major",
+      "level": 2,
+      "title": "Everything white",
+      "aim": "You will play in C major, from the low C up.",
+      "listen": "That the low notes are not drowned: they want a little more air.",
+      "sound": ["x.swell.C.major.5.tongued"],
+      "technique": ["x.scale.C.major.5.legato", "x.thirds.F.major.1.legato"],
+      "studies": [],
+      "works": ["aguas-tyne", "pensamientos", "boda-mairi"],
+      "lessons": ["middle-c"]
+    },
+    {
+      "id": "minor",
+      "level": 3,
+      "title": "Tunes in minor",
+      "aim": "You will play in G minor, with B flat and E flat, and hear why it sounds sad or mysterious.",
+      "listen": "That the air follows the story: more where it grows, less where it ends.",
+      "sound": ["x.long.G.minor.1.tongued"],
+      "technique": ["x.scale.G.minor.1.legato", "x.arpeggio.G.minor.1.legato"],
+      "studies": [],
+      "works": ["bella-ciao", "maria-espinos", "hevenu", "reyes-magos-marcha", "korobushka"],
+      "lessons": ["e-flat"]
+    },
+    {
+      "id": "g-sharp",
+      "level": 3,
+      "title": "The twelve notes",
+      "aim": "You will go through all the keys, black and white, without leaving out any.",
+      "listen": "That going up by semitones sounds like a ramp, and not like a stair.",
+      "sound": ["x.semitones.G.chromatic.1.legato"],
+      "technique": ["x.scale.E.major.1.legato", "x.arpeggio.E.major.1.legato"],
+      "studies": [],
+      "works": ["cae-la-nieve", "aloha-oe", "llego-mayo"],
+      "lessons": ["g-sharp"]
+    },
+    {
+      "id": "two-octaves",
+      "level": 3,
+      "title": "Further to the right",
+      "aim": "You will play songs that go through nearly all the keyboard.",
+      "listen": "That the tune goes on singing while the hand travels.",
+      "sound": ["x.long.A.minor.1.tongued"],
+      "technique": ["x.scale.A.minor.1.legato", "x.thirds.G.major.1.legato"],
+      "studies": [],
+      "works": ["comadreja", "noche-de-paz", "scotland-brave", "londonderry", "canon-pachelbel"],
+      "lessons": ["the-top"]
+    },
+    {
+      "id": "on-stage",
+      "level": 3,
+      "title": "For an audience",
+      "aim": "You will play a famous piece from beginning to end in front of somebody.",
+      "listen": "That a slip does not stop you: nobody notices it if the music goes on.",
+      "sound": ["x.semitones.D.chromatic.1.legato"],
+      "technique": ["x.scale.A.harmonic.1.legato", "x.turns.G.major.1.legato"],
+      "studies": [],
+      "works": ["wellerman", "when-the-saints", "cucaracha", "para-elisa", "jesus-alegria"],
+      "lessons": ["the-bottom"]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "meet-the-melodica",
+      "title": "A piano that breathes",
+      "steps": [
+        {
+          "says": "It has the keys of a piano and the lungs of a wind instrument: if you do not blow, nothing sounds, and if you do not press a key, neither."
+        },
+        {
+          "says": "With the short mouthpiece you hold it up, with the left hand through the strap behind, and play with the right one."
+        },
+        {
+          "says": "With the long tube you leave it on the table and see the keys. To begin it is the most comfortable way."
+        }
+      ]
+    },
+    {
+      "id": "the-hand",
+      "title": "The hand, and its numbers",
+      "steps": [
+        {
+          "says": "Let the arm hang, and then bring the hand to the keys as it is: round, as if it held an orange. Play with the tips."
+        },
+        {
+          "says": "The fingers have numbers: the thumb is 1, the index 2, the middle 3, the ring 4 and the little one 5. I will often speak to you in numbers."
+        }
+      ]
+    },
+    {
+      "id": "five-keys",
+      "title": "Five keys: G, A, B, C and D",
+      "steps": [
+        {
+          "says": "Black keys go in groups of two and of three. They are the map: look at them and you will never get lost."
+        },
+        {
+          "says": "Thumb on G, and the others each on the next white key. The hand stays there: every tune of this unit fits under it."
+        }
+      ],
+      "notes": [67, 69, 71, 72, 74]
+    },
+    {
+      "id": "the-air",
+      "title": "The air makes the music",
+      "steps": [
+        {
+          "says": "Blow softly and always the same, as if you misted a window. Louder air is a louder note: that is how one sings with it."
+        },
+        {
+          "says": "To repeat a note there is no need to lift the finger: say “too, too, too” without voice, and the tongue cuts the air."
+        }
+      ]
+    },
+    {
+      "id": "empty-it",
+      "title": "Before you put it away",
+      "steps": [
+        {
+          "says": "Water gathers inside. Press the button at the end without pressing any key, and blow until it comes out. Put a cloth below!"
+        },
+        {
+          "says": "Wash the mouthpiece and the tube with water now and then, and let them dry in the open. And do not lend them to be blown: each one, their own."
+        }
+      ]
+    },
+    {
+      "id": "high-e",
+      "title": "The hand opens: E",
+      "steps": [
+        {
+          "says": "Six notes and five fingers. The hand opens a little, as a fan, and closes again as soon as it can."
+        }
+      ],
+      "notes": [76]
+    },
+    {
+      "id": "f-and-b-flat",
+      "title": "F, and the first black key: B flat",
+      "steps": [
+        {
+          "says": "Thumb on F. Then the fourth finger falls by itself on a black key, B flat: the longer fingers go well on the black ones."
+        }
+      ],
+      "notes": [65, 70]
+    },
+    {
+      "id": "e-and-d",
+      "title": "The thumb passes below: E and D",
+      "steps": [
+        {
+          "says": "To go further than five notes, the thumb passes under the third finger and begins again on the other side."
+        },
+        {
+          "says": "Try it without blowing: 1, 2, 3 and, below, 1 again. The hand does not turn: only the thumb travels."
+        }
+      ],
+      "notes": [64, 62]
+    },
+    {
+      "id": "f-sharp",
+      "title": "F sharp",
+      "steps": [
+        {
+          "says": "To reach a black key, move the hand a little towards the back of the keys, and do not stretch the finger."
+        }
+      ],
+      "notes": [66]
+    },
+    {
+      "id": "high-f-and-g",
+      "title": "High F, F sharp and G",
+      "steps": [
+        {
+          "says": "Everything is repeated: the same drawing of black and white keys, a little further on. If you know one G, you know them all."
+        }
+      ],
+      "notes": [77, 78, 79]
+    },
+    {
+      "id": "c-sharp",
+      "title": "C sharp, high and low",
+      "notes": [73, 61]
+    },
+    {
+      "id": "middle-c",
+      "title": "Low C",
+      "steps": [
+        {
+          "says": "With it you have the whole scale of C: eight white keys, 1, 2, 3 and, passing the thumb, 1, 2, 3, 4, 5."
+        }
+      ],
+      "notes": [60]
+    },
+    {
+      "id": "e-flat",
+      "title": "E flat, high and low",
+      "notes": [75, 63]
+    },
+    {
+      "id": "g-sharp",
+      "title": "G sharp",
+      "steps": [
+        {
+          "says": "With it you know the twelve notes that exist. All the music you have ever heard is made with them."
+        }
+      ],
+      "notes": [68]
+    },
+    {
+      "id": "the-top",
+      "title": "The keys on the right",
+      "steps": [
+        {
+          "says": "The high ones ask for a bit less air than the low ones. If they come out late, blow a moment before."
+        }
+      ],
+      "notes": [80, 81, 82, 83, 84]
+    },
+    {
+      "id": "the-bottom",
+      "title": "The keys on the left",
+      "steps": [
+        {
+          "says": "Songs hardly ever go down here, but it is a good place for inventing: press two or three at once, and you have a chord."
+        }
+      ],
+      "notes": [53, 54, 55, 56, 57, 58, 59]
+    }
+  ],
+  "notes": {
+    "una-nota": "All of it is one key, B, with the third finger. The tongue makes the rhythm.",
+    "tres-notas": "B, A, G: fingers 3, 2 and 1.",
+    "corderito": "It begins 3, 2, 1, 2. The hand does not move from its place in the whole tune.",
+    "cucu": "The cuckoo is fingers 5 and 3. Light, as if it were far away.",
+    "abejita": "It begins with the little finger. Breathe in the rests of bars 6 and 8.",
+    "santos-faciles": "It goes in with 1, 3, 4 and 5, and the 5 holds four beats: keep the air alive.",
+    "gato-tejado": "Thumb on A, and the whole song is under your hand.",
+    "lavanda": "G and E, in bar 7: open the hand from the thumb to the little finger.",
+    "trencito-suabo": "Many notes repeat: the tongue does it, and the finger stays down.",
+    "nick-nack": "Bar 7 comes down from E key by key. Open the hand before you get there.",
+    "oh-susana": "The two short notes of the beginning lead to the B: light.",
+    "hansel-gretel": "Thumb on F. In bar 5, fingers 5, 3 and 4: C, A, B flat.",
+    "hans": "It begins 5, 3, 3 and goes on 4, 2, 2. Thumb on F.",
+    "patitos": "The first five notes are the five fingers, from thumb to little finger.",
+    "atardecer": "It is a round: when you know it, let a friend begin a little later.",
+    "chinche": "Repeated notes, with the tongue. The finger does not drum on the key.",
+    "hator": "A Basque Christmas song, all on white keys.",
+    "granja-pepito": "Thumb on D: G is for the fourth finger. For B, open the hand.",
+    "duende": "In bar 5, G and D are thumb and little finger, as in the first unit.",
+    "arirang": "It begins with the thumb on D. Look for where to take it up to G, and write it down.",
+    "farolillo": "It begins on low D and goes up to G: the thumb can play both.",
+    "claro-de-luna": "F sharp comes in bar 13, on the way down to E.",
+    "avinon": "Bar 8, with the thumb on D: fingers 3, 4, 5 and 1.",
+    "aranita": "The spider climbs in bars 9 and 10: B, C, D.",
+    "martinillo": "Bar 7 touches E for a moment: the hand opens and closes.",
+    "cumpleanos": "The leap of bar 9 is an octave: thumb and little finger, with the hand wide open.",
+    "estrellita": "It begins with G and D, thumb and little finger. For E, open the hand.",
+    "oda-alegria": "The first eight bars fit under the hand, from G to D.",
+    "largo-nuevo-mundo": "Very slow: here it is the air that plays. Let each phrase grow and rest.",
+    "jingle-bells": "In bar 5 the hand opens from D to B, and then closes key by key.",
+    "montana-vendra": "Four equal notes in bar 5: too, too, too, too, and the finger still.",
+    "todos-los-anos": "C sharp is in bar 8, coming down from D.",
+    "o-du-frohliche": "C sharp goes up to D in bar 8, and down to B in bar 9.",
+    "copo": "D, C sharp, B, in bar 10: white, black, white, side by side.",
+    "ratoncito": "The mouse runs from F sharp to D in bar 5: decide where the thumb passes.",
+    "aguas-tyne": "All on white keys, and slow. Join the notes with the air.",
+    "pensamientos": "Bar 8 goes down to low C, and all of it is on white keys.",
+    "boda-mairi": "Low C only passes by, in bar 11. Do not run towards it.",
+    "bella-ciao": "Only two black keys: B flat all the time, and E flat at the top, in bar 9.",
+    "maria-espinos": "The E flat of bar 7 is short, and goes back to D at once.",
+    "hevenu": "G, B flat, D and high G: the hand climbs with the tune up to bar 7.",
+    "reyes-magos-marcha": "It is a march: the short notes go very near the next one.",
+    "korobushka": "Three equal notes and a step up: bar 5, and again bar 7.",
+    "cae-la-nieve": "A, G sharp, A, in bar 9: two keys that touch each other.",
+    "aloha-oe": "The G sharp of bar 8 is only a wave between two As.",
+    "llego-mayo": "Light, in three. The first note of each bar is the one that steps on the ground.",
+    "comadreja": "The “pop” is the high E of bar 11: give it a surprise.",
+    "noche-de-paz": "High A in bar 9, held: a little air, but without stopping.",
+    "scotland-brave": "Bar 6 is a chord undone: F, A, C. Take the hand with you, in one piece.",
+    "londonderry": "Blow a little more as it goes up, and a little less as it comes down.",
+    "canon-pachelbel": "Long notes at the beginning: change the key without cutting the air.",
+    "wellerman": "A song of the sea: strong steps, and do not hurry.",
+    "when-the-saints": "Breathe in the rest of bar 6, which comes back in bar 8.",
+    "cucaracha": "Three short notes and a leap. The three, with the tongue.",
+    "para-elisa": "It was born on a piano, so it fits. E and D sharp, with fingers 5 and 4.",
+    "jesus-alegria": "It hardly ever stops. Decide where to breathe, and write it with the pencil."
+  },
+  "words": {
+    "first": [
+      "Hello! Tube in its place, hand round, and we begin.",
+      "How nice that you are here! What shall we make sound today?",
+      "Come in, come in! Shoulders down and a deep breath."
+    ],
+    "lesson": ["First I have something to show you: {0}."],
+    "rest": [
+      "Finished! Take the water out of it, and see you tomorrow.",
+      "That is all for today. You can go on by yourself, if you feel like it."
+    ],
+    "good": ["Oh, how well it sounds!", "That one is yours now."],
+    "lost": ["Nothing happens. Slower, and the fingers find the way."],
+    "work": ["And now, a song!", "Enough of scales. Let us play."],
+    "friend": ["One of yours to finish, just for fun."]
+  },
+  "rules": {
+    "tasks": 1,
+    "share": {
+      "friend": 2
+    }
+  }
+}

@@ -1,0 +1,21 @@
+# This page says who the library is. The lines that begin with # are explanations: the program does not read them.
+# To make a library of your own, do not copy this page (its id is taken): python library.py new my-library
+
+# Never changes: the progress of the people who practise with it hangs from it.
+id: tuttimelodic
+
+name: Tutti Melodica
+about: Lía, who teaches the melodica, with her course: from five keys under the hand to the whole keyboard.
+
+# Who answers for it, and where to write if something is wrong
+by: Tutti Academy
+contact: https://github.com/tutti-academy/tutti-melodica/issues
+
+# The language of the texts
+language: en
+
+# The licence of what does not say another
+licence: GPL-3.0-only
+
+# The instrument of the pieces that do not say another
+instrument: Melodica
