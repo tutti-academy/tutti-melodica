@@ -953,6 +953,280 @@
       ]
     }
   ],
+  "exams": [
+    {
+      "id": "my-melodica",
+      "title": "Your melodica",
+      "says": "The keys, the air, and how it is looked after",
+      "level": 1,
+      "questions": [
+        {
+          "ask": "What sounds inside a melodica?",
+          "say": ["Small metal reeds that the air moves", "Strings struck by hammers", "A loudspeaker", "Pipes like those of an organ"],
+          "why": "There is one for each key."
+        },
+        {
+          "ask": "Which of these is a relative of the melodica?",
+          "say": ["The accordion", "The piano", "The violin", "The trumpet"],
+          "why": "Also the harmonica: all three sound with reeds and air."
+        },
+        {
+          "ask": "You press a key without blowing. What happens?",
+          "say": ["Nothing sounds", "It sounds softly", "It sounds for a moment"],
+          "why": "The key only opens the way: the sound is made by the air."
+        },
+        {
+          "ask": "How is it played louder?",
+          "say": ["Blowing with more air", "Pressing the key harder", "Pressing two keys", "Lifting the hand"],
+          "why": "It is not a piano: the finger does not change the sound."
+        },
+        {
+          "ask": "How do you repeat the same note?",
+          "say": ["With the tongue, without lifting the finger", "Letting go of the tube", "With another finger each time", "Blowing harder"],
+          "why": "The tongue says “doo” again, and the finger does not notice."
+        },
+        {
+          "ask": "Which finger is number 1?",
+          "say": ["The thumb", "The index", "The little finger", "The middle one"],
+          "why": "From 1 to 5, from the thumb to the little finger, as in the piano."
+        },
+        {
+          "ask": "Where is C?",
+          "say": ["Just before a group of two black keys", "Just before a group of three black keys", "Between two black keys", "It is a black key"],
+          "why": "Find the groups of two, and you will have every C."
+        },
+        {
+          "ask": "Where is F?",
+          "say": ["Just before a group of three black keys", "Just before a group of two black keys", "In the middle of the three black keys", "It is the last key"],
+          "why": "C goes before the two, and F before the three."
+        },
+        {
+          "ask": "Between which notes is there no black key?",
+          "say": ["Between E and F", "Between C and D", "Between F and G", "Between G and A"],
+          "why": "Nor between B and C. They are already a semitone apart."
+        },
+        {
+          "ask": "How many black keys are there in an octave?",
+          "say": ["Five", "Seven", "Six", "Four"],
+          "why": "Two and three. With the seven white ones, twelve notes."
+        },
+        {
+          "ask": "What is the black key after F called?",
+          "say": ["F sharp, or G flat", "F flat", "G sharp", "E sharp"],
+          "why": "Each black key has two names: that of the neighbour below, sharp, and that of the one above, flat."
+        },
+        {
+          "ask": "How do you get further along the keys without a gap?",
+          "say": ["The thumb passes below the other fingers", "The whole hand leaps", "With a finger only", "Stopping to breathe"],
+          "why": "It gets ready before its turn comes."
+        },
+        {
+          "ask": "What is the button at the end for?",
+          "say": ["To let out the water: press it and blow", "To change the instrument", "To play louder", "To turn it off"],
+          "why": "Your breath leaves water inside. Take it out before putting it away."
+        },
+        {
+          "ask": "What is the long tube good for?",
+          "say": ["To play with it on the table, seeing the keys", "To sound higher", "To need less air", "So that two may play"],
+          "why": "And the tube is yours: it is not shared."
+        }
+      ]
+    },
+    {
+      "id": "tunes",
+      "title": "Famous beginnings",
+      "says": "The first bars of tunes that everybody knows, to read without playing them",
+      "level": 2,
+      "questions": [
+        {
+          "ask": "What tune begins like this? Read it in your head.",
+          "say": ["Ode to Joy", "Twinkle, Twinkle, Little Star", "Mary Had a Little Lamb", "Jingle Bells"],
+          "why": "It goes by steps, up and down, without a single leap.",
+          "music": "B4 B4 C5 D5 | D5 C5 B4 A4 | G4 G4 A4 B4 | B4:1.5 A4:0.5 A4:2",
+          "key": 1,
+          "meter": [4, 4],
+          "bpm": 112
+        },
+        {
+          "ask": "What tune begins like this? Read it in your head.",
+          "say": ["Twinkle, Twinkle, Little Star", "Ode to Joy", "Frère Jacques", "London Bridge"],
+          "why": "The leap of a fifth, from G to D, gives it away.",
+          "music": "G4 G4 D5 D5 | E5 E5 D5:2 | C5 C5 B4 B4 | A4 A4 G4:2",
+          "key": 1,
+          "meter": [4, 4],
+          "bpm": 104
+        },
+        {
+          "ask": "What tune begins like this? Read it in your head.",
+          "say": ["Frère Jacques", "Mary Had a Little Lamb", "Twinkle, Twinkle, Little Star", "When the Saints Go Marching In"],
+          "why": "Each little idea is said twice: that is why it works as a canon.",
+          "music": "G4 A4 B4 G4 | G4 A4 B4 G4 | B4 C5 D5:2 | B4 C5 D5:2",
+          "key": 1,
+          "meter": [4, 4],
+          "bpm": 112
+        },
+        {
+          "ask": "What tune begins like this? Read it in your head.",
+          "say": ["Greensleeves", "Silent Night", "Minuet in G, from the notebook of Anna Magdalena Bach", "Amazing Grace"],
+          "why": "Six-eight, in minor, with the lilt of a dotted quaver.",
+          "music": "E4:0.5 | G4 A4:0.5 B4:0.75 C#5:0.25 B4:0.5 | A4 F#4:0.5 D4:0.75 E4:0.25 F#4:0.5",
+          "key": 1,
+          "meter": [6, 8],
+          "bpm": 80
+        },
+        {
+          "ask": "What tune begins like this? Read it in your head.",
+          "say": ["Minuet in G, from the notebook of Anna Magdalena Bach", "Amazing Grace", "Happy Birthday", "Greensleeves"],
+          "why": "A long note and four quavers that climb back to it: a dance in three.",
+          "music": "D5 G4:0.5 A4:0.5 B4:0.5 C5:0.5 | D5 G4 G4 | E5 C5:0.5 D5:0.5 E5:0.5 F#5:0.5 | G5 G4 G4",
+          "key": 1,
+          "meter": [3, 4],
+          "bpm": 116
+        },
+        {
+          "ask": "What tune begins like this? Read it in your head.",
+          "say": ["Jingle Bells", "Mary Had a Little Lamb", "Ode to Joy", "When the Saints Go Marching In"],
+          "why": "The same note three times, and again: the bells of the horse.",
+          "music": "B4 B4 B4:2 | B4 B4 B4:2 | B4 D5 G4:1.5 A4:0.5 | B4:4",
+          "key": 1,
+          "meter": [4, 4],
+          "bpm": 132
+        },
+        {
+          "ask": "What tune begins like this? Read it in your head.",
+          "say": ["When the Saints Go Marching In", "Frère Jacques", "London Bridge", "Ode to Joy"],
+          "why": "It begins after a rest, and climbs to the long note.",
+          "music": "r G4 B4 C5 | D5:4 | r G4 B4 C5 | D5:4",
+          "key": 1,
+          "meter": [4, 4],
+          "bpm": 132
+        },
+        {
+          "ask": "What tune begins like this? Read it in your head.",
+          "say": ["Silent Night", "Greensleeves", "Amazing Grace", "Happy Birthday"],
+          "why": "A dotted quaver that rocks, as a cradle.",
+          "music": "D5:0.75 E5:0.25 D5:0.5 B4:1.5 | D5:0.75 E5:0.25 D5:0.5 B4:1.5 | A5 A5:0.5 F#5:1.5",
+          "key": 1,
+          "meter": [6, 8],
+          "bpm": 66
+        },
+        {
+          "ask": "What tune begins like this? Read it in your head.",
+          "say": ["Happy Birthday", "Amazing Grace", "Minuet in G, from the notebook of Anna Magdalena Bach", "Silent Night"],
+          "why": "Two quick notes before the first bar, as in “happy”.",
+          "music": "D4:0.75 D4:0.25 | E4 D4 G4 | F#4:2 D4:0.75 D4:0.25 | E4 D4 A4 | G4:2",
+          "key": 1,
+          "meter": [3, 4],
+          "bpm": 100
+        },
+        {
+          "ask": "What tune begins like this? Read it in your head.",
+          "say": ["Mary Had a Little Lamb", "Ode to Joy", "Jingle Bells", "Twinkle, Twinkle, Little Star"],
+          "why": "Down three steps and up again, and the first note three times.",
+          "music": "B4 A4 G4 A4 | B4 B4 B4:2 | A4 A4 A4:2 | B4 D5 D5:2",
+          "key": 1,
+          "meter": [4, 4],
+          "bpm": 112
+        },
+        {
+          "ask": "What tune begins like this? Read it in your head.",
+          "say": ["London Bridge", "Twinkle, Twinkle, Little Star", "Frère Jacques", "Mary Had a Little Lamb"],
+          "why": "A dotted note, and three steps down.",
+          "music": "D5:1.5 E5:0.5 D5 C5 | B4 C5 D5:2 | A4 B4 C5:2 | B4 C5 D5:2",
+          "key": 1,
+          "meter": [4, 4],
+          "bpm": 120
+        },
+        {
+          "ask": "What tune begins like this? Read it in your head.",
+          "say": ["Amazing Grace", "Happy Birthday", "Minuet in G, from the notebook of Anna Magdalena Bach", "Silent Night"],
+          "why": "Three beats, an upbeat, and only five different notes in the whole tune.",
+          "music": "D4 | G4:2 B4:0.5 G4:0.5 | B4:2 A4 | G4:2 E4 | D4:2",
+          "key": 1,
+          "meter": [3, 4],
+          "bpm": 88
+        }
+      ]
+    },
+    {
+      "id": "the-orchestra",
+      "title": "The orchestra",
+      "says": "Its instruments, its families, and who does what in it",
+      "level": 2,
+      "questions": [
+        {
+          "ask": "Which of these is a string instrument?",
+          "say": ["The cello", "The oboe", "The trombone", "The timpani"],
+          "why": "It is played with a bow, and it rests on the floor between the knees."
+        },
+        {
+          "ask": "Which of these is a brass instrument?",
+          "say": ["The trombone", "The clarinet", "The cello", "The saxophone"],
+          "why": "In the brass the lips vibrate inside a mouthpiece. A saxophone is made of brass, but it sounds with a reed."
+        },
+        {
+          "ask": "Which of these is a woodwind instrument?",
+          "say": ["The clarinet", "The trumpet", "The viola", "The xylophone"],
+          "why": "The flute, the oboe, the clarinet and the bassoon are the woodwind of the orchestra."
+        },
+        {
+          "ask": "Which of these is a percussion instrument?",
+          "say": ["The timpani", "The double bass", "The oboe", "The trumpet"],
+          "why": "Large drums that are tuned: each one gives a note."
+        },
+        {
+          "ask": "Which one gives the A for the orchestra to tune?",
+          "say": ["The oboe", "The flute", "The timpani", "The harp"],
+          "why": "Its sound is steady and easy to hear among the others."
+        },
+        {
+          "ask": "Which is the largest of the violin family, and the lowest?",
+          "say": ["The double bass", "The cello", "The viola", "The violin"],
+          "why": "It is played standing up, or on a high stool."
+        },
+        {
+          "ask": "What family does the saxophone belong to?",
+          "say": ["Woodwind", "Brass", "Strings", "Percussion"],
+          "why": "What counts is how it sounds, and not what it is made of: it has a reed, like the clarinet."
+        },
+        {
+          "ask": "How many strings does a violin have?",
+          "say": ["Four", "Five", "Six", "Three"],
+          "why": "G, D, A and E, from low to high."
+        },
+        {
+          "ask": "What does the conductor do?",
+          "say": ["Marks the beat and the character for everybody", "Plays the hardest part", "Writes the music", "Turns the pages"],
+          "why": "With the hands and the eyes, and without making a sound."
+        },
+        {
+          "ask": "How does the sound of a piano begin?",
+          "say": ["A hammer strikes a string", "The air makes a reed vibrate", "A small claw plucks a string", "The air goes through a pipe"],
+          "why": "The one that plucks its strings is the harpsichord."
+        },
+        {
+          "ask": "How many play in a quartet?",
+          "say": ["Four", "Three", "Five", "Eight"],
+          "why": "Duo, trio, quartet, quintet: two, three, four and five."
+        },
+        {
+          "ask": "Which is the highest voice of a choir?",
+          "say": ["Soprano", "Alto", "Tenor", "Bass"],
+          "why": "From high to low: soprano, alto, tenor and bass."
+        },
+        {
+          "ask": "What is a concerto?",
+          "say": ["A work for a soloist with an orchestra", "A song for a choir", "A dance in three beats", "A work for a single instrument"],
+          "why": "The soloist and the orchestra talk to each other, usually in three movements."
+        },
+        {
+          "ask": "Which one has a slide instead of keys or valves?",
+          "say": ["The trombone", "The trumpet", "The clarinet", "The flute"],
+          "why": "It changes the length of its tube by moving the arm."
+        }
+      ]
+    }
+  ],
   "notes": {
     "te-deum": "The trumpets of Eurovision. Bar 4 is the loud one: a D of two beats, held like a flag.",
     "gatatumba": "“Gatatumba” is a drum: say the whole tune with the tongue before you play it.",

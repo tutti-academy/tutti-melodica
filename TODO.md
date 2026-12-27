@@ -10,9 +10,11 @@ Open an [issue](https://github.com/tutti-academy/tutti-melodica/issues) and tell
 - [ ] **The fingers** that are given in the advice on each song (`notes`)
 - [ ] **When the thumb passes below** for the first time: is the sixth unit too soon?
 - [ ] **The lessons**: holding it, the tube, the air, taking the water out. Is something said too early, too late or badly?
+- [ ] **The questions of the exams** (`exams`): is each answer the right one, and are the others clearly wrong? Would you ask it?
 
 ## Not there yet
 
+- [ ] **More exams**, and more questions in the ones there are (`exams`). They need no drawing and no music, only knowing what is worth asking: the songs of the course; the five fingers; how it is looked after
 - [ ] More songs with the thumb on C: for now it is a unit of Beyer, Diabelli and Reinecke
 - [ ] Pieces for two melodicas, beyond those of Bartók
 - [ ] The fingers written on the score, note by note, in the first songs
