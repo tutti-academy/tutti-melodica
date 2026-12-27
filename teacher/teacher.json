@@ -1,6 +1,7 @@
 {
   "name": "Lía",
   "says": "A small piano that you blow. Five fingers, five keys, and you are already playing.",
+  "credits": "The melodica in three dimensions is by watermelon256 (skfb.ly/ouN9Y), under the CC BY 4.0 licence, with other materials and 32 keys.",
   "voice": {
     "who": "woman",
     "pitch": 1.12
@@ -1701,7 +1702,7 @@
     ],
     "lesson": ["First I have something to show you: {0}."],
     "rest": [
-      "Finished! Take the water out of it, and see you tomorrow.",
+      "Finished! Take the water out of it before you put it away.",
       "That is all for today. You can go on by yourself, if you feel like it."
     ],
     "good": ["Oh, how well it sounds!", "That one is yours now."],

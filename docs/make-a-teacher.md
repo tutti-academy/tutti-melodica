@@ -26,6 +26,8 @@ teacher/
    teacher.json      everything that is said below
    es.json           the same sentences in Spanish, or in any other language (optional)
    face.webp         a drawing of the face
+   board.webp        the instrument, as large as it can be, to show the fingers on it (optional)
+   model.glb         the same in three dimensions, to be turned with a finger (optional)
    ….webp            more drawings (optional)
    voice.mp3         a few notes of the instrument (optional)
 ```
@@ -122,7 +124,7 @@ Not everything goes with everything, and what does not exist is left out. [The c
 | `first` | On opening the class, before anything has been played |
 | `empty` | There is no music to make a class with |
 | `over` | The class of today is finished |
-| `rest` | After it: until tomorrow, with nothing left to do |
+| `rest` | After it: there is nothing left to do (and `until` is said next) |
 | `tasks` | After it: until tomorrow, with homework |
 | `one` | Only one thing is left of the class |
 | `left` | Several things are left. {0}: how many |
@@ -135,9 +137,20 @@ Not everything goes with everything, and what does not exist is left out. [The c
 | `last` | What was played last. {0}: the title |
 | `back` | Greeting somebody who has not played for two weeks |
 | `calm` | After that one: how to begin |
+| `week` | The first class of a week. {0}: the work it is for |
+| `weekOn` | Another class of the same week. {0}: the work |
+| `weekWhole` | The last class of the week: the student plays the work for you. {0}: the work |
+| `weekPart` | Which part of the work is read today. {0}: “the first half”, or “bars 1–16” |
+| `lead` | The end of the greeting: you say what comes after each thing |
+| `moved` | The class of another day, which could not be, is today |
+| `dayOff` | There is no class today. {0}: the day of the next one, like this: Thursday |
+| `until` | After that: see you on the day of the next class. {0}: the day, like this: Thursday |
+| `weekOver` | There are no more classes this week |
+| `meanwhile` | After one of those two: the homework can be done |
 | `end` | The course is over, and the works are chosen from the whole library |
 | `sound` | Before the first exercise of sound of the class |
 | `technique` | Before the first exercise of technique |
+| `recall` | Before a passage that resisted, some other day and in another work |
 | `study` | Before the study |
 | `work` | Before the work |
 | `friend` | Before the piece that is already known |
@@ -165,6 +178,31 @@ Not everything goes with everything, and what does not exist is left out. [The c
 | `slips` | Nearly, with the slips shown on the page |
 | `nearly` | Nearly, and nobody was listening |
 | `lost` | The student got lost |
+| `whole` | A passage has been repeated: now, all of it |
+| `stopped` | The student stopped in the middle, and nothing went wrong |
+| `heard` | The student is listening to what they played |
+| `placeAgain` | Going back to a place that resisted. {0}: which one, like this: “Title”, bars 3–5 |
+| `placeCheck` | Going back to a place that was settled, to see whether it stays. {0}: which one |
+| `placeStuck` | Before a work with a place that resists. {0}: its bars, {1}: how many days |
+| `placeOut` | A place that resisted has come out today. {0}: its bars |
+| `placeOver` | A place that resisted has come out for two days in a row. {0}: which one |
+| `placeStill` | A place that resisted still does. {0}: its bars |
+| `topicOver` | Something that was hard is not any more. {0}: what, like this: the high notes |
+| `topicBetter` | Something hard is getting better. {0}: what |
+| `topicStuck` | What costs the student most these days. {0}: what |
+| `kidHello` | The first class of a child. {0}: their name, {1}: yours |
+| `kidLesson` | A child is going to be shown something. {0}: the title of the lesson |
+| `kidNotes` | A child is going to learn some notes. {0}: which ones |
+| `kidSong` | A song for a child. {0}: its title |
+| `kidFriend` | A song that the child has played before. {0}: its title |
+| `kidQuiz` | The child is going to be asked for the notes they know, as a game |
+| `kidGame` | The child is going to play a game |
+| `kidReady` | The child is before the score, and has not begun |
+| `kidStopped` | The child has stopped in the middle of a song |
+| `kidBravo` | A song, or a game, came out perfect |
+| `kidGreat` | A song came out well |
+| `kidWell` | A song was played to the end |
+| `kidOver` | The class of a child is over, and they get a sticker |
 
 ## 5. How they look
 
@@ -239,6 +277,10 @@ To learn an instrument is not only to read music: one has to know how to hold it
 
 They are drawn in order, one over another: the body goes first.
 
+If there is a `board.webp` it takes the place of the body, and the holes and the keys are laid over it, so its shape must be the one of `size` and each `at` must fall where the key is in the picture. Students can press them, so make them no smaller than they are.
+
+With a `model.glb` (binary glTF, 1 MB and 80 000 triangles at the most) the instrument can also be turned, and seen from behind and as whoever plays sees it. Everything has to be inside of the file. The instrument lies along x with the mouth at the left, 1000 long, with y up on the board and z towards whoever looks at it. Each part of the board that is pressed is a node on top with the same name, and the rest can be called as you like. In the `extras` of a node, `turn` says how many degrees it turns about its own x when it is pressed, so put its origin on the hinge; and `with`, which other parts take it along: `{"turn": -8, "with": ["r1", "r2"]}`. `cover`, that the part closes a hole, and is only seen when it is pressed. In the `extras` of the scene, `view` says how it is shown: `span`, from where to where along it, when it is more than what the fingers reach; `under`, the degrees that it turns to be seen from behind (100; with 0, it is not offered); `thick`, its height on the board, when it is more than a tube; and `mine`, where the eye of whoever plays is, and what it looks at: `[[90, -640, 560], [90, -60, 0]]`. `asset.copyright` says whose the model is and with which licence. Many models that others have made can be used if you say so (CC0, CC BY): write it in `credits`, a sentence of `teacher.json` that the app shows among its own credits. `tools/blender/solid.py`, in the repository of the app, makes one from a Blender file and a list of what each thing is: `tools/blender/flute.json` is that of the flute.
+
 **The positions.** `instrument.positions` says which parts are pressed in each note. Notes are the ones that **sound**, in MIDI numbers. When a note has several positions the usual one goes first, and the others have a `name`:
 
 ```json
@@ -265,11 +307,84 @@ They are drawn in order, one over another: the body goes first.
 ]
 ```
 
-First come the `steps`, one page for each, with a drawing if there is one: `lesson-fingers.webp`, in the same folder. Then each of the `notes`, with its position. Then the app asks for them without showing the fingers, mixed with some of before. A lesson may have only steps, or only notes. Its `id` is **for ever**, as that of a unit.
+First come the `steps`, one page for each, up to 24. Every page has `says`, one or two short sentences that are read aloud, and besides it **one** thing to see or to do:
+
+| | |
+|---|---|
+| `picture` | A drawing: `lesson-fingers.webp`, in the same folder |
+| `show` | The instrument with the hands on it: `{"press": ["t", "1"]}`; `{"off": true}`, resting |
+| `finger` | Which finger is that one, on a drawn hand: `{"hand": "right", "ask": [1, 3, 5, 2]}`. The thumb is always 1 here |
+| `find` | To be touched on the drawing, and it sounds: `{"notes": [83, 81]}` one after another, or `parts` for what is not a note. With `"any": true`, all of them in any order; with `"hidden": true`, the next one is not lit until it goes wrong |
+| `tune` | A tune to be heard, touched on the drawing and played: `{"music": "B5 A5 G5:2", "bpm": 60}`. `words`: a syllable or a number for each note. `ways`: which of `listen`, `touch` and `play`. `exact`: on being played, each note counts only in its octave, for lessons about jumping to another one |
+| `blow` | Air that holds, in seconds: `{"seconds": 4, "times": 3}`, and with `note`, that note, in any octave; with `exact`, only in its own. `air`: without the instrument, so the microphone is not offered |
+| `clap` | A rhythm to be tapped: `{"music": "C5 C5:0.5 C5:0.5 C5:2", "bpm": 72}` |
+| `ask` | A question, written as those of the exams below |
+| `order` | Cards to be put in their order, written in the right one: `[{"says": "Put the head on", "picture": "lesson-head"}, …]` |
+| `check` | What to look at in a mirror: `["My shoulders are down", …]` |
+| `staff` | Music to look at, that sounds when it is touched: `{"music": "B5 A5 G5", "names": true}` |
+| `place` | Notes to be put on the stave with a finger: `{"notes": [83, 81]}`; on a drawn keyboard, with `"on": "keys"` |
+| `drill` | Questions that the app writes: `{"subject": "reading", "grade": 1, "long": 5}` |
+
+Music is written as it is **read**, and `notes` are the ones that **sound**, as everywhere else.
+
+**The hands.** The best is a picture of two real ones that hold your instrument, among those of the lessons, and to say where the tip of each finger is in it. Those that press are lit on it:
+
+```json
+"grip": {
+  "picture": "lesson-hands",
+  "size": [1200, 575],
+  "view": [190, 30, 740, 340],
+  "behind": ["left"],
+  "tips": {
+    "left": { "thumb": [705, 199], "index": [745, 66], "middle": [670, 90], "ring": [629, 119], "little": [624, 184] },
+    "right": { "index": [465, 139], "middle": [402, 161], "ring": [341, 180], "little": [271, 185] }
+  }
+}
+```
+
+`size` is that of the picture; `view`, the part of it that is seen (left, top, width and height), if it is not all; `behind`, the hands whose thumb is on the other side of the instrument. All the tips have to be inside of what is seen.
+
+Without `grip`, and on a keyboard, the app draws them over the instrument. If each finger has its own hole or key, the app knows it by the `hand` and the `finger` of each part. On a keyboard say where they rest, from the thumb to the little finger, in the lesson or in one page: `"hands": {"right": ["g4", "a4", "b4", "c5", "d5"]}`. If the fingers of your instrument are not numbered from 1 to 5, `instrument.numbers` says how: `{"left": ["0", "1", "2", "3", ""], "right": ["", "4", "5", "6", "7"]}`.
+
+How to write a lesson that teaches something, page by page, is in [design/lessons.md](design/lessons.md): one idea in each page, and something to do in most of them.
+
+Then come each of the `notes`, with its position. Then the app asks for them without showing the fingers, mixed with some of before. A lesson may have only steps, or only notes. Its `id` is **for ever**, as that of a unit.
 
 A lesson may also end in a game to play by ear. In `{"is": "echo", "notes": [79, 81, 83]}` they play a few notes and the student gives them back; in `"answer"` the student invents the end of the tune. The first of `notes` is home, where a tune rests; without `notes`, the app takes the ones that are known. It goes in `game`, and a lesson may have nothing else.
 
 Nobody is locked out: a lesson can be skipped, and whoever starts the course further on is taken to know the ones of before. So teach each note in the unit where it is played for the first time.
+
+### Exams
+
+The academy already examines on reading, rhythm, theory and the positions of your instrument. In `exams`, beside `lessons`, go the ones that only you can write: its history, how it is taken care of, who wrote for it, the tunes of your course.
+
+```json
+"exams": [
+  {
+    "id": "my-recorder",
+    "title": "My recorder",
+    "says": "Its parts, how it is held and how it is looked after",
+    "level": 1,
+    "questions": [
+      { "ask": "What is the head joint for?", "say": ["To make the sound", "To choose the note", "To hold it"], "why": "The air is cut there; the holes only change its length." },
+      { "ask": "Which tune begins like this?", "say": ["Ode to Joy", "Greensleeves"], "music": "B4 B4 C5 D5 | D5 C5 B4 A4", "key": 1, "hear": true }
+    ]
+  }
+]
+```
+
+| Field | |
+|---|---|
+| `id` | **For ever**: the results hang from it |
+| `level` | 1 to 5. When the student is half way through that level, you propose it to them. Without it, it is only in the list |
+| `long` | How many are asked each time: ten, if it does not say. Write two or three times as many, so that no two exams are alike. Eight out of ten pass it |
+| `ask`, `say` | The question and two to five answers, **the right one first**: the app mixes them |
+| `why` | One sentence for whoever got it wrong. It is where one learns: put it always |
+| `picture` | One of your drawings, as in the lessons |
+| `music` | One line of single notes, with their quarters: `G4 A4:0.5 B4:0.5 \| r:1 F#4:3`. Without a number, one quarter; `r` is a rest; `\|`, a bar line. `key` is the sharps, or the flats if negative, and `meter`, `[3, 4]` |
+| `hear`, `bpm` | With `"hear": true` it is not seen, but heard, at `bpm` quarters a minute |
+
+Ask what is worth knowing and has one answer. All of it is translated with the rest, in `es.json`.
 
 ## 8. How they behave
 
@@ -277,17 +392,17 @@ Nobody is locked out: a lesson can be skipped, and whoever starts the course fur
 
 | Rule | | |
 |---|---|---|
-| `share` | How the time is shared out | `{"sound": 1, "technique": 1.4, "study": 2.2, "work": 3.6, "friend": 1.4}` |
-| `room` | From how many minutes on each thing has a place | `{"sound": 0, "technique": 15, "study": 25, "work": 0, "friend": 15}` |
+| `share` | How the time is shared out | `{"sound": 1, "technique": 1.4, "recall": 0.7, "study": 2.2, "work": 3.6, "friend": 1.4}` |
+| `room` | From how many minutes on each thing has a place | `{"sound": 0, "technique": 15, "recall": 15, "study": 25, "work": 0, "friend": 15}` |
 | `clean` | At what speed a clean work is learnt | `0.9` |
 | `cleanStudy` | The same for a study | `0.8` |
 | `enough` | Share of its minutes after which a thing is done | `0.6` |
 | `times` | How often the same thing is played in a class at the most | `3` |
 | `slowest` | Nothing is asked for slower than this | `0.5` |
-| `tasks` | Homework, at the most | `2` |
+| `tasks` | After it: there is homework (and `until` is said next) |
 | `handed` | Seconds on it that make it done | `60` |
 
-`friend` is a piece that one already knows, to finish. A teacher of children may want `tasks` at 0 and `share` with a big `friend`.
+`recall` is a passage of another work that resisted some other day, when there is one waiting: the app remembers them by itself. `friend` is a piece that one already knows, to finish. A teacher of children may want `tasks` at 0 and `share` with a big `friend`.
 
 ## 9. In another language
 

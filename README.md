@@ -33,6 +33,7 @@ teacher/             Lía
    es.json           the same in Spanish
    ….webp            her drawings
    voice.mp3         a few notes, for the guide of the app
+   model.glb         the melodica in three dimensions
 pieces/              the music that is only here: score, accompaniment and page of each piece
 library.py           checks it all and turns it into what the app reads
 ```
@@ -44,3 +45,8 @@ To build it you only need Python 3.10 or later: `python library.py build`, and `
 We do not teach the melodica, and it shows in places. **[What is missing](TODO.md)** says where somebody who does can do the most good: nobody has to know how to program.
 
 [Make a teacher](https://github.com/tutti-academy/tutti-academy.github.io/blob/master/docs/make-a-teacher.md) explains every file.
+
+## Licence
+
+- **Our arrangements, recordings, drawings, texts and `library.py`** are under the [GPL-3.0](LICENSE). The music is in the public domain unless its page says otherwise.
+- **The melodica in three dimensions** (`teacher/model.glb`) is [Melodica](https://sketchfab.com/3d-models/melodica-839211426c084e69a659d6b7e9a5ce85), by watermelon256, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We gave it other materials, hinges to its keys, and the 32 keys of the ones used at school instead of 37.
