@@ -272,7 +272,7 @@
     {
       "id": "under-the-hand",
       "level": 1,
-      "title": "Five notes under the hand",
+      "title": "Five notes: from G to D",
       "aim": "You will play your first tunes with five fingers and five keys, without moving the hand.",
       "listen": "That the air does not stop between one note and the next.",
       "sound": ["x.long.G.major.5.tongued"],
@@ -309,7 +309,7 @@
     {
       "id": "open-the-hand",
       "level": 1,
-      "title": "One note more",
+      "title": "High E",
       "aim": "Your hand will open to reach E, and close again without looking.",
       "listen": "That the note one stretches for is not louder than the others.",
       "sound": ["x.long.A.minor.5.tongued"],
@@ -333,7 +333,7 @@
     {
       "id": "thumb-on-c",
       "level": 1,
-      "title": "The thumb on C",
+      "title": "With the thumb on C",
       "aim": "You will take your hand to another place and play there as if you had always lived in it, with me playing below.",
       "listen": "That your tune floats above mine, without pushing.",
       "sound": ["x.long.C.major.5.tongued"],
@@ -347,7 +347,7 @@
     {
       "id": "b-flat",
       "level": 1,
-      "title": "The first black key",
+      "title": "The first black key: B flat",
       "aim": "You will play in F major, with B flat under the fourth finger.",
       "listen": "That the black key sounds as calm as the white ones.",
       "sound": ["x.long.F.major.5.tongued"],
@@ -437,7 +437,7 @@
     {
       "id": "eight-notes",
       "level": 2,
-      "title": "A whole octave",
+      "title": "A whole octave: the scale of G",
       "aim": "You will play the scale of G from one end to the other, and the famous tunes that need it.",
       "listen": "That the eight notes are like the beads of one necklace.",
       "sound": ["x.long.G.major.1.tongued"],
@@ -458,7 +458,7 @@
     {
       "id": "c-sharp",
       "level": 2,
-      "title": "Two sharps",
+      "title": "Two sharps: D major",
       "aim": "You will play in D major, with a black key in each group.",
       "listen": "That your hand goes in towards the black keys and does not jump.",
       "sound": ["x.long.D.major.1.tongued"],
@@ -495,7 +495,7 @@
     {
       "id": "c-major",
       "level": 2,
-      "title": "Everything white",
+      "title": "C major",
       "aim": "You will play in C major, from the low C up.",
       "listen": "That the low notes are not drowned: they want a little more air.",
       "sound": ["x.swell.C.major.5.tongued"],
@@ -530,7 +530,7 @@
     {
       "id": "minor",
       "level": 3,
-      "title": "Tunes in minor",
+      "title": "Tunes in minor, with E flat",
       "aim": "You will play in G minor, with B flat and E flat, and hear why it sounds sad or mysterious.",
       "listen": "That the air follows the story: more where it grows, less where it ends.",
       "sound": ["x.long.G.minor.1.tongued"],
@@ -552,7 +552,7 @@
     {
       "id": "g-sharp",
       "level": 3,
-      "title": "The twelve notes",
+      "title": "G sharp, and the twelve notes",
       "aim": "You will go through all the keys, black and white, without leaving out any.",
       "listen": "That going up by semitones sounds like a ramp, and not like a stair.",
       "sound": ["x.semitones.G.chromatic.1.legato"],
@@ -575,7 +575,7 @@
     {
       "id": "two-octaves",
       "level": 3,
-      "title": "Further to the right",
+      "title": "The highest keys",
       "aim": "You will play songs that go through nearly all the keyboard.",
       "listen": "That the tune goes on singing while the hand travels.",
       "sound": ["x.long.A.minor.1.tongued"],
@@ -588,7 +588,7 @@
     {
       "id": "concert-hall",
       "level": 3,
-      "title": "From the concert hall",
+      "title": "Tunes for orchestra",
       "aim": "You will play the great tunes of the orchestra, and it will play with you.",
       "listen": "That each phrase has a place it is going to.",
       "sound": ["x.swell.A.minor.1.tongued"],
@@ -610,7 +610,7 @@
     {
       "id": "on-stage",
       "level": 3,
-      "title": "For an audience",
+      "title": "Playing for an audience",
       "aim": "You will play a famous piece from beginning to end in front of somebody.",
       "listen": "That a slip does not stop you: nobody notices it if the music goes on.",
       "sound": ["x.semitones.D.chromatic.1.legato"],
@@ -624,7 +624,7 @@
   "lessons": [
     {
       "id": "meet-the-melodica",
-      "title": "A piano that breathes",
+      "title": "How the melodica sounds",
       "steps": [
         {"says": "This is a melodica: it has the keys of a piano, and it breathes with your air. Put yours on the table, with the keys towards you.", "picture": "lesson-table"},
         {"says": "Push the tube into its hole until it stops. If it is loose, the air gets out and nothing sounds.", "picture": "lesson-tube"},
@@ -640,7 +640,7 @@
     },
     {
       "id": "black-keys",
-      "title": "The map of the black keys",
+      "title": "High and low, and the black keys",
       "steps": [
         {"says": "Look only at the black keys. They are not all the same: two together, three together, two, three. That is your map.", "show": {"off": true}},
         {"says": "Touch the ones that go in twos.", "find": {"parts": ["cs4", "eb4", "cs5", "eb5"], "any": true}},
@@ -655,7 +655,7 @@
     },
     {
       "id": "every-c",
-      "title": "Where does C live?",
+      "title": "Finding every C",
       "steps": [
         {"says": "Find two black keys together. The white one just on their left is C.", "show": {"press": ["c5"]}},
         {"says": "Touch it: it goes beside the two black ones.", "find": {"notes": [72]}},
@@ -671,7 +671,7 @@
     },
     {
       "id": "the-hand",
-      "title": "The hand, and its numbers",
+      "title": "How to place the hand, and the number of each finger",
       "hands": {"right": ["c5", "d5", "e5", "f5", "g5"]},
       "steps": [
         {"says": "Put your right hand on the table, like this one. The thumb is 1. Touch the finger I ask for, and move yours too.", "finger": {"hand": "right", "ask": [1, 2, 3, 4, 5, 3, 1, 5, 2, 4]}},
@@ -687,7 +687,7 @@
     },
     {
       "id": "first-three",
-      "title": "The home of the thumb: G, A and B",
+      "title": "Playing G, A and B",
       "hands": {"right": ["g4", "a4", "b4", "c5", "d5"]},
       "steps": [
         {"says": "Find three black keys. Between the first and the second one lives G. That will be the home of your thumb.", "show": {"press": ["g4"]}},
@@ -701,7 +701,7 @@
     },
     {
       "id": "empty-it",
-      "title": "Before you put it away",
+      "title": "Emptying and washing the melodica",
       "hands": {"right": ["g4", "a4", "b4", "c5", "d5"]},
       "steps": [
         {"says": "Your breath leaves water inside. We take it out each time, before putting the melodica away: it is only a moment.", "picture": "lesson-water"},
@@ -712,7 +712,7 @@
     },
     {
       "id": "one-breath",
-      "title": "One breath, one phrase",
+      "title": "Several notes in one breath",
       "hands": {"right": ["g4", "a4", "b4", "c5", "d5"]},
       "steps": [
         {"says": "Your air is a ribbon: it comes out long and even, and the fingers walk over it.", "picture": "lesson-air"},
@@ -727,7 +727,7 @@
     },
     {
       "id": "long-and-short",
-      "title": "Long and short",
+      "title": "Crotchets and minims",
       "hands": {"right": ["g4", "a4", "b4", "c5", "d5"]},
       "steps": [
         {"says": "Stand up and walk on the spot. Tap once with each step. This black note is a crotchet: it lasts one step.", "clap": {"music": "C5 C5 C5 C5", "bpm": 72}},
@@ -741,7 +741,7 @@
     },
     {
       "id": "first-lines",
-      "title": "Three notes on five lines",
+      "title": "Reading G, A and B",
       "hands": {"right": ["g4", "a4", "b4", "c5", "d5"]},
       "steps": [
         {"says": "Music is written on five lines. The curly sign curls round the second one, and says: here lives G. Touch it.", "staff": {"music": "G4:4", "names": true}},
@@ -756,7 +756,7 @@
     },
     {
       "id": "five-keys",
-      "title": "Five keys: G, A, B, C and D",
+      "title": "Playing from G to D",
       "hands": {"right": ["g4", "a4", "b4", "c5", "d5"]},
       "steps": [
         {"says": "Thumb on G. Fingers 4 and 5 were asleep. Look at what they had below them: C and D.", "show": {"off": true}},
@@ -770,7 +770,7 @@
     },
     {
       "id": "silent-keys",
-      "title": "Sing it first",
+      "title": "How to learn a new song",
       "hands": {"right": ["g4", "a4", "b4", "c5", "d5"]},
       "steps": [
         {"says": "This is how a new song is learnt. What do you think goes first?", "order": [{"says": "I listen to it"}, {"says": "I sing it with the numbers of the fingers"}, {"says": "I move the fingers, without blowing"}, {"says": "I blow, and it sounds"}]},
@@ -783,7 +783,7 @@
     },
     {
       "id": "my-echo",
-      "title": "The echo",
+      "title": "Playing by ear what you hear",
       "hands": {"right": ["g4", "a4", "b4", "c5", "d5"]},
       "steps": [
         {"says": "Put your hand in the air, and move it up or down with the tune.", "ask": {"ask": "What does the tune do?", "say": ["It goes up", "It goes down", "It stays"], "why": "Each note is higher than the one before.", "music": "G4 A4 B4:2", "hear": true, "bpm": 76}},
@@ -796,7 +796,7 @@
     },
     {
       "id": "the-tongue",
-      "title": "The tongue",
+      "title": "Separating the notes with the tongue",
       "hands": {"right": ["g4", "a4", "b4", "c5", "d5"]},
       "steps": [
         {"says": "Put your palm in front of your mouth and say “too, too, too”, without voice. Do you feel the little puffs?", "check": ["My tongue touches just behind the upper teeth", "It touches and leaves at once, softly", "The air goes on pushing all the time"]},
@@ -809,7 +809,7 @@
     },
     {
       "id": "quick-ones",
-      "title": "Two in one step",
+      "title": "Quavers",
       "hands": {"right": ["g4", "a4", "b4", "c5", "d5"]},
       "steps": [
         {"says": "Two notes tied by a bar go in one step: “ti-ti”. They are quavers. Listen, and tap: ta, ta, ti-ti, ta.", "clap": {"music": "C5 C5 C5:0.5 C5:0.5 C5", "bpm": 66}},
@@ -822,7 +822,7 @@
     },
     {
       "id": "two-friends",
-      "title": "Two keys at once",
+      "title": "Playing two keys at once",
       "hands": {"right": ["g4", "a4", "b4", "c5", "d5"]},
       "steps": [
         {"says": "On this instrument two notes can sound together. Press G and B at the same time, and blow.", "show": {"press": ["g4", "b4"]}},
@@ -836,7 +836,7 @@
     },
     {
       "id": "the-staff",
-      "title": "A ladder of five lines",
+      "title": "Reading from G to D",
       "hands": {"right": ["g4", "a4", "b4", "c5", "d5"]},
       "steps": [
         {"says": "Line, gap, line, gap: each place on the staff is the next key. Touch them all.", "staff": {"music": "G4 A4 B4 C5 D5", "names": true}},
@@ -850,7 +850,7 @@
     },
     {
       "id": "standing-up",
-      "title": "Standing up to play",
+      "title": "Playing standing up",
       "hands": {"right": ["g4", "a4", "b4", "c5", "d5"]},
       "steps": [
         {"says": "With the short mouthpiece you can play standing, and even walking. The left hand holds it from behind, and the right one plays.", "picture": "lesson-stand"},
@@ -877,7 +877,7 @@
     },
     {
       "id": "only-that-bar",
-      "title": "The hard bar",
+      "title": "How to practise a hard bar",
       "hands": {"right": ["g4", "a4", "b4", "c5", "d5"]},
       "steps": [
         {"says": "This tune has one hard bar. Listen, and find out which one.", "tune": {"music": "G4 B4 D5 B4 | C5:0.5 B4:0.5 A4:0.5 C5:0.5 B4 G4 | A4 B4 G4:2", "bpm": 72, "ways": ["listen"]}},
@@ -890,7 +890,7 @@
     },
     {
       "id": "high-e",
-      "title": "The hand opens: E",
+      "title": "High E: opening the hand",
       "hands": {"right": ["g4", "a4", "b4", "c5", "e5"]},
       "steps": [
         {"says": "Look at what comes after D: E. Six notes, and you have five fingers. What do we do?", "show": {"press": ["e5"]}, "hands": {}},
@@ -905,7 +905,7 @@
     },
     {
       "id": "three-in-a-bar",
-      "title": "One big, two small",
+      "title": "The waltz: bars of three beats",
       "hands": {"right": ["g4", "a4", "b4", "c5", "d5"]},
       "steps": [
         {"says": "Some music walks, and some turns round: ONE, two, three. Tap, and lean on the first one.", "clap": {"music": "C5 C5 C5 | C5 C5 C5", "meter": [3, 4], "bpm": 92}},
@@ -918,7 +918,7 @@
     },
     {
       "id": "answer-me",
-      "title": "Question and answer",
+      "title": "Inventing an answer to a tune",
       "hands": {"right": ["g4", "a4", "b4", "c5", "d5"]},
       "steps": [
         {"says": "Listen to this little tune.", "ask": {"ask": "Is it finished, or does it want something more?", "say": ["It wants something more: it is a question", "It is finished: it is an answer"], "why": "It stops on A, away from home, and stays up in the air.", "music": "G4 B4 D5 B4 | A4:4", "hear": true, "bpm": 88}},
@@ -931,7 +931,7 @@
     },
     {
       "id": "thumb-on-c",
-      "title": "Another home: C",
+      "title": "C and F: moving the hand",
       "hands": {"right": ["c5", "d5", "e5", "f5", "g5"]},
       "steps": [
         {"says": "Do you remember? Two black keys, and C on their left. Find two of them.", "find": {"notes": [60, 72], "any": true, "hidden": true}, "hands": {}},
@@ -947,7 +947,7 @@
     },
     {
       "id": "where-to-breathe",
-      "title": "Where does one breathe?",
+      "title": "Where to breathe",
       "hands": {"right": ["c5", "d5", "e5", "f5", "g5"]},
       "steps": [
         {"says": "Music has sentences, as talking has, and one breathes where they end: after a long note, and never in the middle of a word. Listen, and lift a finger when one ends.", "tune": {"music": "E5 D5 C5 D5 | E5 E5 E5:2 | D5 D5 D5:2 | E5 G5 G5:2", "bpm": 92, "ways": ["listen"]}},
@@ -959,7 +959,7 @@
     },
     {
       "id": "f-and-b-flat",
-      "title": "F, and the first black key: B flat",
+      "title": "F and B flat",
       "hands": {"right": ["f4", "g4", "a4", "bb4", "c5"]},
       "steps": [
         {"says": "F goes just before the three black keys. Find the two Fs that you see.", "find": {"notes": [65, 77], "any": true}, "hands": {}},
@@ -975,7 +975,7 @@
     },
     {
       "id": "in-a-round",
-      "title": "Two that chase each other",
+      "title": "Playing a canon with somebody",
       "hands": {"right": ["f4", "g4", "a4", "bb4", "c5"]},
       "steps": [
         {"says": "You know this one. Learn it so well that you can play it while you look out of the window.", "tune": {"music": "F4 G4 A4 F4 | F4 G4 A4 F4 | A4 Bb4 C5:2 | A4 Bb4 C5:2", "bpm": 100, "key": -1}},
@@ -986,7 +986,7 @@
     },
     {
       "id": "the-hand-moves",
-      "title": "The hand jumps",
+      "title": "Jumping with the hand to another place",
       "steps": [
         {"says": "This tune begins down here, with the thumb on G.", "show": {"off": true}, "hands": {"right": ["g4", "a4", "b4", "c5", "d5"]}},
         {"says": "And it goes on up here, with the thumb on C. The whole hand moves, in one piece, like a frog.", "show": {"off": true}, "hands": {"right": ["c5", "d5", "e5", "f5", "g5"]}},
@@ -999,7 +999,7 @@
     },
     {
       "id": "thumb-tunnel",
-      "title": "The thumb goes through the tunnel",
+      "title": "Going up: the thumb passes below",
       "steps": [
         {"says": "There is not always a silence to jump in. Then the thumb passes under the hand, as through a tunnel.", "picture": "lesson-tunnel"},
         {"says": "First on the table. The hand makes the tunnel, and the thumb goes in and out.", "check": ["The thumb goes under as far as finger 4, and comes back", "The tunnel does not fall down: the hand stays round", "My elbow does not fly up"]},
@@ -1012,7 +1012,7 @@
     },
     {
       "id": "over-the-bridge",
-      "title": "The 3 goes over the bridge",
+      "title": "Coming down: finger 3 passes above",
       "steps": [
         {"says": "Coming down it is the other way round. The thumb gets to C, and there are no fingers left on that side.", "show": {"press": ["c5"]}, "hands": {"right": ["c5", "d5", "e5", "f5", "g5"]}},
         {"says": "So finger 3 passes over the thumb, as over a bridge, and lands on B. The rest of the hand follows.", "show": {"press": ["b4"]}, "hands": {"right": ["g4", "a4", "b4", "c5", "d5"]}},
@@ -1026,7 +1026,7 @@
     },
     {
       "id": "e-and-d",
-      "title": "The thumb passes below: E and D",
+      "title": "Low D and low E",
       "hands": {"right": ["d4", "e4", "f4", "g4", "a4"]},
       "steps": [
         {"says": "You know them already: D lives between the two black keys. Find one high and one low.", "find": {"notes": [62, 74], "any": true}, "hands": {}},
@@ -1041,7 +1041,7 @@
     },
     {
       "id": "your-own-fingers",
-      "title": "You choose the fingers",
+      "title": "Choosing the fingers of a tune",
       "steps": [
         {"says": "There are several ways to go up to E. One: the hand opens at the end.", "tune": {"music": "G4 A4 B4 C5 | D5 E5 D5:2", "bpm": 76, "ways": ["listen", "touch", "play"], "words": ["1", "2", "3", "4", "5", "5", "5"]}},
         {"says": "Another: the thumb goes through the tunnel. Play both three times, and keep the one that does not trip. From then on, always the same: the hand learns by repeating the same road.", "tune": {"music": "G4 A4 B4 C5 | D5 E5 D5:2", "bpm": 76, "ways": ["listen", "touch", "play"], "words": ["1", "2", "3", "1", "2", "3", "2"]}},
@@ -1083,7 +1083,7 @@
     },
     {
       "id": "four-in-a-step",
-      "title": "Four in one step",
+      "title": "Semiquavers",
       "hands": {"right": ["g4", "a4", "b4", "c5", "d5"]},
       "steps": [
         {"says": "Two bars across the stems, and four notes go in one step: “ta-ka-ta-ka”. Hear it first, and then tap.", "clap": {"music": "C5 C5 C5:0.25 C5:0.25 C5:0.25 C5:0.25 C5", "bpm": 54}},
@@ -1112,7 +1112,7 @@
     },
     {
       "id": "the-g-scale",
-      "title": "A whole octave: the scale of G",
+      "title": "The scale of G",
       "steps": [
         {"says": "Eight notes, from G to G, and only five fingers. You know the trick already.", "ask": {"ask": "After 1, 2, 3 on G, A and B, which finger plays C?", "say": ["The thumb, through the tunnel", "Finger 4", "The little finger, stretching"], "why": "So there are five fingers left for the five notes to come."}},
         {"says": "Up: 1, 2, 3, thumb, 2, 3, 4, 5. F is the black one!", "find": {"notes": [67, 69, 71, 72, 74, 76, 78, 79]}},
@@ -1125,7 +1125,7 @@
     },
     {
       "id": "c-sharp",
-      "title": "C sharp, high and low",
+      "title": "High and low C sharp",
       "hands": {"right": ["a4", "b4", "cs5", "d5", "e5"]},
       "steps": [
         {"says": "C sharp is the first of the two black keys: just on the right of C. Find both.", "find": {"notes": [61, 73], "any": true}, "hands": {}},
@@ -1140,7 +1140,7 @@
     },
     {
       "id": "keep-the-beat",
-      "title": "Nobody falls behind",
+      "title": "Keeping the beat in a march",
       "steps": [
         {"says": "In a march, whoever plays carries the others. Tap: the first of each bar steps on the ground.", "clap": {"music": "C5 C5 C5 C5 | C5 C5 C5:0.5 C5:0.5 C5", "bpm": 100}},
         {"says": "The silences are of the march too. Do not tap in them, but keep on walking.", "clap": {"music": "C5 r C5 r | C5 C5 C5 r", "bpm": 100}},
@@ -1166,7 +1166,7 @@
     },
     {
       "id": "my-chord",
-      "title": "Three keys, a chord",
+      "title": "Playing a chord of three notes",
       "hands": {"right": ["c4", "d4", "e4", "f4", "g4"]},
       "steps": [
         {"says": "Press one key, skip the next, press another, skip, and another: C, E, G. Fingers 1, 3 and 5.", "show": {"press": ["c4", "e4", "g4"]}},
@@ -1179,7 +1179,7 @@
     },
     {
       "id": "e-flat",
-      "title": "E flat, high and low",
+      "title": "High and low E flat",
       "steps": [
         {"says": "E flat is the second of the two black keys: just on the left of E. Find both.", "find": {"notes": [63, 75], "any": true}, "hands": {}},
         {"says": "Two flats at the beginning of the staff.", "ask": {"ask": "Which notes are played on a black key?", "say": ["B and E", "Only B", "E and A"], "why": "First B, and then E: they always come in that order.", "music": "G4:4", "key": -2}},
@@ -1206,7 +1206,7 @@
     },
     {
       "id": "the-ramp",
-      "title": "The ramp: all the keys in a row",
+      "title": "The chromatic scale",
       "steps": [
         {"says": "Going up through all the keys, black and white, is not a stair: it is a ramp.", "find": {"notes": [67, 68, 69, 70, 71, 72, 73, 74]}},
         {"says": "It has its own fingers. The 3 does the black ones, and the thumb the white ones.", "ask": {"ask": "You go up playing every key, white and black. With which fingers do you play B and C, that have no black key in between?", "say": ["B with the thumb, and C with the 2", "Both with the 3", "Both with the thumb"], "why": "The same between E and F: two white ones together, 1 and 2."}},
@@ -1218,7 +1218,7 @@
     },
     {
       "id": "the-top",
-      "title": "The keys on the right",
+      "title": "The highest notes",
       "hands": {"right": ["f5", "g5", "a5", "b5", "c6"]},
       "steps": [
         {"says": "This is the bird’s country. The same twos and threes as always: they are only smaller voices.", "show": {"off": true}},
@@ -1231,7 +1231,7 @@
     },
     {
       "id": "where-it-goes",
-      "title": "Where the phrase is going",
+      "title": "Leading a phrase to its most important note",
       "steps": [
         {"says": "Say it: “Tomorrow we go to the BEACH”. One word shines, and the others walk towards it. Tunes do the same."},
         {"says": "Listen to this phrase.", "ask": {"ask": "Which note is it going to?", "say": ["The highest one, at the beginning of the second bar", "The first one", "To none: they all weigh the same"], "why": "Very often the most important note is high, or long, or both.", "music": "G4 A4 B4 D5 | E5:3 D5 | C5 B4 A4:2 | G4:4", "hear": true, "bpm": 80}},
@@ -1243,7 +1243,7 @@
     },
     {
       "id": "the-bottom",
-      "title": "The keys on the left",
+      "title": "The lowest notes",
       "steps": [
         {"says": "The giant’s house, where you sounded your ship on the first day.", "find": {"notes": [53, 55, 57, 59, 60]}, "hands": {"right": ["f3", "g3", "a3", "b3", "c4"]}},
         {"says": "And its three black keys.", "find": {"notes": [54, 56, 58], "any": true, "hidden": true}},
@@ -1254,7 +1254,7 @@
     },
     {
       "id": "by-heart",
-      "title": "For somebody else",
+      "title": "Playing for somebody",
       "hands": {"right": ["g4", "a4", "b4", "c5", "d5"]},
       "steps": [
         {"says": "Choose the piece you like best, and not the hardest one.", "check": ["I like it", "I can play it to the end without stopping", "I know how it begins without looking"]},
