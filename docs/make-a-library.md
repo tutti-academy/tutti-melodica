@@ -188,7 +188,7 @@ Before adding it, the app shows who makes it, under which licence and how many p
 
 ## 8. Change it later
 
-Put the new pieces in, or correct the old ones, build, and upload what is inside `site` again: GitHub replaces what has changed. The app looks for news once a day.
+Put the new pieces in, or correct the old ones, build, and upload what is inside `site` again: GitHub replaces what has changed. The app looks for news once a day, and whoever cannot wait has **Look for new pieces** in Settings, Libraries.
 
 - **Take a piece away.** Delete its files from `pieces`, and build. It is no longer offered, and what people had practised with it is kept.
 - **Take it away from everybody**, because it should not have been published. Do the same and write in `library.txt`: `withdrawn: minuet`. The app deletes it from the devices when it next looks.
@@ -246,6 +246,7 @@ If you do not find it here, [ask us](https://github.com/tutti-academy/tutti-acad
 | `title`, `subtitle`, `composer` | Without them, those of the score are used |
 | `about` | Two or three sentences for whoever is going to play |
 | `collection` | To put together pieces of the library: `Easy duets` |
+| `form` | If it is counterpoint, how its voices go together: `two voices`, `canon`, `fugue` or, for the rest, `counterpoint`. Several, with commas |
 | `rights` | Where the music comes from and why it may be published. **Compulsory**, here or in `library.txt` |
 | `licence`, `credits`, `source` | The licence, who else took part, and the page it comes from (`https://…`) |
 | `level` | 1 to 5. Without it, it is worked out |
@@ -291,7 +292,7 @@ library.json      who makes it, licence, languages, and a mark that changes with
 index.json        one card for each piece
 es.json …         the texts in each of the other languages (optional)
 <piece>/          piece.json  score.musicxml  [score2.musicxml]  [backing.mp3]  [guide.mp3]  [sample.mp3]
-teacher/          teacher.json  [es.json …]  face.webp  [….webp]  [voice.mp3]   (optional)
+teacher/          teacher.json  [es.json …]  face.webp  [….webp]  [voice.mp3]  [line.mp3]   (optional)
 ```
 
 The rules are JSON Schemas, and they are inside `library.py` (`python library.py schemas FOLDER` writes them down): the app applies those very rules to whatever it opens. If you make libraries with a program of your own, `python library.py check` is what decides. Tutti Academy's own pieces are published in this same format.
