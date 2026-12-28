@@ -1,0 +1,18 @@
+title: Waves of the Danube
+title.es: Olas del Danubio
+subtitle: Donauwellen · four waltzes, originally for band
+subtitle.es: Donauwellen · cuatro valses, original para banda
+composer: Iosif Ivanovici
+collection: With the teacher
+about: The Danube crosses half of Europe before it reaches Romania, the land of Ivanovici, who led military bands. These are his four waltzes in a row, and the last one comes back at the end. Think of one big beat in each bar, and let the long notes roll like water. When you hold still, listen: the cello moves for you. The third waltz climbs to the highest key you have, so breathe before it. You may learn one waltz at a time.
+about.es: El Danubio cruza media Europa antes de llegar a Rumanía, la tierra de Ivanovici, que dirigía bandas militares. Estos son sus cuatro valses seguidos, y el último vuelve al final. Piensa en un solo pulso grande por compás y deja que las notas largas rueden como el agua. Cuando tú te quedas quieto, escucha: el violonchelo se mueve por ti. El tercer vals sube a la tecla más alta que tienes, así que respira antes. Puedes aprenderte los valses de uno en uno.
+rights: Work in the public domain, by Iosif Ivanovici (1845–1902). Typed for this app from an old edition for piano (Donaubølger, plate N. M. O. 7380), which has the four waltzes without introduction or coda. Changed for this app: the upper line is for the melodica and the rest is whole on the piano; the double bass, the cello and the violins are ours.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 3
+bpm: 168
+beat: 1
+key: A minor
+colours: #16324f #5fa8c4 #fbe6b8
+mood: bubbles
+with: Piano, Double bass, Cellos, Violins

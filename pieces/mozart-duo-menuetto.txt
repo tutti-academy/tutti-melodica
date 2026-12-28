@@ -1,0 +1,16 @@
+title: Minuet for two
+title.es: Minueto para dos
+subtitle: From the twelve duos K. 487 · originally for two horns
+subtitle.es: De los doce dúos K. 487 · original para dos trompas
+composer: Wolfgang Amadeus Mozart
+collection: With the teacher
+about: A proud dance in three, with a quiet trio in the middle and the dance once more at the end. The long scales climb right up to the last C of the keyboard: take a good breath before them and let them grow. In the trio play softly and close together; there are groups of three notes in one beat, first in one voice and then in the other.
+about.es: Un baile orgulloso en tres, con un trío tranquilo en el centro y el baile otra vez al final. Las escalas largas suben hasta el último do del teclado: respira bien antes y déjalas crecer. En el trío tocad suave y muy juntos; hay grupos de tres notas en un pulso, primero en una voz y después en la otra.
+rights: Work in the public domain, by Wolfgang Amadeus Mozart (1756–1791). Typed for this app from the complete edition of his works (Mozarts Werke, series 15, Breitkopf & Härtel, Leipzig, 1882). Changed for the melodica: it is written a fifth lower, in F, and the notes of the second part that would fall out of the keyboard go up an octave; some of the dynamics and slurs are ours. After the trio, the minuet is written out again without its repeats.
+licence: LicenseRef-Public-Domain
+level: 5
+bpm: 88
+beat: 1
+key: F major
+colours: #2c2a52 #8f8ccb #fff0cf
+mood: petals

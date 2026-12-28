@@ -1,0 +1,16 @@
+title: Allegro for two
+title.es: Allegro para dos
+subtitle: From the twelve duos K. 487 · originally for two horns
+subtitle.es: De los doce dúos K. 487 · original para dos trompas
+composer: Wolfgang Amadeus Mozart
+collection: With the teacher
+about: Two friends who walk in step: when one runs, the other keeps time with short, even notes. In the second part they chase each other, and the long notes hang over the bar line: hold them and count inside. Learn both parts, and then change over.
+about.es: Dos amigos que andan al mismo paso: cuando uno corre, el otro lleva el compás con notas cortas e iguales. En la segunda parte se persiguen, y las notas largas pasan por encima de la línea de compás: mantenlas y cuenta por dentro. Aprende las dos voces y luego cambiad.
+rights: Work in the public domain, by Wolfgang Amadeus Mozart (1756–1791). Typed for this app from the complete edition of his works (Mozarts Werke, series 15, Breitkopf & Härtel, Leipzig, 1882). Changed for the melodica: it is written a fifth lower, in F, and the notes of the second part that would fall out of the keyboard go up an octave; some of the dynamics and slurs are ours.
+licence: LicenseRef-Public-Domain
+level: 4
+bpm: 96
+beat: 1
+key: F major
+colours: #2c2a52 #8f8ccb #fff0cf
+mood: confetti
