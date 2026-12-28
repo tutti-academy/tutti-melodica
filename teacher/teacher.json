@@ -1,7 +1,7 @@
 {
   "name": "Lía",
   "says": "A small piano that you blow. Five fingers, five keys, and you are already playing.",
-  "credits": "The melodica in three dimensions is by watermelon256 (skfb.ly/ouN9Y), under the CC BY 4.0 licence, with other materials and 32 keys.",
+  "credits": "The melodica in three dimensions is by watermelon256 (skfb.ly/ouN9Y), under the CC BY 4.0 licence, with other materials and 32 keys. Its sound is that of a real Hohner, recorded by fese (freesound.org/people/fese/packs/1425), under the CC BY 4.0 licence, with its notes made even.",
   "voice": {
     "who": "woman",
     "pitch": 1.12
@@ -212,43 +212,17 @@
         "says": "White, just before the group of two black keys."
       }
     ],
+    "line": {"tones": [{"midi": 60, "at": 0.230658, "cycle": 169, "cycles": 586, "first": 0.142}, {"midi": 64, "at": 2.631293, "cycle": 134, "cycles": 737, "first": 0.157}, {"midi": 67, "at": 5.01551, "cycle": 113, "cycles": 877, "first": 0.155}, {"midi": 70, "at": 7.400431, "cycle": 95, "cycles": 1044, "first": 0.231}, {"midi": 72, "at": 9.781882, "cycle": 84, "cycles": 1171, "first": 0.176}, {"midi": 76, "at": 12.139751, "cycle": 67, "cycles": 1476, "first": 0.202}, {"midi": 79, "at": 14.504512, "cycle": 56, "cycles": 1755, "first": 0.704}, {"midi": 82, "at": 16.851769, "cycle": 47, "cycles": 2088, "first": 0.593}, {"midi": 84, "at": 19.19322, "cycle": 42, "cycles": 2343, "first": 0.234}], "vibrato": []},
     "tones": [
-      {
-        "midi": 55,
-        "at": 0.2,
-        "loop": [0.6, 1.7989936],
-        "atk": 0.02
-      },
-      {
-        "midi": 60,
-        "at": 2.4,
-        "loop": [0.6, 1.8001885],
-        "atk": 0.02
-      },
-      {
-        "midi": 65,
-        "at": 4.6,
-        "loop": [0.6, 1.7997885],
-        "atk": 0.02
-      },
-      {
-        "midi": 70,
-        "at": 6.8,
-        "loop": [0.6, 1.7991494],
-        "atk": 0.02
-      },
-      {
-        "midi": 75,
-        "at": 9.0,
-        "loop": [0.6, 1.8004745],
-        "atk": 0.02
-      },
-      {
-        "midi": 81,
-        "at": 11.2,
-        "loop": [0.6, 1.8],
-        "atk": 0.02
-      }
+      {"midi": 60, "at": 0.2, "loop": [1.20009, 2.01], "atk": 0.0538},
+      {"midi": 64, "at": 2.34, "loop": [0.68342, 1.63], "atk": 0.0374},
+      {"midi": 67, "at": 4.1, "loop": [2.06186, 2.87], "atk": 0.0279},
+      {"midi": 70, "at": 7.1, "loop": [1.97007, 2.78], "atk": 0.0251},
+      {"midi": 72, "at": 10.01, "loop": [2.06361, 2.87], "atk": 0.0335},
+      {"midi": 76, "at": 13.01, "loop": [1.36168, 2.29], "atk": 0.0289},
+      {"midi": 79, "at": 15.43, "loop": [1.96036, 2.77], "atk": 0.0411},
+      {"midi": 82, "at": 18.33, "loop": [0.97878, 1.78], "atk": 0.0326},
+      {"midi": 84, "at": 20.24, "loop": [1.89678, 2.84], "atk": 0.03}
     ]
   },
   "places": {

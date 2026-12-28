@@ -22,7 +22,6 @@ Open an [issue](https://github.com/tutti-academy/tutti-melodica/issues) and tell
 - [ ] The fingers written on the score, note by note, in the first songs
 - [ ] The melodica of thirty-seven keys has a few more at the top: they are not in the drawing
 - [ ] Two notes at once, and chords: the app hears only one at a time
-- [ ] A recording of a real melodica. The voice of the guide is made with numbers
 - [x] Drawing of the melodica on the table with its tube
 - [x] Drawings of the tube, the round hand and the flat one, the air, the tunnel of the thumb and the water: simple ones, by hand. They do their work, and an illustrator would do them better: [the images we need](#the-images-we-need)
 - [ ] More faces for Lía: when she listens, when she thinks, when she counts a bar

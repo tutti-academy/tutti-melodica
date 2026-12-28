@@ -33,6 +33,7 @@ teacher/             Lía
    es.json           the same in Spanish
    ….webp            her drawings
    voice.mp3         a few notes, for the guide of the app
+   line.mp3          the same notes, prepared to phrase with them
    model.glb         the melodica in three dimensions
 pieces/              the music that is only here: score, accompaniment and page of each piece
 library.py           checks it all and turns it into what the app reads
@@ -50,3 +51,4 @@ We do not teach the melodica, and it shows in places. **[What is missing](TODO.m
 
 - **Our arrangements, recordings, drawings, texts and `library.py`** are under the [GPL-3.0](LICENSE). The music is in the public domain unless its page says otherwise.
 - **The melodica in three dimensions** (`teacher/model.glb`) is [Melodica](https://sketchfab.com/3d-models/melodica-839211426c084e69a659d6b7e9a5ce85), by watermelon256, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We gave it other materials, hinges to its keys, and the 32 keys of the ones used at school instead of 37.
+- **The sound of the guide** (`teacher/voice.mp3`, `teacher/line.mp3`) is that of a real one: [Hohner Melodica](https://freesound.org/people/fese/packs/1425/), by fese, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We made its notes even in pitch and strength, and ready to be held.
