@@ -16,7 +16,7 @@ Open an [issue](https://github.com/tutti-academy/tutti-melodica/issues) and tell
 
 ## Not there yet
 
-- [ ] **More exams**, and more questions in the ones there are (`exams`). They need no drawing and no music, only knowing what is worth asking: the songs of the course; the five fingers; how it is looked after
+- [ ] **More questions** in the exams (`exams`): they need no drawing and no music, only asking only what somebody needs to play or to read better, in words that are understood without having seen the lesson (“What is worth asking”, in [the design of the exams](https://github.com/tutti-academy/tutti-academy.github.io/blob/master/docs/design/exams.md)). Nothing about composers, dates or other instruments. What is asked nowhere yet: that each one has a mouthpiece of their own and how to wash it, a key that does not sound, that a melodica cannot be tuned and the others tune to it
 - [ ] More songs with the thumb on C: for now it is a unit of Beyer, Diabelli and Reinecke
 - [ ] Pieces for two melodicas, beyond those of Bartók
 - [ ] The fingers written on the score, note by note, in the first songs

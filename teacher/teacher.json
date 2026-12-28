@@ -677,7 +677,7 @@
         {"says": "Put your right hand on the table, like this one. The thumb is 1. Touch the finger I ask for, and move yours too.", "finger": {"hand": "right", "ask": [1, 2, 3, 4, 5, 3, 1, 5, 2, 4]}},
         {"says": "The left one also counts from its thumb. But it is the right one that plays, even if you write with the left: the left one holds the melodica.", "finger": {"hand": "left", "ask": [1, 5, 3, 2]}},
         {"says": "Let your arm hang, quite loose. Now bring your hand to the table just as it is: round, as if there were an orange inside.", "picture": "lesson-round"},
-        {"says": "This hand has squashed the orange.", "ask": {"ask": "What will happen to its fingers?", "say": ["Lying down they are slow, and touch other keys", "They will play louder", "Nothing: that is how it is done"], "why": "Stand them up on their tips, and each one can walk by itself.", "picture": "lesson-flat"}},
+        {"says": "This hand has squashed the orange: it plays with its fingers flat.", "ask": {"ask": "What will happen?", "say": ["The fingers will be slow, and touch other keys", "They will play louder", "Nothing: that is how it is done"], "why": "Stand them up on their tips, and each one can walk by itself.", "picture": "lesson-flat"}},
         {"says": "Look at your hand from the side.", "check": ["There is room for an orange", "My fingers stand on their tips", "The thumb touches with its side, by the nail", "My wrist floats: it does not lean on the table"]},
         {"says": "Now on the keys: the thumb on C, and each finger on the next white one. They only rest: nobody presses yet.", "show": {"off": true}},
         {"says": "Only finger 3 goes down. The others wait on their keys: they do not point at the ceiling.", "show": {"press": ["e5"]}},
@@ -718,7 +718,7 @@
         {"says": "Your air is a ribbon: it comes out long and even, and the fingers walk over it.", "picture": "lesson-air"},
         {"says": "Breathe in without lifting your shoulders. Thumb on G, and blow until the boat gets to the island.", "blow": {"seconds": 4, "times": 3, "note": 67}},
         {"says": "Now three keys in the same breath. The finger changes, and the air goes on.", "tune": {"music": "G4:2 A4:2 | B4:4", "bpm": 80, "words": ["1", "2", "3"]}},
-        {"says": "This is what nearly everybody does at first: look at the ribbon.", "ask": {"ask": "Here one blows once for each key. How does it sound?", "say": ["In little bits, like hiccups", "Like a song", "Louder"], "why": "Blow once, and let the fingers change under it.", "picture": "lesson-air-cut"}},
+        {"says": "This is what nearly everybody does at first. Look in the drawing at how the air is cut.", "ask": {"ask": "Here one blows once for each key. How does it sound?", "say": ["In little bits, like hiccups", "Like a song", "Louder"], "why": "Blow once, and let the fingers change under it.", "picture": "lesson-air-cut"}},
         {"says": "If you run out of air soon, you are blowing too hard. Less air, and it lasts longer. Try to reach six!", "blow": {"seconds": 6, "times": 2, "note": 71}},
         {"says": "There and back in one breath: 1, 2, 3, 2, 1.", "tune": {"music": "G4 A4 B4 A4 | G4:4", "bpm": 72, "words": ["1", "2", "3", "2", "1"]}},
         {"says": "And if the same note comes again? The finger stays down. Say “too, too” into the tube, without voice.", "tune": {"music": "G4 G4 G4:2 | B4 B4 B4:2", "bpm": 76, "words": ["too", "too", "too", "too", "too", "too"]}},
@@ -827,7 +827,7 @@
       "steps": [
         {"says": "On this instrument two notes can sound together. Press G and B at the same time, and blow.", "show": {"press": ["g4", "b4"]}},
         {"says": "Now two neighbours: G and A.", "show": {"press": ["g4", "a4"]}},
-        {"says": "Try both once more, and listen.", "ask": {"ask": "Which two sound calm together?", "say": ["G and B, with a key in between", "G and A, side by side"], "why": "The neighbours rub against each other. Both things are useful in music: one rests, and the other bites."}},
+        {"says": "Try both once more, and listen.", "ask": {"ask": "Played together, which two notes sound soft, without clashing?", "say": ["G and B, with a key in between", "G and A, side by side"], "why": "The neighbours rub against each other. Both things are useful in music: one rests, and the other bites."}},
         {"says": "Friends skip a key each time. Touch the three friends: G, B and D.", "find": {"notes": [67, 71, 74], "any": true}},
         {"says": "On your melodica, one breath for each pair.", "check": ["G and B: fingers 1 and 3", "A and C: fingers 2 and 4", "B and D: fingers 3 and 5", "The two notes begin exactly together"]},
         {"says": "And when you want only one, let go of the one before in time. One goes down, the other goes up.", "tune": {"music": "G4 B4 A4 C5 | B4 D5 G4:2", "bpm": 72, "words": ["1", "3", "2", "4", "3", "5", "1"]}},
@@ -843,7 +843,7 @@
         {"says": "B lives on the middle line. Count from there.", "ask": {"ask": "Which note is this?", "say": ["C", "B", "D"], "why": "One place above B: in the gap, C.", "music": "C5:4"}},
         {"says": "Take each one home.", "place": {"notes": [74, 71, 72, 67, 69]}},
         {"says": "I write, and you touch the key.", "place": {"notes": [67, 71, 74, 72, 69], "on": "keys"}},
-        {"says": "Good readers do not say every name: they look at how far the jump is.", "ask": {"ask": "From line to line. How many keys do you skip?", "say": ["Just one", "Two of them", "None at all"], "why": "Between G and B there is only A.", "music": "G4:2 B4:2"}},
+        {"says": "Good readers do not say every name: they look at how far the jump is.", "ask": {"ask": "These two notes go from line to line. How many white keys do you skip?", "say": ["Just one", "Two of them", "None at all"], "why": "Between G and B there is only A.", "music": "G4:2 B4:2"}},
         {"says": "Read it aloud. Touch each note to see whether you were right.", "staff": {"music": "D5 B4 C5 A4 | B4 G4 A4:2"}},
         {"says": "And now without hearing it before. Your eyes go a little ahead of your fingers.", "tune": {"music": "G4 B4 D5 B4 | C5 A4 G4:2 | D5 C5 B4 A4 | G4:4", "bpm": 72, "ways": ["touch", "play"]}}
       ]
@@ -897,7 +897,7 @@
         {"says": "The hand opens like a fan: the thumb stays on G, and the little finger goes from D to E.", "show": {"press": ["e5"]}},
         {"says": "Open and close: D, E, D, E.", "find": {"notes": [74, 76, 74, 76, 74]}, "hands": {"right": ["g4", "a4", "b4", "c5", "d5"]}},
         {"says": "There is another way: the whole hand takes one step to the right, with the thumb on A.", "show": {"off": true}, "hands": {"right": ["a4", "b4", "c5", "d5", "e5"]}},
-        {"says": "Look at the notes before you begin.", "ask": {"ask": "A song has A, B, C, D and E, and never G. Which hand is better?", "say": ["The one with the thumb on A", "The open one, with the thumb on G"], "why": "If G is not coming, the hand need not stretch."}},
+        {"says": "Look at the notes before you begin.", "ask": {"ask": "A song has A, B, C, D and E, and never G. Where had your hand better be?", "say": ["With the thumb on A", "Open, with the thumb on G"], "why": "If G is not coming, the hand need not stretch."}},
         {"says": "A hand that stays open gets tired.", "check": ["I reach E, and my hand closes again at once", "My thumb is not stiff", "E is not louder than the others"]},
         {"says": "A star that everybody knows. Finger 5 plays D and E: open, and close.", "tune": {"music": "G4 G4 D5 D5 | E5 E5 D5:2 | C5 C5 B4 B4 | A4 A4 G4:2", "bpm": 88, "words": ["1", "1", "5", "5", "5", "5", "5", "4", "4", "3", "3", "2", "2", "1"]}, "hands": {"right": ["g4", "a4", "b4", "c5", "d5"]}}
       ],
@@ -937,7 +937,7 @@
         {"says": "Do you remember? Two black keys, and C on their left. Find two of them.", "find": {"notes": [60, 72], "any": true, "hidden": true}, "hands": {}},
         {"says": "Today your hand moves house: the thumb, on the high C. The others, each one on the next white key.", "show": {"off": true}},
         {"says": "And there are two new notes up there: F with the 4 and G with the 5.", "find": {"notes": [77, 79, 77, 79]}},
-        {"says": "C goes before two black keys. F goes before three.", "ask": {"ask": "Which white key goes just before the three black ones?", "say": ["F", "C", "G"], "why": "With C and F you find all the others."}},
+        {"says": "You already know where C is. Look now at the group of three black keys.", "ask": {"ask": "You put your thumb on the white key just before the three black ones. Which note is it?", "say": ["F", "C", "G"], "why": "With C and F you find all the others."}},
         {"says": "All of the new house, up and down.", "find": {"notes": [72, 74, 76, 77, 79, 77, 76, 74, 72]}},
         {"says": "Jumping and without lights.", "find": {"notes": [72, 79, 76, 77, 74], "hidden": true}},
         {"says": "Whoever puts the hand down in a hurry falls on the next key.", "order": [{"says": "I look for the two black keys"}, {"says": "The thumb goes to its C"}, {"says": "The other fingers rest, each on its key"}, {"says": "I breathe in"}, {"says": "I blow"}]},
@@ -952,7 +952,7 @@
       "steps": [
         {"says": "Music has sentences, as talking has, and one breathes where they end: after a long note, and never in the middle of a word. Listen, and lift a finger when one ends.", "tune": {"music": "E5 D5 C5 D5 | E5 E5 E5:2 | D5 D5 D5:2 | E5 G5 G5:2", "bpm": 92, "ways": ["listen"]}},
         {"says": "A quick breath, without letting go of the tube.", "check": ["I open the corners of my mouth, and the tube stays in its place", "My tummy fills, and not my shoulders", "It makes no noise"]},
-        {"says": "A curved line over several notes ties them together.", "ask": {"ask": "What does the curve ask for?", "say": ["One breath, without cutting between them", "To play them louder", "To repeat them"], "why": "“Too” on the first one, and the fingers do the rest. It is called a slur."}},
+        {"says": "A curved line over several notes ties them together.", "ask": {"ask": "What does that curve tell you to do?", "say": ["To join them: the tongue only on the first one", "To play them louder", "To breathe after each one"], "why": "“Too” on the first one, and the fingers do the rest. It is called a slur."}},
         {"says": "The first half of the little lamb. Breathe after each long note. Repeated notes: softly, with the tongue.", "tune": {"music": "E5 D5 C5 D5 | E5 E5 E5:2 | D5 D5 D5:2 | E5 G5 G5:2", "bpm": 92, "words": ["3", "2", "1", "2", "3", "3", "3", "2", "2", "2", "3", "5", "5"]}},
         {"says": "And the second half. Look: there is no long note until the end, so save your air.", "tune": {"music": "E5 D5 C5 D5 | E5 E5 E5 E5 | D5 D5 E5 D5 | C5:4", "bpm": 92, "words": ["3", "2", "1", "2", "3", "3", "3", "3", "2", "2", "3", "2", "1"]}}
       ]
@@ -1102,7 +1102,7 @@
       "hands": {"right": ["d5", "e5", "fs5", "g5", ""]},
       "steps": [
         {"says": "Everything comes again, a little further on. Find the two F sharps: the first of each group of three.", "find": {"notes": [66, 78], "any": true}, "hands": {}},
-        {"says": "From one F sharp to the next there are eight names: an octave.", "ask": {"ask": "How do they sound, one after the other?", "say": ["The same note, one small and one big", "Two notes that have nothing in common"], "why": "As when a child and a grown-up sing the same thing.", "music": "F#4:2 F#5:2", "hear": true, "bpm": 66}},
+        {"says": "From one F sharp to the next there are eight names: an octave.", "ask": {"ask": "How do they sound, one after the other?", "say": ["The same note, first low and then high", "Two notes that have nothing in common"], "why": "As when a child and a grown-up sing the same thing.", "music": "F#4:2 F#5:2", "hear": true, "bpm": 66}},
         {"says": "Up here the thumb lives on D, and the 3 falls on the black key.", "find": {"notes": [74, 76, 78, 79, 78, 76, 74]}},
         {"says": "On the staff it is on the top line, with G sitting on top.", "staff": {"music": "D5 E5 F#5 G5", "names": true, "key": 1}},
         {"says": "High notes do not want more air: they want a calm throat.", "blow": {"seconds": 4, "times": 2, "note": 78}},
@@ -1129,10 +1129,10 @@
       "hands": {"right": ["a4", "b4", "cs5", "d5", "e5"]},
       "steps": [
         {"says": "C sharp is the first of the two black keys: just on the right of C. Find both.", "find": {"notes": [61, 73], "any": true}, "hands": {}},
-        {"says": "Do not take one group for the other.", "ask": {"ask": "F sharp and C sharp are both the first of a group. Which one is in the group of two?", "say": ["C sharp", "F sharp"], "why": "C goes before two, and F before three: the same with their sharps."}},
+        {"says": "Do not take one group for the other.", "ask": {"ask": "F sharp and C sharp are, each one, the first black key of their group. Which one is in the group of two?", "say": ["C sharp", "F sharp"], "why": "C goes before two, and F before three: the same with their sharps."}},
         {"says": "The thumb on A, and the 3 on the black key.", "find": {"notes": [69, 71, 73, 74, 76, 74, 73, 71, 69]}},
         {"says": "D, C sharp, D: they are so near that they nearly touch. Let the 3 and the 4 whisper.", "tune": {"music": "D5 C#5 D5:2 | D5 C#5 B4 A4 | D5:4", "bpm": 80, "key": 2, "words": ["4", "3", "4", "4", "3", "2", "1", "4"]}},
-        {"says": "Two sharps at the beginning of the staff.", "ask": {"ask": "Which notes are black in the whole song?", "say": ["F and C", "Only F", "G and D"], "why": "They always come in that order: first F, and then C. It is the key of D.", "music": "D5:4", "key": 2}},
+        {"says": "Two sharps at the beginning of the staff.", "ask": {"ask": "Which notes are played on a black key in the whole song?", "say": ["F and C", "Only F", "G and D"], "why": "They always come in that order: first F, and then C. It is the key of D.", "music": "D5:4", "key": 2}},
         {"says": "The scale of D: the same road as that of G. 1, 2, 3, thumb, 2, 3, 4, 5.", "tune": {"music": "D4 E4 F#4 G4 | A4 B4 C#5 D5", "bpm": 76, "key": 2, "words": ["1", "2", "3", "1", "2", "3", "4", "5"]}, "hands": {}},
         {"says": "Friar James, with bells of silver. Fingers 1, 2 and 3 begin.", "tune": {"music": "A4 B4 C#5 A4 | A4 B4 C#5 A4 | C#5 D5 E5:2 | C#5 D5 E5:2", "bpm": 100, "key": 2}}
       ],
@@ -1173,7 +1173,7 @@
         {"says": "Touch the three.", "find": {"notes": [60, 64, 67], "any": true}},
         {"says": "Now all at once, blowing. It wants more air: there are three doors open.", "check": ["All three sound, also the one of the 3", "Fingers 2 and 4 are not touching anything", "They begin and end together"]},
         {"says": "The same chord, note by note, is a tune.", "tune": {"music": "C4 E4 G4 E4 | C4 E4 G4 E4 | C4:4", "bpm": 88, "words": ["1", "3", "5", "3", "1", "3", "5", "3", "1"]}},
-        {"says": "Move the same shape to other keys: F, A, C. And then G, B, D.", "ask": {"ask": "You have the thumb on G and do the same. Which chord comes out?", "say": ["G, B, D", "G, A, B", "G, C, F"], "why": "Always one yes, one no, one yes, one no, one yes."}},
+        {"says": "Move the same shape to other keys: F, A, C.", "ask": {"ask": "You have the thumb on G and do the same. Which chord comes out?", "say": ["G, B, D", "G, A, B", "G, C, F"], "why": "Always one yes, one no, one yes, one no, one yes."}},
         {"says": "With this chord you accompany a friend: C, E and G together, two steps each time. This is what your friend plays.", "tune": {"music": "C4 D4 E4 C4 | C4 D4 E4 C4 | E4 F4 G4:2 | E4 F4 G4:2", "bpm": 88}}
       ]
     },
@@ -1182,8 +1182,8 @@
       "title": "E flat, high and low",
       "steps": [
         {"says": "E flat is the second of the two black keys: just on the left of E. Find both.", "find": {"notes": [63, 75], "any": true}, "hands": {}},
-        {"says": "Two flats at the beginning of the staff.", "ask": {"ask": "Which notes go to the black key?", "say": ["B and E", "Only B", "E and A"], "why": "First B, and then E: they always come in that order.", "music": "G4:4", "key": -2}},
-        {"says": "Close your eyes.", "ask": {"ask": "What colour is this one?", "say": ["Dark: it is in minor", "Bright: it is in major"], "why": "G, A, B flat. With B natural it would be bright: one single key changes the whole story.", "music": "G4 A4 Bb4 G4 | Bb4 A4 G4:2", "hear": true, "bpm": 76}},
+        {"says": "Two flats at the beginning of the staff.", "ask": {"ask": "Which notes are played on a black key?", "say": ["B and E", "Only B", "E and A"], "why": "First B, and then E: they always come in that order.", "music": "G4:4", "key": -2}},
+        {"says": "Close your eyes.", "ask": {"ask": "How does this tune sound?", "say": ["Dark: it is in minor", "Bright: it is in major"], "why": "G, A, B flat. With B natural it would be bright: one single key changes the whole story.", "music": "G4 A4 Bb4 G4 | Bb4 A4 G4:2", "hear": true, "bpm": 76}},
         {"says": "The home of G minor. The 3 is on the black key.", "find": {"notes": [67, 69, 70, 72, 74, 72, 70, 69, 67]}, "hands": {"right": ["g4", "a4", "bb4", "c5", "d5"]}},
         {"says": "For E flat, the little finger goes one little step up, and comes back: D, E flat, D.", "tune": {"music": "D5 Eb5 D5:2 | C5 D5 Bb4:2", "bpm": 76, "key": -2, "words": ["5", "5", "5", "4", "5", "3"]}, "hands": {"right": ["g4", "a4", "bb4", "c5", "d5"]}},
         {"says": "A story in a low voice. Blow a little more where it climbs, and let it go out at the end.", "tune": {"music": "G4 Bb4 D5:2 | Eb5 D5 C5:2 | D5 C5 Bb4 A4 | G4:4", "bpm": 80, "key": -2}, "hands": {"right": ["g4", "a4", "bb4", "c5", "d5"]}}
@@ -1196,7 +1196,7 @@
       "hands": {"right": ["e4", "fs4", "gs4", "a4", "b4"]},
       "steps": [
         {"says": "The last key you had left: the one in the middle of the three black ones.", "find": {"notes": [68]}},
-        {"says": "With it you have them all. Let us count.", "ask": {"ask": "How many different notes are there, from one C to the next, black and white?", "say": ["Twelve", "Seven", "Eighty-eight"], "why": "Seven white ones and five black ones. All the songs you know are made with those twelve."}},
+        {"says": "Each black key has two names, one from each neighbour.", "ask": {"ask": "What else is G sharp called?", "say": ["A flat", "G flat", "B flat"], "why": "It lies between G and A: G sharp from below, A flat from above."}},
         {"says": "The thumb on E: two black keys together, with the 2 and the 3.", "find": {"notes": [64, 66, 68, 69, 71, 69, 68, 66, 64]}},
         {"says": "G sharp nearly always wants to go to A. Listen to how it pulls.", "ask": {"ask": "Is the tune at rest?", "say": ["No: it wants to go up one little step", "Yes, it has got home"], "why": "It is called the leading note: it leads you home by the hand.", "music": "A4 B4 C5 B4 | A4 G#4:3", "hear": true, "bpm": 84}},
         {"says": "Let it get there: A, G sharp, A.", "tune": {"music": "A4 G#4 A4:2 | B4 G#4 A4:2", "bpm": 80, "words": ["4", "3", "4", "5", "3", "4"]}},
@@ -1209,7 +1209,7 @@
       "title": "The ramp: all the keys in a row",
       "steps": [
         {"says": "Going up through all the keys, black and white, is not a stair: it is a ramp.", "find": {"notes": [67, 68, 69, 70, 71, 72, 73, 74]}},
-        {"says": "It has its own fingers. The 3 does the black ones, and the thumb the white ones.", "ask": {"ask": "Between B and C there is no black key. What does one do there?", "say": ["The thumb plays B, and the 2 plays C", "The 3 plays both", "One of them is skipped"], "why": "The same between E and F: two white ones together, 1 and 2."}},
+        {"says": "It has its own fingers. The 3 does the black ones, and the thumb the white ones.", "ask": {"ask": "You go up playing every key, white and black. With which fingers do you play B and C, that have no black key in between?", "say": ["B with the thumb, and C with the 2", "Both with the 3", "Both with the thumb"], "why": "The same between E and F: two white ones together, 1 and 2."}},
         {"says": "The beginning, very slowly: 1, 3, 1, 3, 1.", "tune": {"music": "G4 G#4 A4 A#4 | B4:4", "bpm": 63, "words": ["1", "3", "1", "3", "1"]}},
         {"says": "The hand goes sideways, like a crab, very near the black keys.", "check": ["The thumb hardly moves from the black keys", "My hand does not hop up and down", "It sounds like a ramp, without steps"]},
         {"says": "All of the ramp, up to D.", "tune": {"music": "G4 G#4 A4 A#4 | B4 C5 C#5 D5", "bpm": 66, "words": ["1", "3", "1", "3", "1", "2", "3", "1"]}},
@@ -1234,7 +1234,7 @@
       "title": "Where the phrase is going",
       "steps": [
         {"says": "Say it: “Tomorrow we go to the BEACH”. One word shines, and the others walk towards it. Tunes do the same."},
-        {"says": "Listen to this phrase.", "ask": {"ask": "Which note is it going to?", "say": ["The highest and longest one, in the middle", "The first one", "To none: they are all the same"], "why": "Very often the most important note is high, or long, or both.", "music": "G4 A4 B4 D5 | E5:3 D5 | C5 B4 A4:2 | G4:4", "hear": true, "bpm": 80}},
+        {"says": "Listen to this phrase.", "ask": {"ask": "Which note is it going to?", "say": ["The highest one, at the beginning of the second bar", "The first one", "To none: they all weigh the same"], "why": "Very often the most important note is high, or long, or both.", "music": "G4 A4 B4 D5 | E5:3 D5 | C5 B4 A4:2 | G4:4", "hear": true, "bpm": 80}},
         {"says": "First with the air alone, on one key: let it grow up to the middle, and go down.", "blow": {"seconds": 6, "times": 2, "note": 71}},
         {"says": "Now with its notes. Each one a little nearer to E; and from there, back home.", "tune": {"music": "G4 A4 B4 D5 | E5:3 D5 | C5 B4 A4:2 | G4:4", "bpm": 80}},
         {"says": "The most usual mistake: a bump on each bar, as if one stamped on every word.", "check": ["I can say which note my phrase goes to", "The air grows little by little, not suddenly", "The last note goes out softly, and is not cut"]},
@@ -1273,16 +1273,6 @@
       "level": 1,
       "questions": [
         {
-          "ask": "What sounds inside a melodica?",
-          "say": ["Small metal reeds that the air moves", "Strings struck by hammers", "A loudspeaker", "Pipes like those of an organ"],
-          "why": "There is one for each key."
-        },
-        {
-          "ask": "Which of these is a relative of the melodica?",
-          "say": ["The accordion", "The piano", "The violin", "The trumpet"],
-          "why": "Also the harmonica: all three sound with reeds and air."
-        },
-        {
           "ask": "You press a key without blowing. What happens?",
           "say": ["Nothing sounds", "It sounds softly", "It sounds for a moment"],
           "why": "The key only opens the way: the sound is made by the air."
@@ -1293,8 +1283,8 @@
           "why": "It is not a piano: the finger does not change the sound."
         },
         {
-          "ask": "How do you repeat the same note?",
-          "say": ["With the tongue, without lifting the finger", "Letting go of the tube", "With another finger each time", "Blowing harder"],
+          "ask": "You play the same key several times. How do the notes come apart?",
+          "say": ["With the tongue: the finger may stay down", "Letting go of the tube", "Pressing the key harder", "Blowing harder"],
           "why": "The tongue says “doo” again, and the finger does not notice."
         },
         {
@@ -1303,19 +1293,14 @@
           "why": "From 1 to 5, from the thumb to the little finger, as in the piano."
         },
         {
-          "ask": "Where is C?",
-          "say": ["Just before a group of two black keys", "Just before a group of three black keys", "Between two black keys", "It is a black key"],
+          "ask": "Black keys come in groups of two and of three. Where is C?",
+          "say": ["The white key just before a group of two", "The white key just before a group of three", "The white key between the two black ones"],
           "why": "Find the groups of two, and you will have every C."
         },
         {
-          "ask": "Where is F?",
-          "say": ["Just before a group of three black keys", "Just before a group of two black keys", "In the middle of the three black keys", "It is the last key"],
+          "ask": "Black keys come in groups of two and of three. Where is F?",
+          "say": ["The white key just before a group of three", "The white key just before a group of two", "The white key between the two black ones"],
           "why": "C goes before the two, and F before the three."
-        },
-        {
-          "ask": "Between which notes is there no black key?",
-          "say": ["Between E and F", "Between C and D", "Between F and G", "Between G and A"],
-          "why": "Nor between B and C. They are already a semitone apart."
         },
         {
           "ask": "How many black keys are there in an octave?",
@@ -1328,12 +1313,12 @@
           "why": "Each black key has two names: that of the neighbour below, sharp, and that of the one above, flat."
         },
         {
-          "ask": "How do you get further along the keys without a gap?",
+          "ask": "You go up along the keys and run out of fingers. How do you go on without cutting the sound?",
           "say": ["The thumb passes below the other fingers", "The whole hand leaps", "With a finger only", "Stopping to breathe"],
           "why": "It gets ready before its turn comes."
         },
         {
-          "ask": "What is the button at the end for?",
+          "ask": "There is a button at the end of the melodica. What is it for?",
           "say": ["To let out the water: press it and blow", "To change the instrument", "To play louder", "To turn it off"],
           "why": "Your breath leaves water inside. Take it out before putting it away."
         },
@@ -1341,6 +1326,64 @@
           "ask": "What is the long tube good for?",
           "say": ["To play with it on the table, seeing the keys", "To sound higher", "To need less air", "So that two may play"],
           "why": "And the tube is yours: it is not shared."
+        }
+      ]
+    },
+    {
+      "id": "playing",
+      "title": "Playing your melodica",
+      "says": "What to do with the fingers, the tongue and the air when something does not come out",
+      "level": 2,
+      "questions": [
+        {
+          "ask": "Which black keys are there in the scale of D major?",
+          "say": ["F sharp and C sharp", "B flat and E flat", "Only F sharp"],
+          "why": "The key signature has two sharps, and they are those."
+        },
+        {
+          "ask": "The scale of C, going up: C, D, E with fingers 1, 2 and 3. Which finger plays F?",
+          "say": ["The thumb, passing below", "Finger 4", "Finger 5"],
+          "why": "So there are fingers left to reach the next C."
+        },
+        {
+          "ask": "Going down the scale of C, the thumb is on F. Which finger plays E?",
+          "say": ["Finger 3, passing over the thumb", "Finger 2", "The thumb again"],
+          "why": "And after it come 2 and 1, on D and C."
+        },
+        {
+          "ask": "You blow harder, and it sounds hoarse. What do you do?",
+          "say": ["Blow a little less", "Press the key harder", "Blow even harder"],
+          "why": "Each reed has a limit: beyond it, the sound breaks and goes down."
+        },
+        {
+          "ask": "Three keys at once sound weaker than one. What do they need?",
+          "say": ["More air", "The fingers pressing harder", "A shorter tube"],
+          "why": "The same air is shared by three reeds."
+        },
+        {
+          "ask": "Four notes under a slur. On which ones do you use the tongue?",
+          "say": ["Only on the first one", "On all four", "On the last one"],
+          "why": "The air does not stop, and the fingers do the rest."
+        },
+        {
+          "ask": "While you play, it gurgles. What is it?",
+          "say": ["Water: open its button and blow", "A reed that is broken", "The tube is too long"],
+          "why": "The breath leaves drops inside."
+        },
+        {
+          "ask": "Between two notes that follow each other, both sound together for a moment. Why?",
+          "say": ["A finger has not got up in time", "There is too much air", "The tongue is late"],
+          "why": "One goes up as the other goes down."
+        },
+        {
+          "ask": "The hand has to jump to another place of the keyboard, and there is a rest. When does it move?",
+          "say": ["During the rest, so as to be there before", "When the next note has to sound", "It makes no difference"],
+          "why": "The eyes go first, and the hand waits over its keys."
+        },
+        {
+          "ask": "One bar goes wrong every time. What helps most?",
+          "say": ["That bar alone, slowly, and then with those beside it", "The whole piece from the beginning, again and again", "The whole piece, faster"],
+          "why": "It is repeated only where it is needed, and then it is sewn to the rest."
         }
       ]
     },
@@ -1371,7 +1414,7 @@
         {
           "ask": "What tune begins like this? Read it in your head.",
           "say": ["Frère Jacques", "Mary Had a Little Lamb", "Twinkle, Twinkle, Little Star", "When the Saints Go Marching In"],
-          "why": "Each little idea is said twice: that is why it works as a canon.",
+          "why": "Each idea comes twice, and they all sound well together: that is why it is sung as a canon.",
           "music": "G4 A4 B4 G4 | G4 A4 B4 G4 | B4 C5 D5:2 | B4 C5 D5:2",
           "key": 1,
           "meter": [4, 4],
@@ -1434,7 +1477,7 @@
         {
           "ask": "What tune begins like this? Read it in your head.",
           "say": ["Mary Had a Little Lamb", "Ode to Joy", "Jingle Bells", "Twinkle, Twinkle, Little Star"],
-          "why": "Down three steps and up again, and the first note three times.",
+          "why": "Two steps down and up again, and the first note three times.",
           "music": "B4 A4 G4 A4 | B4 B4 B4:2 | A4 A4 A4:2 | B4 D5 D5:2",
           "key": 1,
           "meter": [4, 4],
@@ -1457,84 +1500,6 @@
           "key": 1,
           "meter": [3, 4],
           "bpm": 88
-        }
-      ]
-    },
-    {
-      "id": "the-orchestra",
-      "title": "The orchestra",
-      "says": "Its instruments, its families, and who does what in it",
-      "level": 2,
-      "questions": [
-        {
-          "ask": "Which of these is a string instrument?",
-          "say": ["The cello", "The oboe", "The trombone", "The timpani"],
-          "why": "It is played with a bow, and it rests on the floor between the knees."
-        },
-        {
-          "ask": "Which of these is a brass instrument?",
-          "say": ["The trombone", "The clarinet", "The cello", "The saxophone"],
-          "why": "In the brass the lips vibrate inside a mouthpiece. A saxophone is made of brass, but it sounds with a reed."
-        },
-        {
-          "ask": "Which of these is a woodwind instrument?",
-          "say": ["The clarinet", "The trumpet", "The viola", "The xylophone"],
-          "why": "The flute, the oboe, the clarinet and the bassoon are the woodwind of the orchestra."
-        },
-        {
-          "ask": "Which of these is a percussion instrument?",
-          "say": ["The timpani", "The double bass", "The oboe", "The trumpet"],
-          "why": "Large drums that are tuned: each one gives a note."
-        },
-        {
-          "ask": "Which one gives the A for the orchestra to tune?",
-          "say": ["The oboe", "The flute", "The timpani", "The harp"],
-          "why": "Its sound is steady and easy to hear among the others."
-        },
-        {
-          "ask": "Which is the largest of the violin family, and the lowest?",
-          "say": ["The double bass", "The cello", "The viola", "The violin"],
-          "why": "It is played standing up, or on a high stool."
-        },
-        {
-          "ask": "What family does the saxophone belong to?",
-          "say": ["Woodwind", "Brass", "Strings", "Percussion"],
-          "why": "What counts is how it sounds, and not what it is made of: it has a reed, like the clarinet."
-        },
-        {
-          "ask": "How many strings does a violin have?",
-          "say": ["Four", "Five", "Six", "Three"],
-          "why": "G, D, A and E, from low to high."
-        },
-        {
-          "ask": "What does the conductor do?",
-          "say": ["Marks the beat and the character for everybody", "Plays the hardest part", "Writes the music", "Turns the pages"],
-          "why": "With the hands and the eyes, and without making a sound."
-        },
-        {
-          "ask": "How does the sound of a piano begin?",
-          "say": ["A hammer strikes a string", "The air makes a reed vibrate", "A small claw plucks a string", "The air goes through a pipe"],
-          "why": "The one that plucks its strings is the harpsichord."
-        },
-        {
-          "ask": "How many play in a quartet?",
-          "say": ["Four", "Three", "Five", "Eight"],
-          "why": "Duo, trio, quartet, quintet: two, three, four and five."
-        },
-        {
-          "ask": "Which is the highest voice of a choir?",
-          "say": ["Soprano", "Alto", "Tenor", "Bass"],
-          "why": "From high to low: soprano, alto, tenor and bass."
-        },
-        {
-          "ask": "What is a concerto?",
-          "say": ["A work for a soloist with an orchestra", "A song for a choir", "A dance in three beats", "A work for a single instrument"],
-          "why": "The soloist and the orchestra talk to each other, usually in three movements."
-        },
-        {
-          "ask": "Which one has a slide instead of keys or valves?",
-          "say": ["The trombone", "The trumpet", "The clarinet", "The flute"],
-          "why": "It changes the length of its tube by moving the arm."
         }
       ]
     }
