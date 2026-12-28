@@ -19,3 +19,21 @@ licence: GPL-3.0-only
 
 # The instrument of the pieces that do not say another
 instrument: Melodica
+
+# Works of Tutti Flute that are also for this instrument: they are only named here, and live there
+also: btmusicbooks:satie-gnossienne-1, btmusicbooks:satie-gymnopedie-1, btmusicbooks:marcello-adagio, btmusicbooks:bach-air,
+  btmusicbooks:gonzaga-corta-jaca, btmusicbooks:mascagni-intermezzo, btmusicbooks:vivaldi-winter-largo, btmusicbooks:bach-arioso,
+  btmusicbooks:mozart-ave-verum, btmusicbooks:hoffstetter-serenade, btmusicbooks:gluck-orphee, btmusicbooks:bach-gounod-ave-maria,
+  btmusicbooks:ave-maria, btmusicbooks:bellini-casta-diva, btmusicbooks:chopin-prelude-28-15, btmusicbooks:chopin-nocturno,
+  btmusicbooks:chopin-waltz-69-2, btmusicbooks:brahms-waltz-39-15, btmusicbooks:bizet-arlesienne, btmusicbooks:macdowell-wild-rose,
+  btmusicbooks:pequenos-cisnes, btmusicbooks:chopin-etude-10-3, btmusicbooks:silva-primeiro-amor, btmusicbooks:koehler-op30-3,
+  btmusicbooks:nielsen-taagen, btmusicbooks:handel-impertinence-494, btmusicbooks:couperin-menuet-in-d, btmusicbooks:purcell-new-minuet,
+  btmusicbooks:rameau-minuet-a-minor, btmusicbooks:krieger-minuet-a-minor, btmusicbooks:bach-minuet-115, btmusicbooks:bach-piece-131,
+  btmusicbooks:bach-minuet-120, btmusicbooks:bach-minuet-116, btmusicbooks:bach-minuet-121, btmusicbooks:bach-minuet-132, btmusicbooks:bach-march-124,
+  btmusicbooks:bach-minuet-113, btmusicbooks:bach-minuet-814, btmusicbooks:bach-minuet-815, btmusicbooks:bach-minuet-825, btmusicbooks:bach-air-813,
+  btmusicbooks:bach-bourree-816, btmusicbooks:handel-bourree-363b, btmusicbooks:bach-little-prelude-941, btmusicbooks:bach-invention-4,
+  btmusicbooks:bach-invention-7, btmusicbooks:bach-goldberg-canon-3, btmusicbooks:bach-goldberg-canon-6, btmusicbooks:bach-art-of-fugue-1,
+  btmusicbooks:bach-fugue-849, btmusicbooks:fuga-fa-sostenido, btmusicbooks:lasso-o-maria-clausus-hortus, btmusicbooks:morley-la-torello,
+  btmusicbooks:bach-offering-perpetual-canon, btmusicbooks:haendel-do, btmusicbooks:marcello-2-10, btmusicbooks:philidor-re, btmusicbooks:concierto-sol,
+  btmusicbooks:telemann-canon-1, btmusicbooks:davidson-p75-1, btmusicbooks:davidson-p39-1, btmusicbooks:davidson-p50-1, btmusicbooks:aguas-tyne,
+  btmusicbooks:mozart-andante
