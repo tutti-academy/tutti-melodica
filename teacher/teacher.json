@@ -4410,6 +4410,19 @@
           }
         },
         {
+          "says": "These are your first notes: C, D and E. They will come in any order, for as long as you need. The ribbon waits for you: look which one it is, get ready, and then play.",
+          "practise": {
+            "notes": [
+              "C4",
+              "D4",
+              "E4"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8
+          }
+        },
+        {
           "says": "Three questions, and then each of the three notes, slowly.",
           "recap": [
             {
@@ -5632,6 +5645,25 @@
               "do": "There the tune turns round and comes down: 5, 4, 3, 2. Do only those four in silence, three times, and join them to the beginning."
             }
           ]
+        },
+        {
+          "says": "Now F and G, mixed with notes that you know, until they come out at the first go. The ribbon waits for you: look, get ready, and then play.",
+          "practise": {
+            "notes": [
+              "C4",
+              "D4",
+              "E4",
+              "F4",
+              "G4"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "F4",
+              "G4"
+            ]
+          }
         },
         {
           "says": "Three questions.",
@@ -8417,6 +8449,27 @@
           }
         },
         {
+          "says": "Practice for as long as you need: A and B come often, and never where you expect them. If one does not come out, that bar will come back in a while.",
+          "practise": {
+            "notes": [
+              "C4",
+              "D4",
+              "E4",
+              "F4",
+              "G4",
+              "A4",
+              "B4"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "A4",
+              "B4"
+            ]
+          }
+        },
+        {
           "says": "Three questions.",
           "recap": [
             {
@@ -8683,6 +8736,27 @@
               "·",
               "·",
               "·"
+            ]
+          }
+        },
+        {
+          "says": "Let us see whether C and D come out without thinking. I make up the music as you go, so it cannot be learnt by heart: it has to be read.",
+          "practise": {
+            "notes": [
+              "C5",
+              "E4",
+              "F4",
+              "G4",
+              "A4",
+              "B4",
+              "D5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "C5",
+              "D5"
             ]
           }
         },
@@ -12580,6 +12654,28 @@
           }
         },
         {
+          "says": "Now E, F and G, mixed with notes that you know, until they come out at the first go. The ribbon waits for you: look, get ready, and then play.",
+          "practise": {
+            "notes": [
+              "C5",
+              "A4",
+              "B4",
+              "D5",
+              "E5",
+              "F5",
+              "G5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "E5",
+              "F5",
+              "G5"
+            ]
+          }
+        },
+        {
           "says": "Three questions. With this home you now have twelve white keys, from the low C to the high G.",
           "recap": [
             {
@@ -13139,6 +13235,26 @@
           }
         },
         {
+          "says": "Finding B flat once is easy: what counts is finding it from any other note. Here are bars made for that. Think which finger goes first, and then blow.",
+          "practise": {
+            "notes": [
+              "F4",
+              "E4",
+              "G4",
+              "A4",
+              "Bb4",
+              "C5",
+              "D5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "Bb4"
+            ]
+          }
+        },
+        {
           "says": "Two questions.",
           "recap": [
             {
@@ -13354,6 +13470,26 @@
               "3",
               "2",
               "2"
+            ]
+          }
+        },
+        {
+          "says": "Now F sharp, mixed with notes that you know, until it comes out at the first go. The ribbon waits for you: look, get ready, and then play.",
+          "practise": {
+            "notes": [
+              "G4",
+              "C4",
+              "D4",
+              "E4",
+              "F#4",
+              "A4",
+              "B4"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "F#4"
             ]
           }
         },
@@ -19612,6 +19748,26 @@
           }
         },
         {
+          "says": "Practice for as long as you need: F sharp comes often, and never where you expect it. If it does not come out, that bar will come back in a while.",
+          "practise": {
+            "notes": [
+              "G5",
+              "A4",
+              "B4",
+              "C5",
+              "D5",
+              "E5",
+              "F#5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "F#5"
+            ]
+          }
+        },
+        {
           "says": "Two questions.",
           "recap": [
             {
@@ -23955,6 +24111,46 @@
               "cs5",
               "d5",
               "e5"
+            ]
+          }
+        },
+        {
+          "says": "First C sharp below, and those that live near it.",
+          "practise": {
+            "notes": [
+              "D4",
+              "C#4",
+              "E4",
+              "F4",
+              "G4",
+              "A4",
+              "Bb4"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 6,
+            "fresh": [
+              "C#4"
+            ]
+          }
+        },
+        {
+          "says": "And now C sharp above. Think first where it is, and then play.",
+          "practise": {
+            "notes": [
+              "D5",
+              "G4",
+              "A4",
+              "B4",
+              "C#5",
+              "E5",
+              "F#5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 6,
+            "fresh": [
+              "C#5"
             ]
           }
         },
@@ -30877,6 +31073,46 @@
           ]
         },
         {
+          "says": "First E flat below, and those that live near it.",
+          "practise": {
+            "notes": [
+              "Bb4",
+              "C4",
+              "D4",
+              "Eb4",
+              "F4",
+              "G4",
+              "A4"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 6,
+            "fresh": [
+              "Eb4"
+            ]
+          }
+        },
+        {
+          "says": "And now E flat above. Think first where it is, and then play.",
+          "practise": {
+            "notes": [
+              "Bb4",
+              "A4",
+              "C5",
+              "D5",
+              "Eb5",
+              "F5",
+              "G5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 6,
+            "fresh": [
+              "Eb5"
+            ]
+          }
+        },
+        {
           "says": "Three questions, and then the two new notes, one by one.",
           "recap": [
             {
@@ -32650,6 +32886,26 @@
           }
         },
         {
+          "says": "Let us see whether G sharp comes out without thinking. I make up the music as you go, so it cannot be learnt by heart: it has to be read.",
+          "practise": {
+            "notes": [
+              "A4",
+              "D4",
+              "E4",
+              "F4",
+              "G#4",
+              "B4",
+              "C5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "G#4"
+            ]
+          }
+        },
+        {
           "says": "Two questions, and then the note alone.",
           "recap": [
             {
@@ -33971,6 +34227,28 @@
           ]
         },
         {
+          "says": "Let us see whether A, B and C come out without thinking. I make up the music as you go, so it cannot be learnt by heart: it has to be read.",
+          "practise": {
+            "notes": [
+              "C6",
+              "D5",
+              "E5",
+              "F5",
+              "G5",
+              "A5",
+              "B5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "A5",
+              "B5",
+              "C6"
+            ]
+          }
+        },
+        {
           "says": "Two questions, and then the three notes, one by one.",
           "recap": [
             {
@@ -34352,6 +34630,29 @@
           }
         },
         {
+          "says": "Now F, G, A and B, mixed with notes that you know, until they come out at the first go. The ribbon waits for you: look, get ready, and then play.",
+          "practise": {
+            "notes": [
+              "C4",
+              "F3",
+              "G3",
+              "A3",
+              "B3",
+              "D4",
+              "E4"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "F3",
+              "G3",
+              "A3",
+              "B3"
+            ]
+          }
+        },
+        {
           "says": "Two questions, and then the four notes.",
           "recap": [
             {
@@ -34699,6 +35000,49 @@
               "a5",
               "bb5",
               "c6"
+            ]
+          }
+        },
+        {
+          "says": "First F sharp, G sharp and B flat below, and those that live near them.",
+          "practise": {
+            "notes": [
+              "G3",
+              "F#3",
+              "G#3",
+              "A3",
+              "Bb3",
+              "C4",
+              "D4"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 6,
+            "fresh": [
+              "F#3",
+              "G#3",
+              "Bb3"
+            ]
+          }
+        },
+        {
+          "says": "And now G sharp and B flat above. Think first where they are, and then play.",
+          "practise": {
+            "notes": [
+              "F5",
+              "E5",
+              "G5",
+              "G#5",
+              "A5",
+              "Bb5",
+              "C6"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 6,
+            "fresh": [
+              "G#5",
+              "Bb5"
             ]
           }
         },
