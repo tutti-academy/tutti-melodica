@@ -1,0 +1,14 @@
+title: Boil them cabbage down
+title.es: Boil them cabbage down
+subtitle: Repeated notes, first slow and then quick
+subtitle.es: Notas repetidas, primero lentas y luego rápidas
+composer: Traditional
+collection: Songs
+about: A tune of the fiddlers of the United States, nearly all of it on repeated notes. The second time, some of the notes run. A number is written only when the finger changes.
+about.es: Una melodía de los violinistas populares de Estados Unidos, hecha casi entera de notas repetidas. La segunda vez, algunas corren. Solo hay número cuando cambia el dedo.
+rights: An American fiddle tune. In the public domain. This setting was written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 84
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

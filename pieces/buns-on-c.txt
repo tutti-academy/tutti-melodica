@@ -1,0 +1,14 @@
+title: Hot cross buns
+title.es: Hot cross buns: el pregón de los bollos
+subtitle: Three keys, from C to E
+subtitle.es: Tres teclas, de Do a Mi
+composer: Traditional
+collection: Songs
+about: The cry of an English bun seller, who goes up and down the street and comes back. The part in the middle was written for this page, and its notes are all even. The numbers over the notes are the fingers, with the thumb on middle C.
+about.es: El pregón de un vendedor de bollos inglés, que va calle arriba, calle abajo, y vuelve. La parte del centro se escribió para esta página, y todas las notas van iguales. Los números de encima de las notas son los dedos, con el pulgar en el Do central.
+rights: An English street cry. In the public domain. This setting was written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 76
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

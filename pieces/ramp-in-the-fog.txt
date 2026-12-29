@@ -1,0 +1,14 @@
+title: A ramp in the fog
+title.es: Una rampa en la niebla
+subtitle: Study by half steps
+subtitle.es: Estudio por semitonos
+composer: Tutti Academy
+collection: Studies
+about: Somebody goes up a ramp in the fog, stops on the A, and goes on. Then the way down, a clearing with the G sharp of A minor, and the whole ramp in quavers.
+about.es: Alguien sube una rampa entre la niebla, se para en el La y sigue. Después viene la bajada, un claro con el Sol sostenido de La menor, y la rampa entera en corcheas.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 76
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

@@ -1,0 +1,14 @@
+title: Three jumps
+title.es: Tres saltos
+subtitle: Study for the hand that moves in a rest
+subtitle.es: Estudio para la mano que se muda en un silencio
+composer: Tutti Academy
+collection: Studies
+about: A small jump, a big one, and the one that goes to the upper floor. The number 1 says where the thumb lands. At the end, back home.
+about.es: Un salto pequeño, uno grande y el que sube al piso de arriba. El número 1 dice dónde aterriza el pulgar. Al final, de vuelta a casa.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 80
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

@@ -1,0 +1,14 @@
+title: Three minor stories
+title.es: Tres historias en menor
+subtitle: Study in D, E and G minor
+subtitle.es: Estudio en Re, Mi y Sol menor
+composer: Tutti Academy
+collection: Studies
+about: The same story told three times, each time a little higher: in D minor, in E minor and in G minor. The fingers are nearly always the same, and a black key falls in another place. At the end, eight bars for the E flat joined to the D.
+about.es: La misma historia contada tres veces, cada vez un poco más arriba: en Re menor, en Mi menor y en Sol menor. Los dedos son casi siempre los mismos, y la tecla negra cae en otro sitio. Al final, ocho compases para el Mi bemol ligado al Re.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 88
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

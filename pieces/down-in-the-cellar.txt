@@ -1,0 +1,14 @@
+title: Down in the cellar
+title.es: Abajo, en la bodega
+subtitle: Study for the lowest notes
+subtitle.es: Estudio para las notas más graves
+composer: Tutti Academy
+collection: Studies
+about: A slow walk among barrels, around middle C and below it: first with the thumb on A, then on F and on G. On many melodicas the low notes take a moment to speak: if yours are like that, begin the air a little before the beat.
+about.es: Un paseo lento entre barriles, alrededor del Do central y por debajo: primero con el pulgar en el La, después en el Fa y en el Sol. En muchas melódicas las graves tardan un momento en hablar: si es tu caso, empieza el aire un poco antes del tiempo.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 80
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

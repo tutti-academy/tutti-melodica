@@ -1,0 +1,14 @@
+title: The window
+title.es: La ventana
+subtitle: Study in G for F sharp, low and high
+subtitle.es: Estudio en Sol para el Fa sostenido, el grave y el agudo
+composer: Tutti Academy
+collection: Studies
+about: The low F sharp is played by leaning out: 3 passes over the thumb and comes back at once. In the middle of the piece everything happens one floor above, with the thumb on the high D. The whole scale of G goes by three times, always joined.
+about.es: El Fa sostenido grave se toca asomándose: el 3 pasa por encima del pulgar y vuelve enseguida. En medio de la pieza todo ocurre un piso más arriba, con el pulgar en el Re agudo. La escala de Sol entera pasa tres veces, siempre ligada.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 84
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

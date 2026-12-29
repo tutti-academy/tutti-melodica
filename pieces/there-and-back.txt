@@ -1,0 +1,14 @@
+title: There and back
+title.es: Ida y vuelta
+subtitle: Study on the scale of C
+subtitle.es: Estudio sobre la escala de Do
+composer: Tutti Academy
+collection: Studies
+about: The scale of C down and up: first with the tongue, then joined, and at the end in quavers. In the middle, the hand crosses again and again between E and F, going up by the tunnel and coming down by the bridge. Give less air to the low notes, so that all of them are the same.
+about.es: La escala de Do, abajo y arriba: primero con la lengua, después ligada, y al final en corcheas. En medio, la mano cruza una y otra vez entre el Mi y el Fa: sube por el túnel y baja por el puente. Da menos aire a las graves, para que todas suenen iguales.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 76
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

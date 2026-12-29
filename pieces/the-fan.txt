@@ -1,0 +1,14 @@
+title: The fan
+title.es: El abanico
+subtitle: Study for the hand that opens and closes
+subtitle.es: Estudio para la mano que se abre y se cierra
+composer: Tutti Academy
+collection: Studies
+about: The hand reaches one key more, and closes again at once: first slowly, with a rest after it, and then in the middle of a tune.
+about.es: La mano alcanza una tecla más y vuelve a cerrarse enseguida: primero despacio y con un silencio detrás, y luego en medio de una melodía.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 76
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

@@ -1,0 +1,14 @@
+title: Down by the mill
+title.es: Junto al molino
+subtitle: Study in G from low D to high D
+subtitle.es: Estudio en Sol, del Re grave al Re agudo
+composer: Tutti Academy
+collection: Studies
+about: The water goes up and comes down: the thumb passes under between F sharp and G, and 3 passes over in the same place on the way back. The part in the middle, soft, is played from E without moving the hand.
+about.es: El agua sube y baja: el pulgar pasa por debajo entre el Fa sostenido y el Sol, y a la vuelta el 3 pasa por encima en el mismo sitio. La parte de en medio, suave, se toca desde el Mi sin mover la mano.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 100
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

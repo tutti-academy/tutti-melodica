@@ -1,0 +1,14 @@
+title: March and cradle song
+title.es: Marcha y nana
+subtitle: The same notes, tongued and joined
+subtitle.es: Las mismas notas, picadas y ligadas
+composer: Tutti Academy
+collection: Studies
+about: Eight bars that march, each note with its touch of the tongue. The same eight bars, joined, to rock somebody to sleep. And the march again. The fingers do the same three times. The numbers over the notes are the fingers, with the thumb on middle C.
+about.es: Ocho compases que desfilan, cada nota con su toque de lengua. Los mismos ocho, ligados, para dormir a alguien. Y otra vez la marcha. Los dedos hacen lo mismo las tres veces. Los números de encima de las notas son los dedos, con el pulgar en el Do central.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 80
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

@@ -1,0 +1,14 @@
+title: Under the lavender
+title.es: Debajo de la lavanda
+subtitle: Accompaniment in G, in three, for Lavender’s blue
+subtitle.es: Acompañamiento en Sol, a tres, para Lavender’s blue
+composer: Tutti Academy
+collection: Duets
+about: The first voice accompanies, down where the melodica has its darkest notes: the bass, and two that open above it. The second one sings an old English song.
+about.es: La primera voz acompaña abajo, donde la melódica tiene sus notas más oscuras: el bajo, y dos que se abren encima. La segunda canta una canción inglesa antigua.
+rights: The tune is a traditional English song, in the public domain. This setting, with its accompaniment, was written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 108
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

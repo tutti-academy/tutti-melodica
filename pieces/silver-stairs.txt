@@ -1,0 +1,14 @@
+title: Silver stairs
+title.es: Escaleras de plata
+subtitle: Study on the scale of D
+subtitle.es: Estudio sobre la escala de Re
+composer: Tutti Academy
+collection: Studies
+about: The scale of D goes up and comes down with F sharp and C sharp. In the middle, soft, the thumb waits on A and 3 goes in and out of the black key. Towards the end the quavers go up through the tunnel.
+about.es: La escala de Re sube y baja con el Fa sostenido y el Do sostenido. En medio, suave, el pulgar espera en el La y el 3 entra y sale de la tecla negra. Hacia el final, las corcheas suben por el túnel.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 88
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

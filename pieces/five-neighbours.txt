@@ -1,0 +1,14 @@
+title: Five neighbours
+title.es: Cinco vecinos
+subtitle: Study for the five fingers, two by two
+subtitle.es: Estudio para los cinco dedos, de dos en dos
+composer: Tutti Academy
+collection: Studies
+about: Each finger with the one beside it, from the thumb to the little finger; and then the tune comes back down, always joined by twos. The numbers over the notes are the fingers, with the thumb on middle C.
+about.es: Cada dedo con el de al lado, del pulgar al meñique; y después la melodía vuelve a bajar, siempre ligada de dos en dos. Los números de encima de las notas son los dedos, con el pulgar en el Do central.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 66
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

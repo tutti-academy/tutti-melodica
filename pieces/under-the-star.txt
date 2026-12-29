@@ -1,0 +1,14 @@
+title: Under the star
+title.es: Debajo de la estrella
+subtitle: Accompaniment in C for a song that everybody knows
+subtitle.es: Acompañamiento en Do para una canción que conoce todo el mundo
+composer: Tutti Academy
+collection: Duets
+about: The first voice accompanies: three shapes of the hand, C E G, C F A and B D G, opened note by note. The second one sings the little star, two bars later.
+about.es: La primera voz acompaña: tres formas de la mano, Do Mi Sol, Do Fa La y Si Re Sol, abiertas nota a nota. La segunda canta la estrellita, que entra dos compases después.
+rights: The tune is a French song of the eighteenth century, “Ah! vous dirai-je, maman”, in the public domain. This setting, with its accompaniment, was written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 72
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

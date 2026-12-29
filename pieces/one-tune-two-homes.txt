@@ -1,0 +1,14 @@
+title: One tune, two homes
+title.es: Una melodía, dos casas
+subtitle: Study: from C, from G, and from C again
+subtitle.es: Estudio: desde Do, desde Sol y otra vez desde Do
+composer: Tutti Academy
+collection: Studies
+about: The same tune in the two places of the hand, with the same fingers. Between one and the other there are four empty bars, to move without hurry. The number 1 says where the thumb goes.
+about.es: La misma melodía en las dos posiciones de la mano, con los mismos dedos. Entre una y otra hay cuatro compases vacíos, para mudarse sin prisa. El número 1 dice dónde va el pulgar.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 72
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

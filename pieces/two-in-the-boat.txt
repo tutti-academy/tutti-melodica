@@ -1,0 +1,14 @@
+title: Two in the boat
+title.es: Dos en la barca
+subtitle: Duet for two melodicas, in thirds and sixths
+subtitle.es: Dúo para dos melódicas, en terceras y sextas
+composer: Tutti Academy
+collection: Duets
+about: One sings, and the other goes along just below, now a third away and now a sixth. They breathe together. Learn both voices: the second one is the one that has to listen more.
+about.es: Una canta y la otra va justo por debajo, a veces a una tercera y a veces a una sexta. Respiran juntas. Aprende las dos voces: la segunda es la que más tiene que escuchar.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 108
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

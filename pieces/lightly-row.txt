@@ -1,0 +1,14 @@
+title: Lightly row
+title.es: Lightly row (Hänschen klein)
+subtitle: Five keys, from C to G
+subtitle.es: Cinco teclas, de Do a Sol
+composer: Traditional
+collection: Songs
+about: In Germany it tells the story of a little boy who goes out into the wide world; in English, of a boat. In the middle there are many repeated notes. The numbers over the notes are the fingers, with the thumb on middle C.
+about.es: En Alemania cuenta la historia de un niño que se va a ver el mundo; en inglés habla de una barca. En el centro hay muchas notas repetidas. Los números de encima de las notas son los dedos, con el pulgar en el Do central.
+rights: A German tune. In the public domain. This setting was written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 92
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

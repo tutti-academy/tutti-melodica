@@ -1,0 +1,14 @@
+title: Two floors, one staircase
+title.es: Dos pisos y una escalera
+subtitle: Study on the scale of G in two octaves
+subtitle.es: Estudio sobre la escala de Sol en dos octavas
+composer: Tutti Academy
+collection: Studies
+about: Two octaves of G major, first by pieces and at the end in quavers. The thumb passes under the 3 and under the 4 by turns: the small 1 says where.
+about.es: Dos octavas de Sol mayor, primero por trozos y al final en corcheas. El pulgar pasa por debajo del 3 y por debajo del 4, por turnos: el 1 pequeño dice dónde.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 69
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

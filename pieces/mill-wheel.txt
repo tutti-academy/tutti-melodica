@@ -1,0 +1,14 @@
+title: The mill wheel
+title.es: La rueda del molino
+subtitle: Study in semiquavers
+subtitle.es: Estudio en semicorcheas
+composer: Tutti Academy
+collection: Studies
+about: A wheel that goes round without hurrying, with the hand still in the place of G. First four notes joined, then four repeated notes with the tongue, and at the end both things mixed. Every second bar has a comma.
+about.es: Una rueda que gira sin prisa, con la mano quieta en la casa del Sol. Primero, cuatro notas ligadas; después, cuatro notas repetidas con la lengua; y al final, las dos cosas mezcladas. Cada dos compases hay una coma.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 63
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

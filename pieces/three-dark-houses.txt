@@ -1,0 +1,14 @@
+title: Three dark houses
+title.es: Tres casas a oscuras
+subtitle: Study for moving the hand in a rest
+subtitle.es: Estudio para mudar la mano en un silencio
+composer: Tutti Academy
+collection: Studies
+about: The same tune from D, from A and from E, with a bar of silence to move the hand each time. The fingers do not change: 1, 2, 3, 1. The first two times each note has its tongue; the last two, the notes are joined.
+about.es: La misma melodía desde el Re, desde el La y desde el Mi, con un compás de silencio para mudar la mano cada vez. Los dedos no cambian: 1, 2, 3, 1. Las dos primeras veces, cada nota lleva su lengua; las dos últimas, van ligadas.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 92
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

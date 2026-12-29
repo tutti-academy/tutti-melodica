@@ -1,0 +1,14 @@
+title: The swing
+title.es: El columpio
+subtitle: Study in 6/8 for the push of the air
+subtitle.es: Estudio en 6/8 para el empujón del aire
+composer: Tutti Academy
+collection: Studies
+about: Two pushes in each bar, one for each curve. In the middle the hand goes down to D and comes back by passing the thumb under. The notes that end a curve are always light.
+about.es: Dos empujones en cada compás, uno para cada curva. En medio la mano baja al Re y vuelve pasando el pulgar por debajo. Las notas que acaban una curva son siempre ligeras.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 69
+beat: 1.5
+colours: #17394a #6fb3a8 #fff1c9

@@ -1,0 +1,14 @@
+title: Without numbers
+title.es: Sin números
+subtitle: Study for choosing the fingers
+subtitle.es: Estudio para elegir los dedos
+composer: Tutti Academy
+collection: Studies
+about: There is no finger printed. In each phrase, look for the lowest key and the highest, and decide whether the hand stays, jumps in the rest or passes under. There is more than one good answer: write yours in pencil.
+about.es: No hay ningún dedo impreso. En cada frase, busca la tecla más baja y la más alta, y decide si la mano se queda, salta en el silencio o pasa por debajo. Hay más de una buena respuesta: escribe la tuya a lápiz.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 80
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

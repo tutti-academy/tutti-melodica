@@ -1,0 +1,14 @@
+title: On the ice
+title.es: Sobre el hielo
+subtitle: Study for a long breath, in three
+subtitle.es: Estudio para un soplo largo, a tres
+composer: Tutti Academy
+collection: Studies
+about: A slow waltz for somebody who skates: each push slides on for four bars, and only then comes the next breath.
+about.es: Un vals tranquilo para alguien que patina: cada empujón se desliza cuatro compases, y solo entonces llega el siguiente soplo.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 108
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

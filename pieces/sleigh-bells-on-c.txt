@@ -1,0 +1,14 @@
+title: Jingle bells: the chorus
+title.es: Jingle Bells: el estribillo
+subtitle: Repeated notes, with the thumb on C
+subtitle.es: Notas repetidas, con el pulgar en Do
+composer: James Pierpont
+collection: Songs
+about: The chorus of the song that James Pierpont published in 1857, with all its notes even. A number is written only when the finger changes.
+about.es: El estribillo de la canción que James Pierpont publicó en 1857, con todas las notas iguales. Solo hay número cuando cambia el dedo.
+rights: Published in 1857. In the public domain. This setting was written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 100
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

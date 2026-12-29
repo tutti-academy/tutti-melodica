@@ -1,0 +1,14 @@
+title: Arm in arm
+title.es: Del brazo
+subtitle: Study in thirds and sixths, in F
+subtitle.es: Estudio en terceras y sextas, en Fa
+composer: Tutti Academy
+collection: Studies
+about: Notes that walk two by two. First they are thirds, with a white key left between them; in the middle they part, and are sixths; at the end, both. The small numbers say where the thumb goes, and where the hand opens.
+about.es: Notas que caminan de dos en dos. Primero son terceras, con una tecla en medio; en el centro se separan y son sextas; al final, las dos cosas. Los números pequeños dicen dónde va el pulgar y dónde se abre la mano.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 72
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

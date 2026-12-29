@@ -1,0 +1,14 @@
+title: Mary’s lamb, from C
+title.es: El corderito de María, desde Do
+subtitle: Four keys and five fingers in place
+subtitle.es: Cuatro teclas, y los cinco dedos en su sitio
+composer: Traditional
+collection: Songs
+about: Mary had a little lamb, a school song from the United States, with the thumb on C. Finger 4 waits on its key from beginning to end. The numbers over the notes are the fingers, with the thumb on middle C.
+about.es: Una canción escolar de Estados Unidos, Mary had a little lamb, con el pulgar en Do. El dedo 4 espera en su tecla de principio a fin. Los números de encima de las notas son los dedos, con el pulgar en el Do central.
+rights: An American tune. In the public domain. This setting was written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 92
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

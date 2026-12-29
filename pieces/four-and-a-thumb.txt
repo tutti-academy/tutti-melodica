@@ -1,0 +1,14 @@
+title: Four and a thumb
+title.es: Cuatro y el pulgar
+subtitle: Study on the scale of F
+subtitle.es: Estudio sobre la escala de Fa
+composer: Tutti Academy
+collection: Studies
+about: In F the thumb waits for one finger more: it passes under 4, from B flat to C, and on the way down it is 4 that passes over. The scale goes by whole in bars 5 to 8 and in 19 and 20.
+about.es: En Fa el pulgar espera un dedo más: pasa por debajo del 4, del Si bemol al Do, y al bajar es el 4 el que pasa por encima. La escala pasa entera en los compases 5 al 8, y en el 19 y el 20.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 84
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

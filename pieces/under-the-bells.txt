@@ -1,0 +1,14 @@
+title: Under the bells
+title.es: Debajo de los cascabeles
+subtitle: Accompaniment in F, with a long bass and short notes, for Jingle bells
+subtitle.es: Acompañamiento en Fa, con el bajo largo y las demás cortas, para Jingle bells
+composer: Tutti Academy
+collection: Duets
+about: The first voice is the horse: a bass on one and on three, and two short steps after it. The second one is the sleigh, with its bells, that comes in after four bars.
+about.es: La primera voz es el caballo: un bajo en el uno y en el tres, y dos pasitos cortos detrás. La segunda es el trineo con sus cascabeles, que entra al cabo de cuatro compases.
+rights: The tune is the refrain, as it is sung today, of the song by James Lord Pierpont (1857), in the public domain. This setting, with its accompaniment, was written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 100
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

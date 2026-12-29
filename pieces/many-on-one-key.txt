@@ -1,0 +1,14 @@
+title: Many notes on one key
+title.es: Muchas notas en una tecla
+subtitle: Study for the tongue
+subtitle.es: Estudio para la lengua
+composer: Tutti Academy
+collection: Studies
+about: A long note, and then the same one said by the tongue. In the last part come the quavers. A number is written only when the finger changes: while there is none, the finger stays down.
+about.es: Una nota larga y, después, la misma dicha por la lengua. En la última parte llegan las corcheas. Solo hay número cuando cambia el dedo: mientras no haya otro, el dedo sigue abajo.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 72
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

@@ -1,0 +1,14 @@
+title: Go tell Aunt Rhody
+title.es: Go tell Aunt Rhody
+subtitle: Five keys, from C to G
+subtitle.es: Cinco teclas, de Do a Sol
+composer: Traditional
+collection: Songs
+about: An American lullaby about an old grey goose. The tune is older: it is thought to come from an opera that Jean-Jacques Rousseau wrote in 1752. The numbers over the notes are the fingers, with the thumb on middle C.
+about.es: Una nana de Estados Unidos sobre una vieja oca gris. La melodía es más antigua: se cree que viene de una ópera que Jean-Jacques Rousseau escribió en 1752. Los números de encima de las notas son los dedos, con el pulgar en el Do central.
+rights: An American tune. In the public domain. This setting was written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 92
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

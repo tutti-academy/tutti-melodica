@@ -15,11 +15,11 @@ She is made for school: a small keyboard that one blows, of thirty-two keys or o
 
 ## What is in it
 
-- **Eighteen units**, from five keys under the hand to a small concert, with about a hundred and fifty pieces: songs from Spain, Latin America and the rest of the world, carols, old dances, and the tunes by Mozart, Verdi or Beethoven that everybody plays at secondary school.
+- **Thirty units in three years**, from five keys under the hand to accompanying others on a stage, with songs from Spain, Latin America and the rest of the world, carols, old dances, and the tunes that everybody plays at secondary school. For a melodica of 32 keys; with a smaller one, nearly everything in the first two years.
 - **With the teacher**: twenty pieces that *Beyer*, *Diabelli*, *Reinecke* and *Bartók* wrote for whoever begins, with the five notes of one hand, while the teacher plays the rest. They are in this library, and the others come with the app.
-- **Forty-seven short lessons**, for a child alone with a tablet. Each page asks for something: touch a key, find it with the lights out, clap, put in order, choose, blow a boat to its island, play. Each one ends in music.
+- **A hundred and seventy-six lessons, where one does things**: touch a key, find it with the lights out, clap, choose between two fingerings, find the wrong bar, write a tune of one’s own, play. Each unit has its classes, its practice, something for home, and exercises for every day; each year ends with an exam that is played.
 - **About the melodica itself**: the tube and the short mouthpiece, the map of the black keys and every C, the round hand and the numbers of its fingers, the air that goes on while the fingers change, the tongue for the notes that repeat, the thumb that passes through the tunnel, and the water after playing. The hand is drawn on the keys, and moves.
-- **About music**: long and short, the staff, the dot, where to breathe, what to do with a hard bar, where a phrase is going, playing for somebody.
+- **What the signs of a score mean** is not explained here: that is the course of reading and theory of the academy, which goes side by side with this one, year by year. Each unit says which topics it rests on.
 - **The mistakes that everybody makes** have their own page: a breath for each key, flat fingers, a finger that hammers instead of the tongue, a thumb that comes late.
 - **By ear**: she plays and you give it back, or she asks and you answer.
 - One piece of advice for each song, with its fingers where they matter.

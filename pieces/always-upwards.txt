@@ -1,0 +1,14 @@
+title: Always upwards
+title.es: Siempre hacia arriba
+subtitle: Study for the thumb that passes under
+subtitle.es: Estudio para el pulgar que pasa por debajo
+composer: Tutti Academy
+collection: Studies
+about: Nine climbs: six from C, where the thumb passes under 3, and three from D, where it passes under 2. The small 1 says where the thumb plays. To come back down there is always a rest or a comma.
+about.es: Nueve subidas: seis desde el Do, donde el pulgar pasa por debajo del 3, y tres desde el Re, donde pasa por debajo del 2. El 1 pequeño dice dónde toca el pulgar. Para volver abajo hay siempre un silencio o una coma.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 80
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

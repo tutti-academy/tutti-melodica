@@ -1,0 +1,14 @@
+title: By the light of the moon
+title.es: Au clair de la lune
+subtitle: Three keys, from C to E
+subtitle.es: Tres teclas, de Do a Mi
+composer: Traditional
+collection: Songs
+about: A French song that has been sung for more than two hundred years. Its middle part goes down to keys that are not under the hand yet, so here it has another one, written for these three. The numbers over the notes are the fingers, with the thumb on middle C.
+about.es: Una canción francesa que se canta desde hace más de doscientos años. Su parte del centro baja a teclas que aún no están bajo la mano, así que aquí lleva otra, escrita para estas tres. Los números de encima de las notas son los dedos, con el pulgar en el Do central.
+rights: A French tune. In the public domain. This setting was written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 80
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

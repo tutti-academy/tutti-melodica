@@ -1,0 +1,14 @@
+title: Every other key
+title.es: Una tecla sí y otra no
+subtitle: Study on open chords
+subtitle.es: Estudio sobre acordes abiertos
+composer: Tutti Academy
+collection: Studies
+about: The hand goes from C to F and to G always with the same shape, 1, 3, 5, and moves in the rests. In the middle the thumb stays on C and it is the others that move by one key.
+about.es: La mano va del Do al Fa y al Sol siempre con la misma forma, 1, 3, 5, y se muda en los silencios. En medio, el pulgar se queda en el Do y son los demás los que se mueven una tecla.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 104
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

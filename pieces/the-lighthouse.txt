@@ -1,0 +1,14 @@
+title: The lighthouse
+title.es: El faro
+subtitle: Study of the air: waves, echoes and accents, in D minor
+subtitle.es: Estudio del aire: olas, ecos y acentos, en Re menor
+composer: Tutti Academy
+collection: Studies
+about: A light that comes round over the sea: it grows, passes over you, and goes away. In the middle there are calls and their echoes, and then notes off the beat that the air pushes. The fingers have little to do; the air, everything.
+about.es: Una luz que gira sobre el mar: crece, te pasa por encima y se va. En el centro hay llamadas con su eco, y después notas a contratiempo que empuja el aire. Los dedos tienen poco que hacer; el aire, todo.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 76
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

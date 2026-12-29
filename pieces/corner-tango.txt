@@ -1,0 +1,14 @@
+title: Corner tango
+title.es: Tango de la esquina
+subtitle: Study for the dances: slurs in twos, slides and hops
+subtitle.es: Estudio para las danzas: ligaduras de dos, notas que resbalan y saltos
+composer: Tutti Academy
+collection: Studies
+about: What is hard in the tangos and in the choro of this unit, one thing after another: notes in twos that lean on the first, slides by semitones, big chords opened out, and the change from G minor to G major.
+about.es: Lo difícil de los tangos y del choro de esta unidad, una cosa detrás de otra: notas de dos en dos que se apoyan en la primera, resbalones por semitonos, acordes que se abren y el paso de Sol menor a Sol mayor.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 84
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

@@ -1,0 +1,14 @@
+title: The saints, from C
+title.es: When the saints, desde Do
+subtitle: Five keys, with even notes
+subtitle.es: Cinco teclas, con notas iguales
+composer: Traditional
+collection: Songs
+about: The song of the street bands of New Orleans, made simpler: all its notes are of one beat or of two. Each phrase begins after a rest. The numbers over the notes are the fingers, with the thumb on middle C.
+about.es: La canción de las bandas callejeras de Nueva Orleans, en una versión más sencilla: todas las notas son de uno o de dos tiempos. Cada frase empieza después de un silencio. Los números de encima de las notas son los dedos, con el pulgar en el Do central.
+rights: An American spiritual. In the public domain. This setting was written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 100
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9
